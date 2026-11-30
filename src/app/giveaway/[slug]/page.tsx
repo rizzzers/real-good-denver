@@ -23,9 +23,9 @@ import { Countdown, Leaderboard } from "./shared";
 
 export const dynamic = "force-dynamic";
 
-// Sponsor logos shown in the hero, keyed by giveaway slug (white/transparent art for the dark background).
+// Sponsor logos shown in the hero, keyed by giveaway slug. Transparent PNGs; they sit on a white card so dark art stays visible on the dark hero.
 const SPONSOR_LOGOS: Record<string, { src: string; width: number; height: number }> = {
-  // "dazzle-brunch": { src: "/giveaways/dazzle-30th-logo.png", width: 504, height: 359 }, // re-enable once a truly transparent PNG replaces the file
+  "dazzle-brunch": { src: "/giveaways/dazzle-30th-logo.png", width: 640, height: 431 },
 };
 
 type Props = { params: { slug: string }; searchParams: { ref?: string } };
@@ -103,7 +103,7 @@ export default async function GiveawayPage({ params, searchParams }: Props) {
                 alt={g.sponsor_name ? `${g.sponsor_name} logo` : "Sponsor logo"}
                 width={SPONSOR_LOGOS[g.slug].width}
                 height={SPONSOR_LOGOS[g.slug].height}
-                className="mb-8 h-auto w-48 md:w-56"
+                className="mb-8 h-auto w-48 rounded-2xl bg-white p-4 shadow-2xl md:w-56"
               />
             )}
             {g.status === "draft" && (
