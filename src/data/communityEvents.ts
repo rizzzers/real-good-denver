@@ -2703,4 +2703,14 @@ export const communityEvents: CommunityEvent[] = [
       "A casino-themed holiday fundraiser from Denver&CO benefiting the Volo Kids Foundation, which provides free access to sports programs for kids locally and nationally. The first Jingles & Jackpots in 2025 drew 225 people and raised $4,500, and this year the goal is to double the impact. Every ticket includes a complimentary first drink and two raffle tickets, and $10 from every ticket sold goes to the foundation, along with 100% of the silent auction proceeds. Use code REALGOOD15 for 15% off tickets.",
     link: "https://events.humanitix.com/jingles-and-jackpots-2026?discountcode=REALGOOD15",
   },
+  {
+    id: "secret-comedy-show-on-colfax-2026-12-05",
+    title: "Secret Comedy Show on Colfax!!",
+    date: "2026-12-05",
+    time: "8:00 PM",
+    location: "Cap Hill Confidential, 1526 E Colfax Ave, Denver, CO 80218",
+    description:
+      "Anything can happen on Colfax! One of comedy's biggest names comes to Colfax for one night only. Grab tickets while you can!",
+    link: "https://www.zeffy.com/en-US/ticketing/anything-can-happen-on-colfax-comedy-night-ach-show",
+  },
 ];
