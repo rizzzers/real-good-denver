@@ -2713,4 +2713,84 @@ export const communityEvents: CommunityEvent[] = [
       "Anything can happen on Colfax! One of comedy's biggest names comes to Colfax for one night only. Grab tickets while you can!",
     link: "https://www.zeffy.com/en-US/ticketing/anything-can-happen-on-colfax-comedy-night-ach-show",
   },
+  {
+    id: "dessert-christmas-audacious-immersive-2026-12-04",
+    title: "Dessert Christmas by Audacious Immersive",
+    date: "2026-12-04",
+    time: "8:00 PM",
+    location: "The Audacious Space, 1373 N Grant St, Denver",
+    description:
+      "New for 2026: Dessert Christmas, a special non-alcoholic version of Audacious Immersive's holiday hit. Swap pints for peppermint with festive mocktails, a hot cocoa bar, seasonal sweets, and all the hilarious audience interaction of Drunk Christmas, a retelling of Dickens' A Christmas Carol. Perfect for families, non-drinkers, and anyone who likes their Christmas spirits with extra sugar. Every performance supports Audacious Immersive's artists and future theatrical adventures.",
+    link: "https://www.audaciousimmersive.com/drunk-christmas-2026",
+  },
+  {
+    id: "drunk-christmas-audacious-immersive-2026-12-05",
+    title: "Drunk Christmas by Audacious Immersive",
+    date: "2026-12-05",
+    time: "8:00 PM",
+    location: "River North Brewery, 3400 Blake St, Denver",
+    description:
+      "Audacious Immersive's award-winning, raucous, short-and-tipsy adaptation of Charles Dickens' A Christmas Carol returns for its tenth year. Winner of Westword's Best Holiday Show (2024), this one-hour interactive performance brings the classic to life with outrageous antics, audience participation, improvisation, interactive prop bags, and an optional drinking game, as a merrily tipsy cast guides Ebenezer Scrooge through Christmas Past, Present, and Future. Every performance supports Audacious Immersive's artists and future theatrical adventures as part of its annual holiday fundraiser.",
+    link: "https://www.audaciousimmersive.com/drunk-christmas-2026",
+  },
+  {
+    id: "drunk-christmas-audacious-immersive-2026-12-06",
+    title: "Drunk Christmas by Audacious Immersive",
+    date: "2026-12-06",
+    time: "7:00 PM",
+    location: "Hudson Gardens, Littleton, CO",
+    description:
+      "Audacious Immersive's award-winning, raucous, short-and-tipsy adaptation of Charles Dickens' A Christmas Carol returns for its tenth year. Winner of Westword's Best Holiday Show (2024), this one-hour interactive performance brings the classic to life with outrageous antics, audience participation, improvisation, interactive prop bags, and an optional drinking game, as a merrily tipsy cast guides Ebenezer Scrooge through Christmas Past, Present, and Future. Every performance supports Audacious Immersive's artists and future theatrical adventures as part of its annual holiday fundraiser.",
+    link: "https://www.audaciousimmersive.com/drunk-christmas-2026",
+  },
+  {
+    id: "drunk-christmas-audacious-immersive-2026-12-11",
+    title: "Drunk Christmas by Audacious Immersive",
+    date: "2026-12-11",
+    time: "8:00 PM",
+    location: "Ratio Beerworks, 2030 S Cherokee St, Denver",
+    description:
+      "Audacious Immersive's award-winning, raucous, short-and-tipsy adaptation of Charles Dickens' A Christmas Carol returns for its tenth year. Winner of Westword's Best Holiday Show (2024), this one-hour interactive performance brings the classic to life with outrageous antics, audience participation, improvisation, interactive prop bags, and an optional drinking game, as a merrily tipsy cast guides Ebenezer Scrooge through Christmas Past, Present, and Future. Every performance supports Audacious Immersive's artists and future theatrical adventures as part of its annual holiday fundraiser.",
+    link: "https://www.audaciousimmersive.com/drunk-christmas-2026",
+  },
+  {
+    id: "drunk-christmas-audacious-immersive-2026-12-12",
+    title: "Drunk Christmas by Audacious Immersive",
+    date: "2026-12-12",
+    time: "8:00 PM",
+    location: "Ratio Beerworks, 2030 S Cherokee St, Denver",
+    description:
+      "Audacious Immersive's award-winning, raucous, short-and-tipsy adaptation of Charles Dickens' A Christmas Carol returns for its tenth year. Winner of Westword's Best Holiday Show (2024), this one-hour interactive performance brings the classic to life with outrageous antics, audience participation, improvisation, interactive prop bags, and an optional drinking game, as a merrily tipsy cast guides Ebenezer Scrooge through Christmas Past, Present, and Future. Every performance supports Audacious Immersive's artists and future theatrical adventures as part of its annual holiday fundraiser.",
+    link: "https://www.audaciousimmersive.com/drunk-christmas-2026",
+  },
+  {
+    id: "drunk-christmas-audacious-immersive-2026-12-18",
+    title: "Drunk Christmas by Audacious Immersive",
+    date: "2026-12-18",
+    time: "8:00 PM",
+    location: "Renegade Brewing, 925 W 9th Ave, Denver",
+    description:
+      "Audacious Immersive's award-winning, raucous, short-and-tipsy adaptation of Charles Dickens' A Christmas Carol returns for its tenth year. Winner of Westword's Best Holiday Show (2024), this one-hour interactive performance brings the classic to life with outrageous antics, audience participation, improvisation, interactive prop bags, and an optional drinking game, as a merrily tipsy cast guides Ebenezer Scrooge through Christmas Past, Present, and Future. Every performance supports Audacious Immersive's artists and future theatrical adventures as part of its annual holiday fundraiser.",
+    link: "https://www.audaciousimmersive.com/drunk-christmas-2026",
+  },
+  {
+    id: "drunk-christmas-audacious-immersive-2026-12-19",
+    title: "Drunk Christmas by Audacious Immersive",
+    date: "2026-12-19",
+    time: "8:00 PM",
+    location: "Renegade Brewing, 925 W 9th Ave, Denver",
+    description:
+      "Audacious Immersive's award-winning, raucous, short-and-tipsy adaptation of Charles Dickens' A Christmas Carol returns for its tenth year. Winner of Westword's Best Holiday Show (2024), this one-hour interactive performance brings the classic to life with outrageous antics, audience participation, improvisation, interactive prop bags, and an optional drinking game, as a merrily tipsy cast guides Ebenezer Scrooge through Christmas Past, Present, and Future. Every performance supports Audacious Immersive's artists and future theatrical adventures as part of its annual holiday fundraiser.",
+    link: "https://www.audaciousimmersive.com/drunk-christmas-2026",
+  },
+  {
+    id: "drunk-christmas-audacious-immersive-2026-12-26",
+    title: "Drunk Christmas by Audacious Immersive",
+    date: "2026-12-26",
+    time: "8:00 PM",
+    location: "The Audacious Space, 1373 N Grant St, Denver",
+    description:
+      "Audacious Immersive's award-winning, raucous, short-and-tipsy adaptation of Charles Dickens' A Christmas Carol returns for its tenth year. Winner of Westword's Best Holiday Show (2024), this one-hour interactive performance brings the classic to life with outrageous antics, audience participation, improvisation, interactive prop bags, and an optional drinking game, as a merrily tipsy cast guides Ebenezer Scrooge through Christmas Past, Present, and Future. Every performance supports Audacious Immersive's artists and future theatrical adventures as part of its annual holiday fundraiser.",
+    link: "https://www.audaciousimmersive.com/drunk-christmas-2026",
+  },
 ];
