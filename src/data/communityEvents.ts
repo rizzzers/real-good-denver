@@ -2793,4 +2793,44 @@ export const communityEvents: CommunityEvent[] = [
       "Audacious Immersive's award-winning, raucous, short-and-tipsy adaptation of Charles Dickens' A Christmas Carol returns for its tenth year. Winner of Westword's Best Holiday Show (2024), this one-hour interactive performance brings the classic to life with outrageous antics, audience participation, improvisation, interactive prop bags, and an optional drinking game, as a merrily tipsy cast guides Ebenezer Scrooge through Christmas Past, Present, and Future. Every performance supports Audacious Immersive's artists and future theatrical adventures as part of its annual holiday fundraiser.",
     link: "https://www.audaciousimmersive.com/drunk-christmas-2026",
   },
+  {
+    id: "yuletide-creature-christmas-2026-12-13",
+    title: "Yuletide Creature Christmas: Krampus",
+    date: "2026-12-13",
+    time: "1:00 PM",
+    location: "The Audacious Space, 1373 N Grant St, Denver",
+    description:
+      "An interactive, family-friendly holiday experience from Audacious Immersive, set inside the fantastical headquarters of the Van Helsing Society. Santa has a surplus of elves this Christmas, and they're looking for other magical holiday figures who could use a little extra help. Each Sunday, meet a different legendary character from holiday folklore for interactive storytelling, character encounters, photo opportunities, and themed activities inspired by traditions from around the world. Festive treats and specialty holiday mocktails are available for purchase. At the end of each visit, help Santa's elves decide whether their special guest deserves some extra Christmas assistance. A magical alternative to the traditional Santa visit. This week's guest: Krampus, the infamous horned creature of Alpine folklore who keeps naughty children in check.",
+    link: "https://www.audaciousimmersive.com/yuletide-creature-christmas",
+  },
+  {
+    id: "yuletide-creature-christmas-2026-12-20",
+    title: "Yuletide Creature Christmas: La Befana",
+    date: "2026-12-20",
+    time: "1:00 PM",
+    location: "The Audacious Space, 1373 N Grant St, Denver",
+    description:
+      "An interactive, family-friendly holiday experience from Audacious Immersive, set inside the fantastical headquarters of the Van Helsing Society. Santa has a surplus of elves this Christmas, and they're looking for other magical holiday figures who could use a little extra help. Each Sunday, meet a different legendary character from holiday folklore for interactive storytelling, character encounters, photo opportunities, and themed activities inspired by traditions from around the world. Festive treats and specialty holiday mocktails are available for purchase. At the end of each visit, help Santa's elves decide whether their special guest deserves some extra Christmas assistance. A magical alternative to the traditional Santa visit. This week's guest: La Befana, Italy's beloved Christmas witch who delivers gifts to children on her flying broomstick.",
+    link: "https://www.audaciousimmersive.com/yuletide-creature-christmas",
+  },
+  {
+    id: "yuletide-creature-christmas-2026-12-27",
+    title: "Yuletide Creature Christmas: Ded Moroz & Snegurochka",
+    date: "2026-12-27",
+    time: "1:00 PM",
+    location: "The Audacious Space, 1373 N Grant St, Denver",
+    description:
+      "An interactive, family-friendly holiday experience from Audacious Immersive, set inside the fantastical headquarters of the Van Helsing Society. Santa has a surplus of elves this Christmas, and they're looking for other magical holiday figures who could use a little extra help. Each Sunday, meet a different legendary character from holiday folklore for interactive storytelling, character encounters, photo opportunities, and themed activities inspired by traditions from around the world. Festive treats and specialty holiday mocktails are available for purchase. At the end of each visit, help Santa's elves decide whether their special guest deserves some extra Christmas assistance. A magical alternative to the traditional Santa visit. This week's guests: Ded Moroz and Snegurochka, Grandfather Frost and his granddaughter the Snow Maiden, who bring winter magic and gifts in Slavic holiday traditions.",
+    link: "https://www.audaciousimmersive.com/yuletide-creature-christmas",
+  },
+  {
+    id: "yuletide-creature-christmas-2027-01-03",
+    title: "Yuletide Creature Christmas: Kallikantzaros",
+    date: "2027-01-03",
+    time: "1:00 PM",
+    location: "The Audacious Space, 1373 N Grant St, Denver",
+    description:
+      "An interactive, family-friendly holiday experience from Audacious Immersive, set inside the fantastical headquarters of the Van Helsing Society. Santa has a surplus of elves this Christmas, and they're looking for other magical holiday figures who could use a little extra help. Each Sunday, meet a different legendary character from holiday folklore for interactive storytelling, character encounters, photo opportunities, and themed activities inspired by traditions from around the world. Festive treats and specialty holiday mocktails are available for purchase. At the end of each visit, help Santa's elves decide whether their special guest deserves some extra Christmas assistance. A magical alternative to the traditional Santa visit. This week's guest: the Kallikantzaros, a mischievous Greek Christmas goblin who emerges during the twelve days of Christmas to cause holiday mayhem.",
+    link: "https://www.audaciousimmersive.com/yuletide-creature-christmas",
+  },
 ];
