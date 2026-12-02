@@ -2694,6 +2694,7 @@ export const communityEvents: CommunityEvent[] = [
     location: "The Reserve, 1820 Blake St, Dairy Block, LoDo, Denver",
     description:
       "A founder talk with Laura Zaspel, President and CEO of Serendipity Catering and executive producer and host of FARM HERO, the only TV series focused on regenerative agriculture. Zaspel holds two master's degrees from the University of Denver, spent years at the US Department of Energy's Office of Energy Efficiency and Renewable Energy Technology, bought her first business and commercial real estate at 25, and started an events company at 30. She tells her story first, then everyone stays for a happy hour with food by Serendipity Catering. The Founder Series is built so founders can meet other founders. Presented by RG Syndicate and produced by Ninth Degree. Space is limited and the invitation closes when full. RSVP on Evite; you are welcome to bring one guest.",
+    link: "https://evite.me/RPPHS5P4hp",
   },
   {
     id: "jingles-and-jackpots-2026-12-05",
