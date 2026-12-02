@@ -2621,12 +2621,12 @@ export const communityEvents: CommunityEvent[] = [
   },
   {
     id: "mizuna-annual-truffle-dinner-2026-12-06",
-    title: "Annual Truffle Dinner at Mizuna",
+    title: "Mizuna Sunday Supper Club Truffle Dinner",
     date: "2026-12-06",
-    time: "Sunday evening",
+    time: "5:00 PM",
     location: "Mizuna, Denver",
     description:
-      "Chefs Michael Dunning and Frank Bonanno celebrate Alba (white) and Périgord (black) truffles in a nine-course dinner at Mizuna's annual Truffle Dinner. Tickets are $350 per person, with a sommelier-curated wine pairing available for an additional $145. Reservations are available via OpenTable.",
+      "Mizuna's annual truffle dinner returns as the final Sunday Supper Club of the year, led by Chefs Frank Bonanno and Michael Dunning. Each ticket gets you nine decadent courses featuring Alba (white) and Périgord (black) truffles. Tickets are $350 per person, with a sommelier-curated wine pairing available for an additional $145. Reservations are available via OpenTable.",
   },
   {
     id: "hop-alley-wine-bar-pop-up-2026-12-13",
@@ -3008,5 +3008,24 @@ export const communityEvents: CommunityEvent[] = [
     location: "Little Blue Pigeon, Larimer Square, Denver",
     description:
       "A cozy last-minute shopping weekend with thoughtful gifts, bookseller recommendations, and literary-inspired stocking stuffers. Browse a curated selection of books and unique finds with personalized recommendations from the team, and warm up at a hot cocoa station made in collaboration with Huckleberry Roasters.",
+  },
+  {
+    id: "national-brownie-day-leven-2026-12-08",
+    title: "National Brownie Day at Leven",
+    date: "2026-12-08",
+    location: "Leven Deli Co. and Leven Supply, Denver",
+    description:
+      "Leven's legendary brownie is baked fresh daily in-house: massive, chewy, and chocolatey, studded with malted milk cookies and drizzled with tahini. At Leven Supply, enjoy vanilla soft-serve ice cream topped with brownie crumbs. Celebrate National Brownie Day at both Leven and Leven Supply.",
+    link: "https://eatleven.com",
+  },
+  {
+    id: "leven-supply-december-pizza-of-the-month-2026",
+    title: "December Pizza of the Month at Leven Supply",
+    date: "2026-12-31",
+    time: "All of December",
+    location: "Leven Supply, Wash Park, Denver",
+    description:
+      "Leven Supply's December pizza of the month is the Rosemary Apple Ricotta: house-made sourdough crust with rosemary oil, shredded mozzarella, creamy lemon ricotta, prosciutto, thinly sliced apples, tart cranberries, fresh arugula, and shaved parmesan.",
+    link: "https://eatleven.com/supply",
   },
 ];
