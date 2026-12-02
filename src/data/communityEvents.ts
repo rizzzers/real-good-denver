@@ -3028,4 +3028,163 @@ export const communityEvents: CommunityEvent[] = [
       "Leven Supply's December pizza of the month is the Rosemary Apple Ricotta: house-made sourdough crust with rosemary oil, shredded mozzarella, creamy lemon ricotta, prosciutto, thinly sliced apples, tart cranberries, fresh arugula, and shaved parmesan.",
     link: "https://eatleven.com/supply",
   },
+  {
+    id: "nye-2026-hickory-and-ash",
+    title: "New Year's Eve Dinner at Hickory & Ash",
+    date: "2026-12-31",
+    location: "Hickory & Ash, Denver",
+    description:
+      "Ring in 2027 with a six-course dinner and curated cocktail, wine, and Champagne pairings. The menu opens with a Potato Leek \"Hashbrown\" topped with smoked salmon, sour cream and onion dip, and American caviar, then Ahi Tuna Crudo with blood orange, Calabrian chili oil, and avocado mousse, plus Lump Crab Gnocchi with lobster butter and pumpkin seed pesto, Berkshire Pork Tenderloin with cranberry apple butter and goat Gouda fondue, and American Wagyu Strip Loin and Braised Beef Cheek with French onion potato gratin and bordelaise. A New Year Glitter Cake paired with Taittinger Champagne ends the night. Vegetarian alternatives are available throughout. $250 per person, inclusive of tax and gratuity. For reservations, call (720) 390-4400.",
+  },
+  {
+    id: "nye-2026-nocturne",
+    title: "New Year's Eve Dinner & A Show at Nocturne",
+    date: "2026-12-31",
+    time: "Seatings at 6:00 PM and 9:00 PM",
+    location: "Nocturne, RiNo, Denver",
+    description:
+      "Celebrate New Year's Eve at RiNo's modern jazz and supper club. Dinner and a Show includes a live jazz performance and a four-course dinner: early seatings at 6 p.m. are $281 per person, and late seatings at 9 p.m. are $342 per person and include a glass of Champagne for a midnight toast. Bar seats are $85 at 6 p.m. (with a welcome cocktail) and $120 at 9 p.m. (with a welcome cocktail and a glass of Champagne for the midnight toast).",
+    link: "https://nocturnejazz.com",
+  },
+  {
+    id: "nye-2026-corinne",
+    title: "New Year's Eve Prix Fixe at Corinne",
+    date: "2026-12-31",
+    location: "Corinne, downtown Denver",
+    description:
+      "Corinne serves a special prix fixe menu with a celebratory glass of bubbles. Starters are a choice of French onion soup or cherrywood salad. Entrees include a 14 oz ribeye with black truffle butter ($85), an 18 oz 90-day dry aged bourbon ribeye ($95), or pan-seared halibut ($75), with sides of asparagus, baked mac and cheese, and mushrooms. Finish with raspberry chocolate mousse or a crunchy hazelnut mousse bar.",
+    link: "https://corinnedenver.com/happenings",
+  },
+  {
+    id: "nye-2026-soda-club",
+    title: "New Year's Eve at Soda Club",
+    date: "2026-12-31",
+    time: "Reservations begin at 4:00 PM",
+    location: "Soda Club, The Ramble Hotel, Denver",
+    description:
+      "Toast the new year with a family-style tasting menu: a multi-course meal featuring Soda Club's elevated, plant-based spin on Sicilian classics. $125 per guest plus tax and tip, with an optional beverage pairing including a vintage wine flight and a vintage Champagne flight. Reservations are available online via Resy.",
+  },
+  {
+    id: "nye-2026-jills-restaurant",
+    title: "New Year's Eve Dinner at Jill's Restaurant",
+    date: "2026-12-31",
+    time: "Seatings 5:00-9:30 PM",
+    location: "Jill's Restaurant, St Julien Hotel & Spa, Boulder, CO",
+    description:
+      "Celebrate the arrival of 2027 with an exclusive four-course prix fixe menu handcrafted by executive chef Rich Byers. $119 per person.",
+  },
+  {
+    id: "nye-2026-gattara",
+    title: "New Year's Eve Dinner at Gattara",
+    date: "2026-12-31",
+    time: "4:00-9:00 PM",
+    location: "Gattara, Uptown, Denver",
+    description:
+      "A $95 per person prix fixe tasting menu: a Shigoku oyster with miso, Colorado bison carpaccio with roasted green chili aioli and sourdough, seared diver scallops with pickled watermelon radishes, beef wellington au jus with asparagus cream, and chocolate mousse with raspberry mille-feuilles. After 9 p.m., watch the ball drop on a projector screen in the dining room and enjoy a midnight toast with bubbles. Reservations are required and available on OpenTable.",
+    link: "https://gattararestaurant.com",
+  },
+  {
+    id: "nye-2026-mizuna",
+    title: "New Year's Eve at Mizuna",
+    date: "2026-12-31",
+    location: "Mizuna, Denver",
+    description:
+      "Mizuna, the flagship of Bonanno Concepts and Denver's fine-dining beacon since 2001, serves a special prix fixe menu of contemporary American cuisine steeped in French technique for $150 per person. Add a sommelier wine pairing for $110. Reservations are available via OpenTable.",
+  },
+  {
+    id: "nye-2026-luca",
+    title: "Cheers to La Dolce Vita at Luca",
+    date: "2026-12-31",
+    location: "Luca, Governor's Park, Denver",
+    description:
+      "Ring in the new year with a five-course feast of Italian elegance for $115 per person: fritto misto with fried rock shrimp and calamari; burrata with spinach, blood orange, pistachio, and citrus vinaigrette; cacio e pepe garganelli with winter black truffle; a choice of wagyu striploin with mascarpone whipped potatoes and crispy leeks or grilled ahi tuna with garlic creamed kale and gremolata; and an espresso torta with vanilla crema and shaved chocolate. Reservations are available via OpenTable.",
+  },
+  {
+    id: "nye-2026-romyo",
+    title: "New Year's Eve Kaiseki at Rōmyō",
+    date: "2026-12-31",
+    location: "Rōmyō, Larimer Square, Denver",
+    description:
+      "Rōmyō, Denver's first dedicated itameshi restaurant, rings in the new year with a special kaiseki experience: a two-hour, guided, seven-course menu curated by Chef Frank Bonanno, with guests seated at the kaiseki counter directly in front of the open kitchen. Reservations are available via OpenTable.",
+  },
+  {
+    id: "nye-2026-summit-steak-bar",
+    title: "New Year's Eve at Summit Steak Bar",
+    date: "2026-12-31",
+    location: "Summit Steak Bar, Littleton, CO",
+    description:
+      "A four-course New Year's Eve menu for $89 per person. Course one: half-dozen oysters, shrimp cocktail, Kobe-fried chicken, or steak fondue. Course two: wedge or Caesar salad. Course three: seven-ounce filet, Denver wagyu steak, or halibut. Course four: bread pudding or banana Napoleon.",
+    link: "https://summitsteakbar.com",
+  },
+  {
+    id: "nye-2026-la-vie-en-rose",
+    title: "Fête de L'Année at La Vie En Rose",
+    date: "2026-12-31",
+    time: "9:00 PM",
+    location: "La Vie En Rose, Denver",
+    description:
+      "The inaugural Fête de L'Année brings Parisian style to New Year's Eve. A reservation ($214 per person) includes a buffet of small bites, a live gypsy jazz trio, and a proper Champagne toast to welcome 2027. The full wine and cocktail menu is available for purchase, with a few very special Champagnes by the glass. Dress up and celebrate La Vie En Rose's first holiday season.",
+  },
+  {
+    id: "nye-2026-halcyon-midnight-fever",
+    title: "Midnight Fever at Halcyon",
+    date: "2026-12-31",
+    time: "Starts 9:00 PM, ends 1:00 AM",
+    location: "Halcyon, a hotel in Cherry Creek, Denver",
+    description:
+      "A 21+ disco-meets-jungle New Year's Eve party in the hotel ballroom with DJ Buddy Bravo, dancing, casino games with prizes, cocktails, heavy hors d'oeuvres, and a midnight Champagne toast. Tickets start at $175, with an upgraded ticket including the premium open bar at $250. Dress code: disco jungle, think sequins, metallics, bold tropical prints, and statement pieces.",
+  },
+  {
+    id: "nye-2026-sorry-gorgeous",
+    title: "New Year's Eve at Sorry Gorgeous",
+    date: "2026-12-31",
+    location: "Sorry Gorgeous, Denver",
+    description:
+      "Ring in 2027 high above Denver at the rooftop bar, with music, a welcome cocktail, and a festive atmosphere to close out the year. Additional details will be announced soon.",
+    link: "https://sorrygorgeousrooftop.com",
+  },
+  {
+    id: "nye-2026-54thirty",
+    title: "New Year's Eve at 54thirty",
+    date: "2026-12-31",
+    time: "$25 cover per person through the afternoon and night",
+    location: "54thirty, Le Méridien Denver Downtown (20th floor)",
+    description:
+      "Ring in the new year at downtown Denver's highest open-air rooftop bar, with panoramic city and mountain views. Cocktail specials include the Espresso Noir (Belvedere and cold brew) and Holiday Mist (Hennessy VS, orange, lemon, and winter spiced simple), plus neat pours of Don Julio 70 and Hennessy Paradis. A special Champagne menu features Moët Brut, Ruinart 375ML, Moët Rosé, Veuve Rosé, and Dom Pérignon.",
+    link: "https://54thirty.com/things-to-do-downtown-denver-night",
+  },
+  {
+    id: "nye-2026-tipsy-putt",
+    title: "Tipsy Putt's New Year's Eve Celebration",
+    date: "2026-12-31",
+    location: "Tipsy Putt, LoDo, Denver",
+    description:
+      "LoDo's brand new golf social club offers a no-cover NYE celebration with a live DJ and a bubbles toast at midnight. Enjoy interactive mini golf, local beer, and delicious eats.",
+    link: "https://tipsyputt.com",
+  },
+  {
+    id: "nye-2026-st-julien-hollywood",
+    title: "St Julien Hollywood New Year's Eve Party",
+    date: "2026-12-31",
+    location: "St Julien Hotel & Spa, Boulder, CO",
+    description:
+      "Roll out the red carpet for a glamorous New Year's Eve with live entertainment by Top Shelf 5280, an open premium bar, tray-passed hors d'oeuvres, a decadent dessert station, and a midnight Champagne toast. Dress to dazzle; black tie is encouraged. Tickets start at $149. An overnight room package includes St Julien accommodations and two tickets to the party.",
+  },
+  {
+    id: "nye-2026-punch-bowl-midnight-rodeo",
+    title: "Midnight Rodeo NYE Celebration at Punch Bowl Social",
+    date: "2026-12-31",
+    location: "Punch Bowl Social, Denver",
+    description:
+      "Send off 2026 with one last rodeo: the Midnight Rodeo NYE Bash brings Music Bingo, themed cocktails, pop-up vendors, and a Champagne toast at midnight. DJ Staralis spins, and flash tattoos from Little Black Church are available for purchase. Tickets are $30 in advance or $35 at the door and include a welcome cocktail. 21+.",
+  },
+  {
+    id: "nye-2026-punch-bowl-noon-years",
+    title: "Family-Friendly Noon Year's Eve at Punch Bowl Social",
+    date: "2026-12-31",
+    time: "11:00 AM-1:00 PM",
+    location: "Punch Bowl Social, Denver",
+    description:
+      "A kid-friendly countdown to noon with music, festive vendors, interactive activities, DIY crafts, free bowling, party favors, and a ginger ale toast to 2027. Tickets are $7 per guest, and kids under two are free.",
+  },
 ];
