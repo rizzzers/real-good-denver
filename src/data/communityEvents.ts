@@ -2645,6 +2645,7 @@ export const communityEvents: CommunityEvent[] = [
     location: "Magnolia Lounge, Magnolia Hotel Denver, A Tribute Portfolio Hotel",
     description:
       "Bring your four-legged best friend for an afternoon of holiday cheer with photos with Santa, live music, giveaways, and festive fun, plus seasonal cocktails for humans available for purchase. Admission is complimentary and RSVPs are requested.",
+    link: "http://www.magnoliahotels.com/denver/experiences/?eventId=santa-paws-a-holiday-yappy-hour-",
   },
   {
     id: "the-salty-x-tache-limited-menu-2026-11-13",
@@ -2886,5 +2887,125 @@ export const communityEvents: CommunityEvent[] = [
     description:
       "Two of Arvada's craft beverage producers share a parking lot, so The Curated Barrel Project and Odyssey Beerwerks team up for a progressive tasting that starts with whiskey and ends with beer. For $10: at CBP, a guided tasting with Master Curator Jake Norris of the 7-year high-rye bourbon alongside a specialty barrel-finished expression, then at Odyssey, a full pour of any beer on the menu. Big Belly Brothers BBQ will be on-site for supper. For holiday gift shopping, CBP offers 10% off all bottle purchases and full memberships (local pickup), and Odyssey offers 10% off four-packs and six-packs to-go.",
     link: "https://www.tickettailor.com/events/thecuratedbarrelproject/2536322",
+  },
+  {
+    id: "little-blue-pigeon-thousand-little-wishes-2026",
+    title: "A Thousand Little Wishes at Little Blue Pigeon",
+    date: "2026-12-31",
+    time: "Dec. 1-31",
+    location: "Little Blue Pigeon, Larimer Square, Denver",
+    description:
+      "Little Blue Pigeon invites the Larimer Square community to take part in a holiday installation celebrating hopes and dreams for the new year. Throughout December, customers can write down a wish, hope, or dream for 2027, which gets added to the bookstore's front windows with the goal of collecting 1,000 wishes before the new year. The display features cascading cream-colored cards, blue ribbons, greenery, and twinkling lights.",
+  },
+  {
+    id: "little-blue-pigeon-christmas-post-office-2026",
+    title: "The Little Blue Pigeon Christmas Post Office",
+    date: "2026-12-31",
+    time: "Dec. 1-31",
+    location: "Little Blue Pigeon, Larimer Square, Denver",
+    description:
+      "A cozy Christmas writing station at Little Blue Pigeon throughout December, inviting customers to slow down and share a heartfelt note with someone special. The bookstore provides festive stationery for holiday letters and will mail a limited number of letters on guests' behalf.",
+  },
+  {
+    id: "warwick-denver-gattara-holiday-market-2026-12-03",
+    title: "Holiday Market at Warwick Denver",
+    date: "2026-12-03",
+    time: "5:30-8:00 PM",
+    location: "Warwick Denver, Denver",
+    description:
+      "Warwick Denver and its on-site restaurant Gattara host a holiday market in the hotel lobby with gifts from local artisans, including succulents from Eleph Succulent Events, plant-based bath and body care from Laced by Lucid, permanent jewelry from Jewelry by AB, and hand-poured coconut wax candles from SEQNTL. Gattara offers a complimentary charcuterie board, with festive cocktails and mocktails for purchase. Tickets and parking are free, and guests are encouraged to reserve a spot via Eventbrite.",
+  },
+  {
+    id: "papi-noel-holiday-market-ay-papi-aviano-2026-12-03",
+    title: "Ay Papi and Aviano's Papi Noel Holiday Market",
+    date: "2026-12-03",
+    time: "5:00-9:00 PM",
+    location: "Ay Papi, Cherry Creek, Denver",
+    description:
+      "Holiday shopping gets a tropical makeover at Ay Papi's Papi Noel Holiday Market, with local merchandise vendors, festive drinks, live music, and food. A charitable component benefits Servicios de la Raza: bring a toy to donate to support families in need.",
+    link: "https://aypapidenver.com",
+  },
+  {
+    id: "local-jones-holiday-tea-2026-12-05",
+    title: "Holiday Tea at Local Jones",
+    date: "2026-12-05",
+    time: "12:00-5:00 PM (limited seating)",
+    location: "Local Jones, Denver",
+    description:
+      "A timeless afternoon tea tradition for friends and family, with a selection of teas, savory bites, and sweet treats. $70 for adults and $30 for children. Offered Dec. 5-6, 12-13, and 19-20. Reservations are highly encouraged.",
+  },
+  {
+    id: "local-jones-holiday-tea-2026-12-06",
+    title: "Holiday Tea at Local Jones",
+    date: "2026-12-06",
+    time: "12:00-5:00 PM (limited seating)",
+    location: "Local Jones, Denver",
+    description:
+      "A timeless afternoon tea tradition for friends and family, with a selection of teas, savory bites, and sweet treats. $70 for adults and $30 for children. Offered Dec. 5-6, 12-13, and 19-20. Reservations are highly encouraged.",
+  },
+  {
+    id: "local-jones-holiday-tea-2026-12-12",
+    title: "Holiday Tea at Local Jones",
+    date: "2026-12-12",
+    time: "12:00-5:00 PM (limited seating)",
+    location: "Local Jones, Denver",
+    description:
+      "A timeless afternoon tea tradition for friends and family, with a selection of teas, savory bites, and sweet treats. $70 for adults and $30 for children. Offered Dec. 5-6, 12-13, and 19-20. Reservations are highly encouraged.",
+  },
+  {
+    id: "local-jones-holiday-tea-2026-12-13",
+    title: "Holiday Tea at Local Jones",
+    date: "2026-12-13",
+    time: "12:00-5:00 PM (limited seating)",
+    location: "Local Jones, Denver",
+    description:
+      "A timeless afternoon tea tradition for friends and family, with a selection of teas, savory bites, and sweet treats. $70 for adults and $30 for children. Offered Dec. 5-6, 12-13, and 19-20. Reservations are highly encouraged.",
+  },
+  {
+    id: "local-jones-holiday-tea-2026-12-19",
+    title: "Holiday Tea at Local Jones",
+    date: "2026-12-19",
+    time: "12:00-5:00 PM (limited seating)",
+    location: "Local Jones, Denver",
+    description:
+      "A timeless afternoon tea tradition for friends and family, with a selection of teas, savory bites, and sweet treats. $70 for adults and $30 for children. Offered Dec. 5-6, 12-13, and 19-20. Reservations are highly encouraged.",
+  },
+  {
+    id: "local-jones-holiday-tea-2026-12-20",
+    title: "Holiday Tea at Local Jones",
+    date: "2026-12-20",
+    time: "12:00-5:00 PM (limited seating)",
+    location: "Local Jones, Denver",
+    description:
+      "A timeless afternoon tea tradition for friends and family, with a selection of teas, savory bites, and sweet treats. $70 for adults and $30 for children. Offered Dec. 5-6, 12-13, and 19-20. Reservations are highly encouraged.",
+  },
+  {
+    id: "polar-bear-express-holiday-brunch-singalong-senor-bear-2026-12-06",
+    title: "Polar Bear Express Holiday Brunch & Singalong at Señor Bear",
+    date: "2026-12-06",
+    time: "Brunch 10:00 AM-2:00 PM; singalong 11:00 AM-1:00 PM",
+    location: "Señor Bear, Denver",
+    description:
+      "Put on your favorite holiday pajamas for a festive brunch with seasonal cocktails like eggnog, coquito, and horchata, plus live piano from Jon Herman for singing along (requests welcome). Dogs are welcome on the patio. Señor Bear is collecting donation items for Servicios de La Raza: bring a requested item and get a holiday beverage. Reservations are available on OpenTable.",
+    link: "https://senorbeardenver.com",
+  },
+  {
+    id: "aviano-champagne-lounge-detroit-street-2026-12-11",
+    title: "Champagne Lounge at Aviano Coffee Detroit Street",
+    date: "2026-12-11",
+    time: "Dec. 11-13, 4:00-9:00 PM",
+    location: "Aviano Coffee, Detroit Street, Denver",
+    description:
+      "Coffee meets Champagne at Aviano's three-day Champagne Lounge, with champagne, espresso martinis, holiday drinks, pastries, and music for a bit of evening sparkle.",
+    link: "https://avianocoffee.com",
+  },
+  {
+    id: "hot-cocoa-holiday-chapters-little-blue-pigeon-2026-12-19",
+    title: "Hot Cocoa & Holiday Chapters at Little Blue Pigeon",
+    date: "2026-12-19",
+    time: "Dec. 19-20",
+    location: "Little Blue Pigeon, Larimer Square, Denver",
+    description:
+      "A cozy last-minute shopping weekend with thoughtful gifts, bookseller recommendations, and literary-inspired stocking stuffers. Browse a curated selection of books and unique finds with personalized recommendations from the team, and warm up at a hot cocoa station made in collaboration with Huckleberry Roasters.",
   },
 ];
