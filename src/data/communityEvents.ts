@@ -2833,4 +2833,49 @@ export const communityEvents: CommunityEvent[] = [
       "An interactive, family-friendly holiday experience from Audacious Immersive, set inside the fantastical headquarters of the Van Helsing Society. Santa has a surplus of elves this Christmas, and they're looking for other magical holiday figures who could use a little extra help. Each Sunday, meet a different legendary character from holiday folklore for interactive storytelling, character encounters, photo opportunities, and themed activities inspired by traditions from around the world. Festive treats and specialty holiday mocktails are available for purchase. At the end of each visit, help Santa's elves decide whether their special guest deserves some extra Christmas assistance. A magical alternative to the traditional Santa visit. This week's guest: the Kallikantzaros, a mischievous Greek Christmas goblin who emerges during the twelve days of Christmas to cause holiday mayhem.",
     link: "https://www.audaciousimmersive.com/yuletide-creature-christmas",
   },
+  {
+    id: "the-salty-hanukkah-sufganiyot-2026",
+    title: "The Salty's Hanukkah Sufganiyot",
+    date: "2026-12-04",
+    time: "Dec. 4-13",
+    location: "The Salty, Denver",
+    description:
+      "For Hanukkah, The Salty offers limited-time sufganiyot: its signature 24-hour brioche dough, fried, filled with strawberry jam, and tossed in powdered sugar. $3.50 each. Available for catering and large orders through The Salty's website.",
+  },
+  {
+    id: "the-salty-11th-birthday-flan-donut-2026",
+    title: "The Salty's 11th Birthday: Flan Donut",
+    date: "2026-12-14",
+    time: "Dec. 14-20",
+    location: "The Salty, Denver",
+    description:
+      "The Salty celebrates its birthday with a special donut that harkens to the brand's Cuban American roots. The Flan Donut, its most popular seasonal donut, is made with 24-hour brioche and a salted caramel glaze, layered with flan cream and topped with a slice of house-made flan. $4.95.",
+  },
+  {
+    id: "the-salty-christmas-cookie-donuts-2026",
+    title: "The Salty's Christmas Cookie Donuts",
+    date: "2026-12-21",
+    time: "Dec. 21-27 (pre-orders Dec. 4-17)",
+    location: "The Salty, Denver",
+    description:
+      "A limited-time lineup inspired by classic Christmas cookie flavors: a gingerbread cookie donut (gingerbread brioche, vanilla bean icing, white chocolate drizzle, sanding sugar), a chocolate crinkle cookie donut (chocolate cake donut with powdered sugar), a sugar cookie donut (sugar cookie ganache, buttercream frosting, sprinkles), and a mixed berry cheesecake cookie donut (raspberry and strawberry jam, shortbread cookie, cream cheese glaze). $7 each. Pre-orders are open Dec. 4 through 17 on The Salty's website.",
+  },
+  {
+    id: "the-salty-new-years-eve-donuts-2026",
+    title: "The Salty's New Year's Eve Donut and Drink",
+    date: "2026-12-31",
+    time: "Dec. 31-Jan. 1 only",
+    location: "The Salty, Denver",
+    description:
+      "Ring in 2027 with a limited-time Espresso Martini Donut (a mini 24-hour brioche dipped in espresso glaze, filled with whipped coffee cream, and topped with espresso bean-shaped chocolate) and a New Year's Drink of espresso, vanilla bean syrup, and Strangewater shaken over ice and topped with espresso bean-shaped chocolate.",
+  },
+  {
+    id: "the-salty-december-seasonal-lattes-donuts-2026",
+    title: "The Salty's December Seasonal Lattes and Donuts",
+    date: "2026-12-07",
+    time: "Lattes Dec. 7-Jan. 3; Caramel Apple Donut through Jan. 3",
+    location: "The Salty, Denver",
+    description:
+      "Two seasonal lattes, each available as espresso or matcha for $8.50: the Starlight Apple Pie Latte (salted caramel, caramelized apple syrup, milk, melted ice cream soft top, and puff pastry stars) and the Honey & Cardamom Bun Latte (honey and cardamom syrup, milk, honey whip, and bee pollen). Also the Caramel Apple Donut (24-hour brioche with green apple and salted caramel glazes and a leaf-shaped cookie topping), through Jan. 3. The Café Con Leche Donut, filled with whipped coffee cream, dipped in milk glaze, and topped with coffee cake crumbs, is back as a permanent menu item.",
+  },
 ];
