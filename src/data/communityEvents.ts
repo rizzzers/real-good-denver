@@ -2878,4 +2878,13 @@ export const communityEvents: CommunityEvent[] = [
     description:
       "Two seasonal lattes, each available as espresso or matcha for $8.50: the Starlight Apple Pie Latte (salted caramel, caramelized apple syrup, milk, melted ice cream soft top, and puff pastry stars) and the Honey & Cardamom Bun Latte (honey and cardamom syrup, milk, honey whip, and bee pollen). Also the Caramel Apple Donut (24-hour brioche with green apple and salted caramel glazes and a leaf-shaped cookie topping), through Jan. 3. The Café Con Leche Donut, filled with whipped coffee cream, dipped in milk glaze, and topped with coffee cake crumbs, is back as a permanent menu item.",
   },
+  {
+    id: "progressive-whiskey-beer-tasting-curated-barrel-odyssey-2026-12-11",
+    title: "Progressive Whiskey & Beer Tasting",
+    date: "2026-12-11",
+    location: "The Curated Barrel Project, 5525 W 56th Ave Ste 400, Arvada, CO 80002",
+    description:
+      "Two of Arvada's craft beverage producers share a parking lot, so The Curated Barrel Project and Odyssey Beerwerks team up for a progressive tasting that starts with whiskey and ends with beer. For $10: at CBP, a guided tasting with Master Curator Jake Norris of the 7-year high-rye bourbon alongside a specialty barrel-finished expression, then at Odyssey, a full pour of any beer on the menu. Big Belly Brothers BBQ will be on-site for supper. For holiday gift shopping, CBP offers 10% off all bottle purchases and full memberships (local pickup), and Odyssey offers 10% off four-packs and six-packs to-go.",
+    link: "https://www.tickettailor.com/events/thecuratedbarrelproject/2536322",
+  },
 ];
