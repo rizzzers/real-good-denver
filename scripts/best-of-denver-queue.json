@@ -768,9 +768,10 @@
       "Denver Bars"
     ],
     "scheduledFor": null,
-    "status": "pending",
+    "status": "failed",
     "season": "winter",
-    "notAfter": "2026-12-23"
+    "notAfter": "2026-12-23",
+    "failedReason": "Pop-ups rarely have their own Google listing; can't verify 6+ places"
   },
   {
     "slug": "best-new-years-eve-denver",

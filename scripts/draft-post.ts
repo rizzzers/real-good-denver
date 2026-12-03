@@ -275,7 +275,8 @@ async function gatherRedditData(
 async function getCandidateRestaurants(
   entry: QueueEntry,
   redditContext: string,
-  anthropic: Anthropic
+  anthropic: Anthropic,
+  exclude: string[] = []
 ): Promise<string[]> {
   const month = new Date().toLocaleString("en-US", { month: "long", timeZone: "America/Denver" });
   const year = new Date().getFullYear();
@@ -297,7 +298,7 @@ Rules:
 - Strongly prefer places inside Denver proper and the close-in metro. Include a mountain town or Boulder only when the topic is about going there.
 - Only include places you are highly confident are open right now. Skip anything that may have closed or changed hands.
 - Mix well-known institutions with neighborhood gems across different parts of town.
-${hasReddit ? `\nReddit mentions for additional ideas:\n${redditContext.slice(0, 2500)}\n` : ""}
+${exclude.length ? `- Do NOT repeat any of these, already considered: ${exclude.join("; ")}\n` : ""}${hasReddit ? `\nReddit mentions for additional ideas:\n${redditContext.slice(0, 2500)}\n` : ""}
 Output ONLY a JSON array of strings. No explanation, no numbering.
 Example: ["Business Name 1", "Business Name 2"]`,
       },
@@ -489,7 +490,7 @@ async function checkUrlLiveness(
 // ---------------------------------------------------------------------------
 
 const CLOSED_STATUSES = new Set(["CLOSED_PERMANENTLY", "CLOSED_TEMPORARILY"]);
-const MIN_VERIFIED_RESTAURANTS = 7;
+const MIN_VERIFIED_RESTAURANTS = 6;
 
 async function buildVerifiedRestaurantList(
   candidates: string[],
@@ -1168,27 +1169,34 @@ async function main() {
       `      ${verified.length} verified, ${dropped.length} dropped (from file)`
     );
   } else {
-    console.log("[2/7] Getting candidate restaurant names from Claude...");
-    const candidates = await getCandidateRestaurants(
-      entry,
-      redditContext,
-      anthropic
-    );
-    console.log(`      ${candidates.length} candidates: ${candidates.join(", ")}`);
+    // Up to two rounds: if the first batch doesn't leave enough on-topic,
+    // verified places, ask for fresh candidates and pool them.
+    const tried: string[] = [];
+    let pool: VerifiedPlace[] = [];
+    dropped = [];
+    for (let round = 1; round <= 2; round++) {
+      console.log(`[2/7] Getting candidate names from Claude (round ${round})...`);
+      const candidates = (
+        await getCandidateRestaurants(entry, redditContext, anthropic, tried)
+      ).filter((c) => !tried.some((t) => t.toLowerCase() === c.toLowerCase()));
+      tried.push(...candidates);
+      console.log(`      ${candidates.length} candidates: ${candidates.join(", ")}`);
 
-    console.log("[3/7] Verifying via Google Places API...");
-    const result = await buildVerifiedRestaurantList(candidates, placesKey!);
-    verified = result.verified;
-    dropped = result.dropped;
-    console.log(
-      `      Verified: ${verified.length} | Dropped: ${dropped.length}`
-    );
+      console.log("[3/7] Verifying via Google Places API...");
+      const result = await buildVerifiedRestaurantList(candidates, placesKey!);
+      dropped.push(...result.dropped);
+      for (const v of result.verified) {
+        if (!pool.some((p) => p.place_id === v.place_id)) pool.push(v);
+      }
+      console.log(`      Verified: ${result.verified.length} | Dropped: ${result.dropped.length}`);
 
-    console.log("[3b/7] Checking each verified place actually fits the topic...");
-    const fit = await filterRelevantPlaces(entry, verified, anthropic);
-    dropped.push(...fit.dropped);
-    verified = fit.kept;
-    console.log(`      Kept: ${verified.length} | Off-topic: ${fit.dropped.length}`);
+      console.log("[3b/7] Checking each verified place actually fits the topic...");
+      const fit = await filterRelevantPlaces(entry, pool, anthropic);
+      verified = fit.kept;
+      console.log(`      Kept: ${verified.length} | Off-topic: ${fit.dropped.length}`);
+      if (verified.length >= MIN_VERIFIED_RESTAURANTS) break;
+      if (round === 2) dropped.push(...fit.dropped);
+    }
   }
 
   // Step 4: Minimum quality gate
