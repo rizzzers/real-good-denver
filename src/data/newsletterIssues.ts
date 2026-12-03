@@ -8,6 +8,13 @@ export interface NewsletterIssue {
 
 export const newsletterIssues: NewsletterIssue[] = [
   {
+    slug: "denvers-latest-100-000-mycolorado-accounts-exposed-and-a-car-crashed",
+    title: "Denver's latest: 100,000 myColorado accounts exposed, and a car crashed into Wax Trax for the second time this year.",
+    date: "2026-12-03",
+    description: "A data breach exposed roughly 100,000 myColorado accounts, and Wax Trax record store was struck by a car for the second time this year. In other news, Denver flipped one of the safest Republican seats in the country, a Lincoln Park apartment building was foreclosed on, and a Denver developer owes Amazon's landlord $3.6 million. Plus, Denver's pioneering vegan restaurant is closing, a Texas barbecue joint is expanding in Denver, and Cheesman Park could see permanent vehicle-free zones.",
+    htmlFile: "/newsletter-issues/denvers-latest-100-000-mycolorado-accounts-exposed-and-a-car-crashed.html",
+  },
+  {
     slug: "denver-police-had-to-remind-everyone-that-grand-theft-auto-is-still-a",
     title: "Denver police had to remind everyone that grand theft auto is still a felony the minute GTA 6 dropped.",
     date: "2026-11-25",
