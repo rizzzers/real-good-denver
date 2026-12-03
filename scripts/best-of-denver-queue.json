@@ -726,5 +726,652 @@
     "scheduledFor": null,
     "status": "pending",
     "season": "winter"
+  },
+  {
+    "slug": "best-local-holiday-gift-shops-denver",
+    "title": "Best Local Shops in Denver for Holiday Gifts That Don't Scream Airport Kiosk",
+    "category": "lifestyle",
+    "tags": [
+      "Holiday Gifts",
+      "Shopping Local",
+      "Best Of",
+      "Denver"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": "winter",
+    "notAfter": "2026-12-18"
+  },
+  {
+    "slug": "best-holiday-lights-denver",
+    "title": "Best Holiday Lights in Denver, Ranked by How Hard They Go",
+    "category": "activities",
+    "tags": [
+      "Holiday Lights",
+      "Christmas",
+      "Best Of",
+      "Denver"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": "winter",
+    "notAfter": "2026-12-21"
+  },
+  {
+    "slug": "best-holiday-pop-up-bar-denver",
+    "title": "Best Holiday Pop-Up Bar in Denver for Maximum Tinsel Damage",
+    "category": "nightlife",
+    "tags": [
+      "Holiday Bars",
+      "Christmas",
+      "Best Of",
+      "Denver Bars"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": "winter",
+    "notAfter": "2026-12-23"
+  },
+  {
+    "slug": "best-new-years-eve-denver",
+    "title": "Best Place to Ring In New Year's Eve in Denver Without Regretting It",
+    "category": "nightlife",
+    "tags": [
+      "New Year's Eve",
+      "Parties",
+      "Best Of",
+      "Denver Bars"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": "winter",
+    "notBefore": "2026-12-14",
+    "notAfter": "2026-12-30"
+  },
+  {
+    "slug": "best-mocktails-denver",
+    "title": "Best Mocktails in Denver for Dry January (No Sad Sodas Allowed)",
+    "category": "nightlife",
+    "tags": [
+      "Mocktails",
+      "Dry January",
+      "Best Of",
+      "Denver Bars"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": "winter",
+    "notBefore": "2026-12-28",
+    "notAfter": "2027-01-22"
+  },
+  {
+    "slug": "best-dumplings-denver",
+    "title": "Best Dumplings in Denver for Lunar New Year and Every Day After",
+    "category": "food",
+    "tags": [
+      "Dumplings",
+      "Lunar New Year",
+      "Best Of",
+      "Denver"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": "winter",
+    "notBefore": "2027-01-18",
+    "notAfter": "2027-02-05"
+  },
+  {
+    "slug": "best-sports-bar-denver",
+    "title": "Best Sports Bar in Denver to Watch the Big Game",
+    "category": "nightlife",
+    "tags": [
+      "Sports Bar",
+      "Football",
+      "Best Of",
+      "Denver Bars"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": "winter",
+    "notBefore": "2027-01-18",
+    "notAfter": "2027-02-12"
+  },
+  {
+    "slug": "best-valentines-dinner-denver",
+    "title": "Best Valentine's Dinner in Denver That's Actually Worth the Prix Fixe",
+    "category": "food",
+    "tags": [
+      "Valentine's Day",
+      "Date Night",
+      "Best Of",
+      "Denver"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": "winter",
+    "notBefore": "2027-01-25",
+    "notAfter": "2027-02-12"
+  },
+  {
+    "slug": "best-irish-pub-denver",
+    "title": "Best Irish Pub in Denver for St. Patrick's Day and the Other 364",
+    "category": "nightlife",
+    "tags": [
+      "Irish Pub",
+      "St. Patrick's Day",
+      "Best Of",
+      "Denver Bars"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": "spring",
+    "notBefore": "2027-03-01",
+    "notAfter": "2027-03-16"
+  },
+  {
+    "slug": "best-soup-denver",
+    "title": "Best Soup in Denver for When It's 9 Degrees and Dark at 4:30",
+    "category": "food",
+    "tags": [
+      "Soup",
+      "Comfort Food",
+      "Best Of",
+      "Denver"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": "winter"
+  },
+  {
+    "slug": "best-fireplace-bar-denver",
+    "title": "Best Bar With a Fireplace in Denver for Hibernating in Public",
+    "category": "nightlife",
+    "tags": [
+      "Fireplace",
+      "Cozy Bars",
+      "Best Of",
+      "Denver Bars"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": "winter"
+  },
+  {
+    "slug": "best-ice-skating-denver",
+    "title": "Best Ice Skating in Denver for People Who Fall Down a Lot",
+    "category": "activities",
+    "tags": [
+      "Ice Skating",
+      "Winter",
+      "Best Of",
+      "Denver"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": "winter"
+  },
+  {
+    "slug": "best-hot-springs-near-denver",
+    "title": "Best Hot Springs Near Denver Worth the I-70 Gamble",
+    "category": "outdoors",
+    "tags": [
+      "Hot Springs",
+      "Day Trips",
+      "Best Of",
+      "Denver"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": "winter"
+  },
+  {
+    "slug": "best-mac-and-cheese-denver",
+    "title": "Best Mac and Cheese in Denver: Carbs as Climate Control",
+    "category": "food",
+    "tags": [
+      "Mac and Cheese",
+      "Comfort Food",
+      "Best Of",
+      "Denver"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": "winter"
+  },
+  {
+    "slug": "best-whiskey-bar-denver",
+    "title": "Best Whiskey Bar in Denver for Sipping Through a Snowstorm",
+    "category": "nightlife",
+    "tags": [
+      "Whiskey",
+      "Cocktails",
+      "Best Of",
+      "Denver Bars"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": "winter"
+  },
+  {
+    "slug": "best-sledding-hill-denver",
+    "title": "Best Sledding Hill in Denver for Grown Adults With Something to Prove",
+    "category": "outdoors",
+    "tags": [
+      "Sledding",
+      "Winter",
+      "Best Of",
+      "Denver"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": "winter"
+  },
+  {
+    "slug": "best-snow-day-activities-denver",
+    "title": "Best Indoor Things to Do in Denver When It's Dumping Snow",
+    "category": "activities",
+    "tags": [
+      "Snow Day",
+      "Indoor Fun",
+      "Best Of",
+      "Denver"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": "winter"
+  },
+  {
+    "slug": "best-mountain-breakfast-burrito-denver",
+    "title": "Best Breakfast Burrito to Grab on Your Way Up I-70",
+    "category": "food",
+    "tags": [
+      "Breakfast Burrito",
+      "Ski Day",
+      "Best Of",
+      "Denver"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": "winter"
+  },
+  {
+    "slug": "best-tacos-denver",
+    "title": "Best Tacos in Denver, Settled Once and for All (It Won't Be)",
+    "category": "food",
+    "tags": [
+      "Tacos",
+      "Mexican Food",
+      "Best Of",
+      "Denver"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": null
+  },
+  {
+    "slug": "best-cocktail-bar-denver",
+    "title": "Best Cocktail Bar in Denver for Drinks With a Point of View",
+    "category": "nightlife",
+    "tags": [
+      "Cocktails",
+      "Craft Cocktails",
+      "Best Of",
+      "Denver Bars"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": null
+  },
+  {
+    "slug": "best-ethiopian-food-denver",
+    "title": "Best Ethiopian Food in Denver and Aurora (Bring Your Hands)",
+    "category": "food",
+    "tags": [
+      "Ethiopian Food",
+      "Aurora",
+      "Best Of",
+      "Denver"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": null
+  },
+  {
+    "slug": "best-brewery-denver",
+    "title": "Best Brewery in Denver When You've Already Had Every IPA",
+    "category": "nightlife",
+    "tags": [
+      "Breweries",
+      "Craft Beer",
+      "Best Of",
+      "Denver Bars"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": null
+  },
+  {
+    "slug": "best-smothered-burrito-denver",
+    "title": "Best Smothered Burrito in Denver: Knife and Fork Required",
+    "category": "food",
+    "tags": [
+      "Smothered Burrito",
+      "Green Chile",
+      "Best Of",
+      "Denver"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": null
+  },
+  {
+    "slug": "best-speakeasy-denver",
+    "title": "Best Speakeasy in Denver That's Worth Finding the Door",
+    "category": "nightlife",
+    "tags": [
+      "Speakeasy",
+      "Hidden Bars",
+      "Best Of",
+      "Denver Bars"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": null
+  },
+  {
+    "slug": "best-steakhouse-denver",
+    "title": "Best Steakhouse in Denver for When Someone Else Is Paying",
+    "category": "food",
+    "tags": [
+      "Steakhouse",
+      "Splurge",
+      "Best Of",
+      "Denver"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": null
+  },
+  {
+    "slug": "best-comedy-club-denver",
+    "title": "Best Comedy Club in Denver for Laughing at Strangers Professionally",
+    "category": "culture",
+    "tags": [
+      "Comedy",
+      "Nightlife",
+      "Best Of",
+      "Denver"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": null
+  },
+  {
+    "slug": "best-dim-sum-denver",
+    "title": "Best Dim Sum in Denver for a Weekend Cart Ambush",
+    "category": "food",
+    "tags": [
+      "Dim Sum",
+      "Chinese Food",
+      "Best Of",
+      "Denver"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": null
+  },
+  {
+    "slug": "best-wine-bar-denver",
+    "title": "Best Wine Bar in Denver That Won't Make You Feel Dumb",
+    "category": "nightlife",
+    "tags": [
+      "Wine Bar",
+      "Natural Wine",
+      "Best Of",
+      "Denver Bars"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": null
+  },
+  {
+    "slug": "best-birria-denver",
+    "title": "Best Birria in Denver: Dip, Slurp, Repeat",
+    "category": "food",
+    "tags": [
+      "Birria",
+      "Tacos",
+      "Best Of",
+      "Denver"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": null
+  },
+  {
+    "slug": "best-small-music-venue-denver",
+    "title": "Best Small Music Venue in Denver to See a Band Before They Blow Up",
+    "category": "culture",
+    "tags": [
+      "Live Music",
+      "Concerts",
+      "Best Of",
+      "Denver"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": null
+  },
+  {
+    "slug": "best-croissant-denver",
+    "title": "Best Croissant in Denver Worth the Flaky Mess in Your Car",
+    "category": "food",
+    "tags": [
+      "Croissants",
+      "Bakery",
+      "Best Of",
+      "Denver"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": null
+  },
+  {
+    "slug": "best-trivia-night-denver",
+    "title": "Best Trivia Night in Denver for Know-It-Alls",
+    "category": "nightlife",
+    "tags": [
+      "Trivia",
+      "Bar Games",
+      "Best Of",
+      "Denver Bars"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": null
+  },
+  {
+    "slug": "best-deli-sandwich-denver",
+    "title": "Best Deli Sandwich in Denver Stacked Like It Means It",
+    "category": "food",
+    "tags": [
+      "Deli",
+      "Sandwiches",
+      "Best Of",
+      "Denver"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": null
+  },
+  {
+    "slug": "best-karaoke-denver",
+    "title": "Best Karaoke in Denver for Your Unearned Confidence",
+    "category": "nightlife",
+    "tags": [
+      "Karaoke",
+      "Late Night",
+      "Best Of",
+      "Denver Bars"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": null
+  },
+  {
+    "slug": "best-donut-denver",
+    "title": "Best Donut in Denver Worth the Morning Line",
+    "category": "food",
+    "tags": [
+      "Donuts",
+      "Breakfast",
+      "Best Of",
+      "Denver"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": null
+  },
+  {
+    "slug": "best-arcade-bar-denver",
+    "title": "Best Arcade Bar in Denver for Losing to Your Friends at Skee-Ball",
+    "category": "nightlife",
+    "tags": [
+      "Arcade Bar",
+      "Games",
+      "Best Of",
+      "Denver Bars"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": null
+  },
+  {
+    "slug": "best-tasting-menu-denver",
+    "title": "Best Tasting Menu in Denver for a Night You'll Talk About",
+    "category": "food",
+    "tags": [
+      "Tasting Menu",
+      "Fine Dining",
+      "Best Of",
+      "Denver"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": null
+  },
+  {
+    "slug": "best-food-hall-denver",
+    "title": "Best Food Hall in Denver for Groups That Can't Agree",
+    "category": "food",
+    "tags": [
+      "Food Hall",
+      "Groups",
+      "Best Of",
+      "Denver"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": null
+  },
+  {
+    "slug": "best-vegetarian-restaurant-denver",
+    "title": "Best Vegetarian Restaurant in Denver That Carnivores Won't Complain About",
+    "category": "food",
+    "tags": [
+      "Vegetarian",
+      "Plant-Based",
+      "Best Of",
+      "Denver"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": null
+  },
+  {
+    "slug": "best-museum-denver",
+    "title": "Best Museum in Denver for People Who Say They Don't Like Museums",
+    "category": "culture",
+    "tags": [
+      "Museums",
+      "Arts",
+      "Best Of",
+      "Denver"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": null
+  },
+  {
+    "slug": "best-oysters-denver",
+    "title": "Best Oysters in Denver, a Thousand Miles From the Ocean",
+    "category": "food",
+    "tags": [
+      "Oysters",
+      "Seafood",
+      "Best Of",
+      "Denver"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": null
+  },
+  {
+    "slug": "best-climbing-gym-denver",
+    "title": "Best Climbing Gym in Denver for Getting Strong Without Going Outside",
+    "category": "activities",
+    "tags": [
+      "Climbing",
+      "Fitness",
+      "Best Of",
+      "Denver"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": null
+  },
+  {
+    "slug": "best-bowling-alley-denver",
+    "title": "Best Bowling Alley in Denver for Gutter Balls and Cheap Beer",
+    "category": "activities",
+    "tags": [
+      "Bowling",
+      "Night Out",
+      "Best Of",
+      "Denver"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": null
+  },
+  {
+    "slug": "best-bike-trail-denver",
+    "title": "Best Bike Trail in Denver for Your First Ride of the Year",
+    "category": "outdoors",
+    "tags": [
+      "Biking",
+      "Trails",
+      "Best Of",
+      "Denver"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": "spring",
+    "notBefore": "2027-03-20"
+  },
+  {
+    "slug": "best-farmers-market-denver",
+    "title": "Best Farmers Market in Denver for Pretending You Cook",
+    "category": "lifestyle",
+    "tags": [
+      "Farmers Market",
+      "Local Food",
+      "Best Of",
+      "Denver"
+    ],
+    "scheduledFor": null,
+    "status": "pending",
+    "season": "spring",
+    "notBefore": "2027-05-01"
   }
 ]

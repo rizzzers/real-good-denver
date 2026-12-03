@@ -50,7 +50,7 @@ interface QueueEntry {
   tags: string[];
   scheduledFor: string | null;
   status: "pending" | "published" | "failed";
-  season: "summer" | "fall" | "winter" | null;
+  season: "spring" | "summer" | "fall" | "winter" | null;
 }
 
 interface Post {
@@ -276,21 +276,29 @@ async function getCandidateRestaurants(
   redditContext: string,
   anthropic: Anthropic
 ): Promise<string[]> {
+  const month = new Date().toLocaleString("en-US", { month: "long", timeZone: "America/Denver" });
+  const year = new Date().getFullYear();
+  const hasReddit = redditContext.includes("POST 1 ");
   const message = await anthropic.messages.create({
-    model: "claude-haiku-4-5-20251001",
-    max_tokens: 500,
+    model: "claude-sonnet-4-6",
+    max_tokens: 800,
     messages: [
       {
         role: "user",
-        content: `You are a Denver local food expert. List 15 to 18 restaurant names in Denver known for: ${entry.title}
+        content: `You are a Denver local who knows the city's ${entry.category} scene cold. It is ${month} ${year}.
 
-Include a mix of well-known institutions and neighborhood gems. Only include places you are highly confident actually exist as Denver-area restaurants.
+List 15 to 18 Denver-area businesses or places that are genuinely the best answer to this post: "${entry.title}"
+Tags: ${entry.tags.join(", ")}
 
-Reddit mentions for additional ideas:
-${redditContext.slice(0, 2000)}
-
+Rules:
+- Every pick must be specifically good at THIS topic, not just a good restaurant or bar in general. If a place is famous for something else, leave it out.
+- Use each business's exact public name as it appears on Google Maps (no descriptors like "+ Izakaya" unless that is the real name), so it can be looked up.
+- Strongly prefer places inside Denver proper and the close-in metro. Include a mountain town or Boulder only when the topic is about going there.
+- Only include places you are highly confident are open right now. Skip anything that may have closed or changed hands.
+- Mix well-known institutions with neighborhood gems across different parts of town.
+${hasReddit ? `\nReddit mentions for additional ideas:\n${redditContext.slice(0, 2500)}\n` : ""}
 Output ONLY a JSON array of strings. No explanation, no numbering.
-Example: ["Restaurant Name 1", "Restaurant Name 2"]`,
+Example: ["Business Name 1", "Business Name 2"]`,
       },
     ],
   });
@@ -324,6 +332,46 @@ interface PlaceSearchResult {
   user_ratings_total?: number;
 }
 
+const NAME_STOPWORDS = new Set([
+  "the", "a", "an", "and", "of", "at", "on", "in",
+  "denver", "co", "colorado", "llc", "inc",
+]);
+
+function nameTokens(name: string): string[] {
+  return name
+    .normalize("NFD")
+    .replace(/[̀-ͯ]/g, "")
+    .toLowerCase()
+    .replace(/&/g, " and ")
+    .replace(/['’]/g, "")
+    .replace(/[^a-z0-9]+/g, " ")
+    .split(" ")
+    .filter((t) => t && !NAME_STOPWORDS.has(t));
+}
+
+function tokenEq(a: string, b: string): boolean {
+  if (a === b) return true;
+  // Tolerate plurals / short forms ("ramen" vs "ramens", "brew" vs "brewing")
+  return a.length >= 4 && b.length >= 4 && (a.startsWith(b) || b.startsWith(a));
+}
+
+/**
+ * True when a Places result name plausibly IS the candidate business:
+ * the candidate's first distinctive word must appear in the result, and at
+ * least half the words of the shorter name must appear in the other.
+ */
+export function namesMatch(candidate: string, result: string): boolean {
+  const c = nameTokens(candidate);
+  const r = nameTokens(result);
+  if (!c.length || !r.length) {
+    return candidate.trim().toLowerCase() === result.trim().toLowerCase();
+  }
+  if (!r.some((t) => tokenEq(t, c[0]))) return false;
+  const [short, long] = c.length <= r.length ? [c, r] : [r, c];
+  const hits = short.filter((t) => long.some((u) => tokenEq(t, u))).length;
+  return hits / short.length >= 0.5;
+}
+
 async function queryGooglePlaces(
   name: string,
   apiKey: string
@@ -339,10 +387,14 @@ async function queryGooglePlaces(
       );
     }
     if (data.status !== "OK" || !data.results?.length) return null;
-    // Filter to Colorado results, then sort by user_ratings_total so we get
-    // the most-reviewed (typically most central / flagship) branch of chains.
+    // Keep only Colorado results whose NAME actually matches the candidate.
+    // Text Search happily returns a nearby or more popular business when it
+    // can't find the one asked for ("The Sink" -> Sam's No. 3, "Goro Ramen"
+    // -> Sushi Den), and the old most-reviewed sort then picked the impostor.
+    // Among real matches, sort by user_ratings_total so we get the
+    // most-reviewed (typically flagship) branch of chains.
     const coResults = (data.results as any[]).filter(
-      (r) => r.formatted_address?.includes(", CO")
+      (r) => r.formatted_address?.includes(", CO") && namesMatch(name, r.name)
     );
     if (coResults.length === 0) return null;
     coResults.sort(
@@ -541,6 +593,10 @@ async function generatePostContent(
     website: p.website_live ? p.website : null,
   }));
 
+  const hasReddit = redditContext.includes("POST 1 ");
+  const month = new Date().toLocaleString("en-US", { month: "long", timeZone: "America/Denver" });
+  const year = new Date().getFullYear();
+
   const systemPrompt = `You are writing for Real Good Denver, a witty, opinionated local guide.
 
 ${TONE_EXAMPLES}
@@ -553,9 +609,13 @@ ABSOLUTE RULES:
 4. QUOTES: NEVER use inline quoted strings like 'this' or "this" to attribute opinions to people or communities.
    The ONLY format for a direct quote is a Markdown blockquote (> line). Only use a > blockquote when the text appears
    VERBATIM in the Reddit context. Otherwise, paraphrase the sentiment in plain prose — no quotation marks at all.
-5. REDDIT VOICE: Weave in at least 2–3 references to community sentiment from r/Denver or r/DenverFood.
+${hasReddit
+    ? `5. REDDIT VOICE: Weave in 2–3 references to community sentiment from r/Denver or r/DenverFood, ONLY where the Reddit context below actually supports it.
    Use loose attribution like "locals on r/Denver", "r/DenverFood regulars", "a well-upvoted thread on r/Denver", etc.
-   Do NOT use blockquotes for these — just incorporate them naturally into the prose.
+   Do NOT use blockquotes for these — just incorporate them naturally into the prose.`
+    : `5. NO COMMUNITY CLAIMS: No Reddit data is available for this post. Do NOT mention Reddit, r/Denver, "locals say", or any claim about what other people think. Write from your own confident, opinionated voice instead, and use no blockquotes.`}
+13. TIMELINESS: It is ${month} ${year}. Write for someone reading it right now: mention seasonal angles where they fit, and never reference a past date as upcoming. Do not invent hours, prices of specific items, events, or menu items you are not confident about; describe what a place is known for instead.
+14. For each spot, say concretely WHY it earns its spot for this specific topic (the dish, drink, setting, or experience), not generic praise.
 6. RESTAURANTS WITH NO OFFICIAL WEBSITE (website is null in the JSON): Format as **Name** (bold only, no hyperlink).
    Still list the address as plain text. Do NOT invent or guess a URL.
 7. RESTAURANTS WITH AN OFFICIAL WEBSITE (website is a URL in the JSON): Format as **[Name](website)**.
@@ -574,8 +634,9 @@ Tags: ${entry.tags.join(", ")}
 VERIFIED RESTAURANT DATA — copy name, address, website VERBATIM:
 ${JSON.stringify(placesForPrompt, null, 2)}
 
-REDDIT COMMUNITY CONTEXT — use for local color. Direct > blockquotes must match verbatim text here:
-${redditContext}`;
+${hasReddit
+    ? `REDDIT COMMUNITY CONTEXT — use for local color. Direct > blockquotes must match verbatim text here:\n${redditContext}`
+    : "REDDIT COMMUNITY CONTEXT: none available for this post."}`;
 
   const message = await anthropic.messages.create({
     model: "claude-sonnet-4-6",
@@ -863,7 +924,8 @@ Under 200 characters. Output ONLY the prompt.`,
   for (let attempt = 1; attempt <= maxAttempts; attempt++) {
     try {
       const response = await openai.images.generate({
-        model: "gpt-image-1",
+        // gpt-image-1 was retired by OpenAI (400 "model does not exist", Dec 2026)
+        model: "gpt-image-2",
         prompt: imagePrompt,
         n: 1,
         size: "1536x1024",

@@ -43,7 +43,7 @@ interface QueueEntry {
   tags: string[];
   scheduledFor: string | null;
   status: "pending" | "published" | "failed";
-  season: "summer" | "fall" | "winter" | null;
+  season: "spring" | "summer" | "fall" | "winter" | null;
   publishedAt?: string;
 }
 

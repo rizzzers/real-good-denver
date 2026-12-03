@@ -26,8 +26,11 @@ interface QueueEntry {
   tags: string[];
   scheduledFor: string | null;
   status: "pending" | "published" | "failed";
-  season: "summer" | "fall" | "winter" | null;
+  season: "spring" | "summer" | "fall" | "winter" | null;
   publishedAt?: string;
+  /** Optional window (YYYY-MM-DD, inclusive, Denver dates) for timely posts. */
+  notBefore?: string;
+  notAfter?: string;
 }
 
 // ---------------------------------------------------------------------------
@@ -42,11 +45,36 @@ function getCurrentSeason(date: Date): "spring" | "summer" | "fall" | "winter" {
   return "winter";
 }
 
+function denverDateStr(date: Date): string {
+  // en-CA formats as YYYY-MM-DD
+  return date.toLocaleDateString("en-CA", { timeZone: "America/Denver" });
+}
+
 function isEntrySchedulable(entry: QueueEntry, today: Date): boolean {
+  const d = denverDateStr(today);
+  if (entry.notBefore && d < entry.notBefore) return false;
+  if (entry.notAfter && d > entry.notAfter) return false;
   if (!entry.season) return true; // non-seasonal: always eligible
   const season = getCurrentSeason(today);
   return entry.season === season;
 }
+
+/**
+ * Pick order: entries with a date window that closes soonest go first (so a
+ * holiday post never misses its window), then everything else in queue order.
+ */
+function eligibleEntries(queue: QueueEntry[], today: Date): QueueEntry[] {
+  const eligible = queue.filter(
+    (e) => e.status === "pending" && isEntrySchedulable(e, today)
+  );
+  const timed = eligible
+    .filter((e) => e.notAfter)
+    .sort((a, b) => a.notAfter!.localeCompare(b.notAfter!));
+  const rest = eligible.filter((e) => !e.notAfter);
+  return [...timed, ...rest];
+}
+
+const MAX_ATTEMPTS_PER_RUN = 3;
 
 // ---------------------------------------------------------------------------
 // Logging
@@ -123,39 +151,45 @@ async function main() {
     log("Catch-up run: nothing published yet today. Proceeding with publish.");
   }
 
-  // Find the first pending entry that is in-season
-  const next = queue.find(
-    (e) => e.status === "pending" && isEntrySchedulable(e, today)
-  );
+  const candidates = eligibleEntries(queue, today);
 
-  if (!next) {
+  if (candidates.length === 0) {
     const season = getCurrentSeason(today);
     log(
       `No eligible pending posts found. Current season: ${season}. ` +
-        `Seasonal posts outside their window are skipped. Queue may be exhausted.`
+        `Seasonal or date-windowed posts outside their window are skipped. Queue may be exhausted.`
     );
     process.exit(0);
   }
 
-  log(
-    `Selected: "${next.title}" (slug: ${next.slug}, season: ${next.season ?? "any"})`
-  );
   if (dryRun) log("DRY RUN MODE: git push will be skipped.");
 
-  try {
-    log("--- Step 1: Draft ---");
-    runScript("draft-post.ts", [next.slug], log);
+  // If one post fails (bad candidates, API hiccup), try the next eligible one
+  // instead of leaving the whole schedule blocked behind it. Failed entries
+  // stay "pending" so a transient error doesn't permanently skip them.
+  for (const next of candidates.slice(0, MAX_ATTEMPTS_PER_RUN)) {
+    log(
+      `Selected: "${next.title}" (slug: ${next.slug}, season: ${next.season ?? "any"}` +
+        `${next.notAfter ? `, window ends ${next.notAfter}` : ""})`
+    );
+    try {
+      log("--- Step 1: Draft ---");
+      runScript("draft-post.ts", [next.slug], log);
 
-    log("--- Step 2: Publish ---");
-    const publishArgs = [next.slug];
-    if (dryRun) publishArgs.push("--dry-run");
-    runScript("publish-post.ts", publishArgs, log);
+      log("--- Step 2: Publish ---");
+      const publishArgs = [next.slug];
+      if (dryRun) publishArgs.push("--dry-run");
+      runScript("publish-post.ts", publishArgs, log);
 
-    log(`--- Done: "${next.title}" published successfully. ---`);
-  } catch (err) {
-    log(`--- FAILED: "${next.title}" encountered an error. See above. ---`);
-    process.exit(1);
+      log(`--- Done: "${next.title}" published successfully. ---`);
+      return;
+    } catch {
+      log(`--- FAILED: "${next.title}" encountered an error. See above. Trying next eligible post. ---`);
+    }
   }
+
+  log(`--- All attempted posts failed this run. ---`);
+  process.exit(1);
 }
 
 main().catch((err) => {
