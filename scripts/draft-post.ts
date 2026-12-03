@@ -75,6 +75,7 @@ export interface VerifiedPlace {
   website_live: boolean;
   business_status: string;
   place_id: string;
+  types?: string[];
 }
 
 interface DroppedRestaurant {
@@ -330,11 +331,23 @@ interface PlaceSearchResult {
   formatted_address: string;
   business_status?: string;
   user_ratings_total?: number;
+  types?: string[];
 }
 
 const NAME_STOPWORDS = new Set([
   "the", "a", "an", "and", "of", "at", "on", "in",
-  "denver", "co", "colorado", "llc", "inc",
+  "denver", "denvers", "co", "colorado", "llc", "inc",
+]);
+
+// Google Places types that are never a "Best of Denver" answer. Text Search
+// sometimes lands on a salon or office that shares a word with the candidate
+// ("Goldyn" -> Salon Goldyn).
+const UNRELATED_PLACE_TYPES = new Set([
+  "hair_care", "beauty_salon", "real_estate_agency", "lawyer", "dentist",
+  "doctor", "hospital", "insurance_agency", "accounting", "car_dealer",
+  "car_repair", "car_wash", "gas_station", "bank", "atm", "storage",
+  "moving_company", "plumber", "electrician", "roofing_contractor",
+  "general_contractor", "local_government_office", "post_office",
 ]);
 
 function nameTokens(name: string): string[] {
@@ -367,9 +380,12 @@ export function namesMatch(candidate: string, result: string): boolean {
     return candidate.trim().toLowerCase() === result.trim().toLowerCase();
   }
   if (!r.some((t) => tokenEq(t, c[0]))) return false;
-  const [short, long] = c.length <= r.length ? [c, r] : [r, c];
-  const hits = short.filter((t) => long.some((u) => tokenEq(t, u))).length;
-  return hits / short.length >= 0.5;
+  const cHits = c.filter((t) => r.some((u) => tokenEq(t, u))).length;
+  const rHits = r.filter((t) => c.some((u) => tokenEq(t, u))).length;
+  // Most of the candidate must be in the result, and the result can't be a
+  // much longer, different name that merely shares one word
+  // ("Denver Flea" -> Mile High Flea Market).
+  return cHits / c.length >= 0.5 && rHits / r.length >= 1 / 3;
 }
 
 async function queryGooglePlaces(
@@ -394,7 +410,10 @@ async function queryGooglePlaces(
     // Among real matches, sort by user_ratings_total so we get the
     // most-reviewed (typically flagship) branch of chains.
     const coResults = (data.results as any[]).filter(
-      (r) => r.formatted_address?.includes(", CO") && namesMatch(name, r.name)
+      (r) =>
+        r.formatted_address?.includes(", CO") &&
+        namesMatch(name, r.name) &&
+        !(r.types || []).some((t: string) => UNRELATED_PLACE_TYPES.has(t))
     );
     if (coResults.length === 0) return null;
     coResults.sort(
@@ -407,6 +426,7 @@ async function queryGooglePlaces(
       formatted_address: r.formatted_address,
       business_status: r.business_status,
       user_ratings_total: r.user_ratings_total,
+      types: r.types || [],
     };
   } catch (err: any) {
     if (err.message?.startsWith("Google Places API denied")) throw err;
@@ -547,6 +567,7 @@ async function buildVerifiedRestaurantList(
       website_live: websiteLive,
       business_status: searchResult.business_status || "OPERATIONAL",
       place_id: searchResult.place_id,
+      types: searchResult.types,
     });
 
     const urlLabel = websiteLive ? rawWebsite : "(using Google Maps link)";
@@ -554,6 +575,64 @@ async function buildVerifiedRestaurantList(
   }
 
   return { verified, dropped };
+}
+
+// ---------------------------------------------------------------------------
+// Relevance gate: drop verified places that exist but don't fit the topic
+// ---------------------------------------------------------------------------
+
+const MAX_PLACES_PER_POST = 10;
+
+async function filterRelevantPlaces(
+  entry: QueueEntry,
+  verified: VerifiedPlace[],
+  anthropic: Anthropic
+): Promise<{ kept: VerifiedPlace[]; dropped: DroppedRestaurant[] }> {
+  if (verified.length === 0) return { kept: [], dropped: [] };
+  const list = verified
+    .map(
+      (p, i) =>
+        `${i}. ${p.name} | ${p.formatted_address} | Google types: ${(p.types || []).slice(0, 4).join(", ")}`
+    )
+    .join("\n");
+  const message = await anthropic.messages.create({
+    model: "claude-sonnet-4-6",
+    max_tokens: 400,
+    messages: [
+      {
+        role: "user",
+        content: `These places were found on Google Maps for a Denver "best of" post titled: "${entry.title}"
+
+${list}
+
+Pick the places a knowledgeable Denver local would genuinely recommend for THIS specific topic, best first, at most ${MAX_PLACES_PER_POST}.
+Leave out any place that is the wrong kind of business, is only loosely related to the topic, is a generic national chain, or is too far from Denver for the topic. When unsure, leave it out.
+
+Output ONLY a JSON array of the index numbers to keep, best first. Example: [3, 0, 7]`,
+      },
+    ],
+  });
+  const text = message.content[0].type === "text" ? message.content[0].text : "[]";
+  let order: number[] = [];
+  try {
+    order = JSON.parse(text.slice(text.indexOf("["), text.lastIndexOf("]") + 1));
+  } catch {
+    // If the gate itself fails, fall back to the verified list unchanged.
+    return { kept: verified.slice(0, MAX_PLACES_PER_POST), dropped: [] };
+  }
+  const seen = new Set<number>();
+  const kept: VerifiedPlace[] = [];
+  for (const i of order) {
+    if (Number.isInteger(i) && verified[i] && !seen.has(i) && kept.length < MAX_PLACES_PER_POST) {
+      seen.add(i);
+      kept.push(verified[i]);
+    }
+  }
+  const dropped = verified
+    .filter((_, i) => !seen.has(i))
+    .map((p) => ({ name: p.name, reason: "Off-topic for this post (relevance gate)" }));
+  dropped.forEach((d) => console.log(`    OFF-TOPIC: ${d.name}`));
+  return { kept, dropped };
 }
 
 // ---------------------------------------------------------------------------
@@ -1104,6 +1183,12 @@ async function main() {
     console.log(
       `      Verified: ${verified.length} | Dropped: ${dropped.length}`
     );
+
+    console.log("[3b/7] Checking each verified place actually fits the topic...");
+    const fit = await filterRelevantPlaces(entry, verified, anthropic);
+    dropped.push(...fit.dropped);
+    verified = fit.kept;
+    console.log(`      Kept: ${verified.length} | Off-topic: ${fit.dropped.length}`);
   }
 
   // Step 4: Minimum quality gate
