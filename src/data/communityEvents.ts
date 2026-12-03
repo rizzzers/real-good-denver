@@ -2396,11 +2396,12 @@ export const communityEvents: CommunityEvent[] = [
   {
     id: "fezziwigs-christmas-party-hotel-monaco-2026",
     title: "Fezziwig's Christmas Party at Kimpton Hotel Monaco",
-    date: "2026-12-01",
-    time: "Dec. 1-Jan. 1, Tue-Sat 5:00-9:00 PM",
+    date: "2026-12-31",
+    time: "Dec. 1-31, Tue-Sat 5:00-9:00 PM (including Christmas Day)",
     location: "Kimpton Hotel Monaco Denver",
     description:
-      "A Christmas Carol-inspired holiday pop-up named for the jolly host of Dickens' famous Christmas Eve ball. Candlelit Victorian London décor, small bites from Panzano, and holiday cocktails, including the Smoking Bishop, the warm, spiced wine-and-port punch Scrooge shares at the end of the story. An easy stop before DCPA's A Christmas Carol, just a few blocks away.",
+      "A Christmas Carol-inspired holiday pop-up named for the jolly host of Dickens' famous Christmas Eve ball, with candlelit Victorian London décor and a Victorian-inspired cocktail menu: The Three Spirits (a Ketel One and Mr Black espresso martini flight following the ghosts who visit Scrooge), The Counting House (a winter mule with Bulleit '87, allspice dram, apple cider, and ginger beer), Ghost of Christmas Present (an Astral Blanco margarita with cranberry and rosemary), and Tiny Tim's Treat (Baileys in an edible chocolate cup). Hot drinks include Fezziwig's Fireside (hot buttered Bulleit Bourbon), The Smoking Bishop (the mulled wine Scrooge offers Bob Cratchit), and Tiny Tim's Cocoa, served zero proof or with a shot of Baileys. Small bites from Panzano Executive Chef Giovanni Lanzante include pumpkin arancini, Calabrian quail knots, a poached pear and gorgonzola tart, and winter bruschetta with whipped ricotta, cranberries, and prosciutto, with zeppole to finish. Pose for photos at a recreation of Scrooge's desk. Throughout the run, Fezziwig's gives away tickets to DCPA's A Christmas Carol, a few blocks away, along with cast-signed copies of the book from Little Blue Pigeon.",
+    link: "https://www.monaco-denver.com/",
   },
   {
     id: "turkey-day-5k-frisco-2026",
