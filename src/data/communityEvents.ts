@@ -2394,16 +2394,6 @@ export const communityEvents: CommunityEvent[] = [
     link: "https://54thirty.com/things-to-do-downtown-denver-night",
   },
   {
-    id: "fezziwigs-christmas-party-hotel-monaco-2026",
-    title: "Fezziwig's Christmas Party at Kimpton Hotel Monaco",
-    date: "2026-12-31",
-    time: "Dec. 1-31, Tue-Sat 5:00-9:00 PM (including Christmas Day)",
-    location: "Kimpton Hotel Monaco Denver",
-    description:
-      "A Christmas Carol-inspired holiday pop-up named for the jolly host of Dickens' famous Christmas Eve ball, with candlelit Victorian London décor and a Victorian-inspired cocktail menu: The Three Spirits (a Ketel One and Mr Black espresso martini flight following the ghosts who visit Scrooge), The Counting House (a winter mule with Bulleit '87, allspice dram, apple cider, and ginger beer), Ghost of Christmas Present (an Astral Blanco margarita with cranberry and rosemary), and Tiny Tim's Treat (Baileys in an edible chocolate cup). Hot drinks include Fezziwig's Fireside (hot buttered Bulleit Bourbon), The Smoking Bishop (the mulled wine Scrooge offers Bob Cratchit), and Tiny Tim's Cocoa, served zero proof or with a shot of Baileys. Small bites from Panzano Executive Chef Giovanni Lanzante include pumpkin arancini, Calabrian quail knots, a poached pear and gorgonzola tart, and winter bruschetta with whipped ricotta, cranberries, and prosciutto, with zeppole to finish. Pose for photos at a recreation of Scrooge's desk. Throughout the run, Fezziwig's gives away tickets to DCPA's A Christmas Carol, a few blocks away, along with cast-signed copies of the book from Little Blue Pigeon.",
-    link: "https://www.monaco-denver.com/",
-  },
-  {
     id: "turkey-day-5k-frisco-2026",
     title: "Turkey Day 5K in Frisco",
     date: "2026-11-26",
@@ -3207,5 +3197,215 @@ export const communityEvents: CommunityEvent[] = [
     description:
       "Chef Carrie Baird, a \"Top Chef\" season 15 finalist, \"Beat Bobby Flay\" champion, and James Beard Award semifinalist, brings the brunch favorites of Denver's Fox and the Hen to four-time Michelin Bib Gourmand winner Mister Oso Boulder for a one-weekend pop-up, Dec. 5 and 6. The menu includes the Beat Bobby Flay-Vos (pork green chile huevos rancheros), Fancy Toast (smashed avocado, pickled onion and radish, poached egg, chili crunch, griddled sourdough), Stuffed French Toast (apple butter, cinnamon-maple whipped cream cheese, candied pecans), Tacos Con Huevos, and Hashbrowns, Animal Style. Boozy brunch drinks include the Foxy Mary + Carrie (with string cheese, bacon, and a mini Miller High Life), a Breakfast Shot with whiskey, Frangelico, orange juice, and bacon, and the house-favorite Spaghett (Miller High Life with Aperol and lemon). Reservations are available on OpenTable.",
     link: "https://misteroso.com",
+  },
+  {
+    id: "fezziwigs-christmas-party-hotel-monaco-2026-12-03",
+    title: "Fezziwig's Christmas Party at Kimpton Hotel Monaco",
+    date: "2026-12-03",
+    time: "5:00-9:00 PM",
+    location: "Kimpton Hotel Monaco Denver",
+    description:
+      "A Christmas Carol-inspired holiday pop-up named for the jolly host of Dickens' famous Christmas Eve ball, with candlelit Victorian London décor, a Victorian-inspired cocktail menu (The Three Spirits espresso martini flight, The Counting House winter mule, Ghost of Christmas Present margarita, Tiny Tim's Treat), and hot drinks including Fezziwig's Fireside (hot buttered Bulleit Bourbon), The Smoking Bishop (the mulled wine Scrooge offers Bob Cratchit), and Tiny Tim's Cocoa, served zero proof or with a shot of Baileys. Small bites from Panzano Executive Chef Giovanni Lanzante include pumpkin arancini, Calabrian quail knots, a poached pear and gorgonzola tart, and winter bruschetta, with zeppole to finish. Pose for photos at a recreation of Scrooge's desk. Open Tuesday through Saturday, 5-9 p.m., through Dec. 31, including Christmas Day. Throughout the run, Fezziwig's gives away tickets to DCPA's A Christmas Carol, a few blocks away, and cast-signed copies of the book from Little Blue Pigeon.",
+    link: "https://www.monaco-denver.com/",
+  },
+  {
+    id: "fezziwigs-christmas-party-hotel-monaco-2026-12-04",
+    title: "Fezziwig's Christmas Party at Kimpton Hotel Monaco",
+    date: "2026-12-04",
+    time: "5:00-9:00 PM",
+    location: "Kimpton Hotel Monaco Denver",
+    description:
+      "A Christmas Carol-inspired holiday pop-up named for the jolly host of Dickens' famous Christmas Eve ball, with candlelit Victorian London décor, a Victorian-inspired cocktail menu (The Three Spirits espresso martini flight, The Counting House winter mule, Ghost of Christmas Present margarita, Tiny Tim's Treat), and hot drinks including Fezziwig's Fireside (hot buttered Bulleit Bourbon), The Smoking Bishop (the mulled wine Scrooge offers Bob Cratchit), and Tiny Tim's Cocoa, served zero proof or with a shot of Baileys. Small bites from Panzano Executive Chef Giovanni Lanzante include pumpkin arancini, Calabrian quail knots, a poached pear and gorgonzola tart, and winter bruschetta, with zeppole to finish. Pose for photos at a recreation of Scrooge's desk. Open Tuesday through Saturday, 5-9 p.m., through Dec. 31, including Christmas Day. Throughout the run, Fezziwig's gives away tickets to DCPA's A Christmas Carol, a few blocks away, and cast-signed copies of the book from Little Blue Pigeon.",
+    link: "https://www.monaco-denver.com/",
+  },
+  {
+    id: "fezziwigs-christmas-party-hotel-monaco-2026-12-05",
+    title: "Fezziwig's Christmas Party at Kimpton Hotel Monaco",
+    date: "2026-12-05",
+    time: "5:00-9:00 PM",
+    location: "Kimpton Hotel Monaco Denver",
+    description:
+      "A Christmas Carol-inspired holiday pop-up named for the jolly host of Dickens' famous Christmas Eve ball, with candlelit Victorian London décor, a Victorian-inspired cocktail menu (The Three Spirits espresso martini flight, The Counting House winter mule, Ghost of Christmas Present margarita, Tiny Tim's Treat), and hot drinks including Fezziwig's Fireside (hot buttered Bulleit Bourbon), The Smoking Bishop (the mulled wine Scrooge offers Bob Cratchit), and Tiny Tim's Cocoa, served zero proof or with a shot of Baileys. Small bites from Panzano Executive Chef Giovanni Lanzante include pumpkin arancini, Calabrian quail knots, a poached pear and gorgonzola tart, and winter bruschetta, with zeppole to finish. Pose for photos at a recreation of Scrooge's desk. Open Tuesday through Saturday, 5-9 p.m., through Dec. 31, including Christmas Day. Throughout the run, Fezziwig's gives away tickets to DCPA's A Christmas Carol, a few blocks away, and cast-signed copies of the book from Little Blue Pigeon.",
+    link: "https://www.monaco-denver.com/",
+  },
+  {
+    id: "fezziwigs-christmas-party-hotel-monaco-2026-12-08",
+    title: "Fezziwig's Christmas Party at Kimpton Hotel Monaco",
+    date: "2026-12-08",
+    time: "5:00-9:00 PM",
+    location: "Kimpton Hotel Monaco Denver",
+    description:
+      "A Christmas Carol-inspired holiday pop-up named for the jolly host of Dickens' famous Christmas Eve ball, with candlelit Victorian London décor, a Victorian-inspired cocktail menu (The Three Spirits espresso martini flight, The Counting House winter mule, Ghost of Christmas Present margarita, Tiny Tim's Treat), and hot drinks including Fezziwig's Fireside (hot buttered Bulleit Bourbon), The Smoking Bishop (the mulled wine Scrooge offers Bob Cratchit), and Tiny Tim's Cocoa, served zero proof or with a shot of Baileys. Small bites from Panzano Executive Chef Giovanni Lanzante include pumpkin arancini, Calabrian quail knots, a poached pear and gorgonzola tart, and winter bruschetta, with zeppole to finish. Pose for photos at a recreation of Scrooge's desk. Open Tuesday through Saturday, 5-9 p.m., through Dec. 31, including Christmas Day. Throughout the run, Fezziwig's gives away tickets to DCPA's A Christmas Carol, a few blocks away, and cast-signed copies of the book from Little Blue Pigeon.",
+    link: "https://www.monaco-denver.com/",
+  },
+  {
+    id: "fezziwigs-christmas-party-hotel-monaco-2026-12-09",
+    title: "Fezziwig's Christmas Party at Kimpton Hotel Monaco",
+    date: "2026-12-09",
+    time: "5:00-9:00 PM",
+    location: "Kimpton Hotel Monaco Denver",
+    description:
+      "A Christmas Carol-inspired holiday pop-up named for the jolly host of Dickens' famous Christmas Eve ball, with candlelit Victorian London décor, a Victorian-inspired cocktail menu (The Three Spirits espresso martini flight, The Counting House winter mule, Ghost of Christmas Present margarita, Tiny Tim's Treat), and hot drinks including Fezziwig's Fireside (hot buttered Bulleit Bourbon), The Smoking Bishop (the mulled wine Scrooge offers Bob Cratchit), and Tiny Tim's Cocoa, served zero proof or with a shot of Baileys. Small bites from Panzano Executive Chef Giovanni Lanzante include pumpkin arancini, Calabrian quail knots, a poached pear and gorgonzola tart, and winter bruschetta, with zeppole to finish. Pose for photos at a recreation of Scrooge's desk. Open Tuesday through Saturday, 5-9 p.m., through Dec. 31, including Christmas Day. Throughout the run, Fezziwig's gives away tickets to DCPA's A Christmas Carol, a few blocks away, and cast-signed copies of the book from Little Blue Pigeon.",
+    link: "https://www.monaco-denver.com/",
+  },
+  {
+    id: "fezziwigs-christmas-party-hotel-monaco-2026-12-10",
+    title: "Fezziwig's Christmas Party at Kimpton Hotel Monaco",
+    date: "2026-12-10",
+    time: "5:00-9:00 PM",
+    location: "Kimpton Hotel Monaco Denver",
+    description:
+      "A Christmas Carol-inspired holiday pop-up named for the jolly host of Dickens' famous Christmas Eve ball, with candlelit Victorian London décor, a Victorian-inspired cocktail menu (The Three Spirits espresso martini flight, The Counting House winter mule, Ghost of Christmas Present margarita, Tiny Tim's Treat), and hot drinks including Fezziwig's Fireside (hot buttered Bulleit Bourbon), The Smoking Bishop (the mulled wine Scrooge offers Bob Cratchit), and Tiny Tim's Cocoa, served zero proof or with a shot of Baileys. Small bites from Panzano Executive Chef Giovanni Lanzante include pumpkin arancini, Calabrian quail knots, a poached pear and gorgonzola tart, and winter bruschetta, with zeppole to finish. Pose for photos at a recreation of Scrooge's desk. Open Tuesday through Saturday, 5-9 p.m., through Dec. 31, including Christmas Day. Throughout the run, Fezziwig's gives away tickets to DCPA's A Christmas Carol, a few blocks away, and cast-signed copies of the book from Little Blue Pigeon.",
+    link: "https://www.monaco-denver.com/",
+  },
+  {
+    id: "fezziwigs-christmas-party-hotel-monaco-2026-12-11",
+    title: "Fezziwig's Christmas Party at Kimpton Hotel Monaco",
+    date: "2026-12-11",
+    time: "5:00-9:00 PM",
+    location: "Kimpton Hotel Monaco Denver",
+    description:
+      "A Christmas Carol-inspired holiday pop-up named for the jolly host of Dickens' famous Christmas Eve ball, with candlelit Victorian London décor, a Victorian-inspired cocktail menu (The Three Spirits espresso martini flight, The Counting House winter mule, Ghost of Christmas Present margarita, Tiny Tim's Treat), and hot drinks including Fezziwig's Fireside (hot buttered Bulleit Bourbon), The Smoking Bishop (the mulled wine Scrooge offers Bob Cratchit), and Tiny Tim's Cocoa, served zero proof or with a shot of Baileys. Small bites from Panzano Executive Chef Giovanni Lanzante include pumpkin arancini, Calabrian quail knots, a poached pear and gorgonzola tart, and winter bruschetta, with zeppole to finish. Pose for photos at a recreation of Scrooge's desk. Open Tuesday through Saturday, 5-9 p.m., through Dec. 31, including Christmas Day. Throughout the run, Fezziwig's gives away tickets to DCPA's A Christmas Carol, a few blocks away, and cast-signed copies of the book from Little Blue Pigeon.",
+    link: "https://www.monaco-denver.com/",
+  },
+  {
+    id: "fezziwigs-christmas-party-hotel-monaco-2026-12-12",
+    title: "Fezziwig's Christmas Party at Kimpton Hotel Monaco",
+    date: "2026-12-12",
+    time: "5:00-9:00 PM",
+    location: "Kimpton Hotel Monaco Denver",
+    description:
+      "A Christmas Carol-inspired holiday pop-up named for the jolly host of Dickens' famous Christmas Eve ball, with candlelit Victorian London décor, a Victorian-inspired cocktail menu (The Three Spirits espresso martini flight, The Counting House winter mule, Ghost of Christmas Present margarita, Tiny Tim's Treat), and hot drinks including Fezziwig's Fireside (hot buttered Bulleit Bourbon), The Smoking Bishop (the mulled wine Scrooge offers Bob Cratchit), and Tiny Tim's Cocoa, served zero proof or with a shot of Baileys. Small bites from Panzano Executive Chef Giovanni Lanzante include pumpkin arancini, Calabrian quail knots, a poached pear and gorgonzola tart, and winter bruschetta, with zeppole to finish. Pose for photos at a recreation of Scrooge's desk. Open Tuesday through Saturday, 5-9 p.m., through Dec. 31, including Christmas Day. Throughout the run, Fezziwig's gives away tickets to DCPA's A Christmas Carol, a few blocks away, and cast-signed copies of the book from Little Blue Pigeon.",
+    link: "https://www.monaco-denver.com/",
+  },
+  {
+    id: "fezziwigs-christmas-party-hotel-monaco-2026-12-15",
+    title: "Fezziwig's Christmas Party at Kimpton Hotel Monaco",
+    date: "2026-12-15",
+    time: "5:00-9:00 PM",
+    location: "Kimpton Hotel Monaco Denver",
+    description:
+      "A Christmas Carol-inspired holiday pop-up named for the jolly host of Dickens' famous Christmas Eve ball, with candlelit Victorian London décor, a Victorian-inspired cocktail menu (The Three Spirits espresso martini flight, The Counting House winter mule, Ghost of Christmas Present margarita, Tiny Tim's Treat), and hot drinks including Fezziwig's Fireside (hot buttered Bulleit Bourbon), The Smoking Bishop (the mulled wine Scrooge offers Bob Cratchit), and Tiny Tim's Cocoa, served zero proof or with a shot of Baileys. Small bites from Panzano Executive Chef Giovanni Lanzante include pumpkin arancini, Calabrian quail knots, a poached pear and gorgonzola tart, and winter bruschetta, with zeppole to finish. Pose for photos at a recreation of Scrooge's desk. Open Tuesday through Saturday, 5-9 p.m., through Dec. 31, including Christmas Day. Throughout the run, Fezziwig's gives away tickets to DCPA's A Christmas Carol, a few blocks away, and cast-signed copies of the book from Little Blue Pigeon.",
+    link: "https://www.monaco-denver.com/",
+  },
+  {
+    id: "fezziwigs-christmas-party-hotel-monaco-2026-12-16",
+    title: "Fezziwig's Christmas Party at Kimpton Hotel Monaco",
+    date: "2026-12-16",
+    time: "5:00-9:00 PM",
+    location: "Kimpton Hotel Monaco Denver",
+    description:
+      "A Christmas Carol-inspired holiday pop-up named for the jolly host of Dickens' famous Christmas Eve ball, with candlelit Victorian London décor, a Victorian-inspired cocktail menu (The Three Spirits espresso martini flight, The Counting House winter mule, Ghost of Christmas Present margarita, Tiny Tim's Treat), and hot drinks including Fezziwig's Fireside (hot buttered Bulleit Bourbon), The Smoking Bishop (the mulled wine Scrooge offers Bob Cratchit), and Tiny Tim's Cocoa, served zero proof or with a shot of Baileys. Small bites from Panzano Executive Chef Giovanni Lanzante include pumpkin arancini, Calabrian quail knots, a poached pear and gorgonzola tart, and winter bruschetta, with zeppole to finish. Pose for photos at a recreation of Scrooge's desk. Open Tuesday through Saturday, 5-9 p.m., through Dec. 31, including Christmas Day. Throughout the run, Fezziwig's gives away tickets to DCPA's A Christmas Carol, a few blocks away, and cast-signed copies of the book from Little Blue Pigeon.",
+    link: "https://www.monaco-denver.com/",
+  },
+  {
+    id: "fezziwigs-christmas-party-hotel-monaco-2026-12-17",
+    title: "Fezziwig's Christmas Party at Kimpton Hotel Monaco",
+    date: "2026-12-17",
+    time: "5:00-9:00 PM",
+    location: "Kimpton Hotel Monaco Denver",
+    description:
+      "A Christmas Carol-inspired holiday pop-up named for the jolly host of Dickens' famous Christmas Eve ball, with candlelit Victorian London décor, a Victorian-inspired cocktail menu (The Three Spirits espresso martini flight, The Counting House winter mule, Ghost of Christmas Present margarita, Tiny Tim's Treat), and hot drinks including Fezziwig's Fireside (hot buttered Bulleit Bourbon), The Smoking Bishop (the mulled wine Scrooge offers Bob Cratchit), and Tiny Tim's Cocoa, served zero proof or with a shot of Baileys. Small bites from Panzano Executive Chef Giovanni Lanzante include pumpkin arancini, Calabrian quail knots, a poached pear and gorgonzola tart, and winter bruschetta, with zeppole to finish. Pose for photos at a recreation of Scrooge's desk. Open Tuesday through Saturday, 5-9 p.m., through Dec. 31, including Christmas Day. Throughout the run, Fezziwig's gives away tickets to DCPA's A Christmas Carol, a few blocks away, and cast-signed copies of the book from Little Blue Pigeon.",
+    link: "https://www.monaco-denver.com/",
+  },
+  {
+    id: "fezziwigs-christmas-party-hotel-monaco-2026-12-18",
+    title: "Fezziwig's Christmas Party at Kimpton Hotel Monaco",
+    date: "2026-12-18",
+    time: "5:00-9:00 PM",
+    location: "Kimpton Hotel Monaco Denver",
+    description:
+      "A Christmas Carol-inspired holiday pop-up named for the jolly host of Dickens' famous Christmas Eve ball, with candlelit Victorian London décor, a Victorian-inspired cocktail menu (The Three Spirits espresso martini flight, The Counting House winter mule, Ghost of Christmas Present margarita, Tiny Tim's Treat), and hot drinks including Fezziwig's Fireside (hot buttered Bulleit Bourbon), The Smoking Bishop (the mulled wine Scrooge offers Bob Cratchit), and Tiny Tim's Cocoa, served zero proof or with a shot of Baileys. Small bites from Panzano Executive Chef Giovanni Lanzante include pumpkin arancini, Calabrian quail knots, a poached pear and gorgonzola tart, and winter bruschetta, with zeppole to finish. Pose for photos at a recreation of Scrooge's desk. Open Tuesday through Saturday, 5-9 p.m., through Dec. 31, including Christmas Day. Throughout the run, Fezziwig's gives away tickets to DCPA's A Christmas Carol, a few blocks away, and cast-signed copies of the book from Little Blue Pigeon.",
+    link: "https://www.monaco-denver.com/",
+  },
+  {
+    id: "fezziwigs-christmas-party-hotel-monaco-2026-12-19",
+    title: "Fezziwig's Christmas Party at Kimpton Hotel Monaco",
+    date: "2026-12-19",
+    time: "5:00-9:00 PM",
+    location: "Kimpton Hotel Monaco Denver",
+    description:
+      "A Christmas Carol-inspired holiday pop-up named for the jolly host of Dickens' famous Christmas Eve ball, with candlelit Victorian London décor, a Victorian-inspired cocktail menu (The Three Spirits espresso martini flight, The Counting House winter mule, Ghost of Christmas Present margarita, Tiny Tim's Treat), and hot drinks including Fezziwig's Fireside (hot buttered Bulleit Bourbon), The Smoking Bishop (the mulled wine Scrooge offers Bob Cratchit), and Tiny Tim's Cocoa, served zero proof or with a shot of Baileys. Small bites from Panzano Executive Chef Giovanni Lanzante include pumpkin arancini, Calabrian quail knots, a poached pear and gorgonzola tart, and winter bruschetta, with zeppole to finish. Pose for photos at a recreation of Scrooge's desk. Open Tuesday through Saturday, 5-9 p.m., through Dec. 31, including Christmas Day. Throughout the run, Fezziwig's gives away tickets to DCPA's A Christmas Carol, a few blocks away, and cast-signed copies of the book from Little Blue Pigeon.",
+    link: "https://www.monaco-denver.com/",
+  },
+  {
+    id: "fezziwigs-christmas-party-hotel-monaco-2026-12-22",
+    title: "Fezziwig's Christmas Party at Kimpton Hotel Monaco",
+    date: "2026-12-22",
+    time: "5:00-9:00 PM",
+    location: "Kimpton Hotel Monaco Denver",
+    description:
+      "A Christmas Carol-inspired holiday pop-up named for the jolly host of Dickens' famous Christmas Eve ball, with candlelit Victorian London décor, a Victorian-inspired cocktail menu (The Three Spirits espresso martini flight, The Counting House winter mule, Ghost of Christmas Present margarita, Tiny Tim's Treat), and hot drinks including Fezziwig's Fireside (hot buttered Bulleit Bourbon), The Smoking Bishop (the mulled wine Scrooge offers Bob Cratchit), and Tiny Tim's Cocoa, served zero proof or with a shot of Baileys. Small bites from Panzano Executive Chef Giovanni Lanzante include pumpkin arancini, Calabrian quail knots, a poached pear and gorgonzola tart, and winter bruschetta, with zeppole to finish. Pose for photos at a recreation of Scrooge's desk. Open Tuesday through Saturday, 5-9 p.m., through Dec. 31, including Christmas Day. Throughout the run, Fezziwig's gives away tickets to DCPA's A Christmas Carol, a few blocks away, and cast-signed copies of the book from Little Blue Pigeon.",
+    link: "https://www.monaco-denver.com/",
+  },
+  {
+    id: "fezziwigs-christmas-party-hotel-monaco-2026-12-23",
+    title: "Fezziwig's Christmas Party at Kimpton Hotel Monaco",
+    date: "2026-12-23",
+    time: "5:00-9:00 PM",
+    location: "Kimpton Hotel Monaco Denver",
+    description:
+      "A Christmas Carol-inspired holiday pop-up named for the jolly host of Dickens' famous Christmas Eve ball, with candlelit Victorian London décor, a Victorian-inspired cocktail menu (The Three Spirits espresso martini flight, The Counting House winter mule, Ghost of Christmas Present margarita, Tiny Tim's Treat), and hot drinks including Fezziwig's Fireside (hot buttered Bulleit Bourbon), The Smoking Bishop (the mulled wine Scrooge offers Bob Cratchit), and Tiny Tim's Cocoa, served zero proof or with a shot of Baileys. Small bites from Panzano Executive Chef Giovanni Lanzante include pumpkin arancini, Calabrian quail knots, a poached pear and gorgonzola tart, and winter bruschetta, with zeppole to finish. Pose for photos at a recreation of Scrooge's desk. Open Tuesday through Saturday, 5-9 p.m., through Dec. 31, including Christmas Day. Throughout the run, Fezziwig's gives away tickets to DCPA's A Christmas Carol, a few blocks away, and cast-signed copies of the book from Little Blue Pigeon.",
+    link: "https://www.monaco-denver.com/",
+  },
+  {
+    id: "fezziwigs-christmas-party-hotel-monaco-2026-12-24",
+    title: "Fezziwig's Christmas Party at Kimpton Hotel Monaco",
+    date: "2026-12-24",
+    time: "5:00-9:00 PM",
+    location: "Kimpton Hotel Monaco Denver",
+    description:
+      "A Christmas Carol-inspired holiday pop-up named for the jolly host of Dickens' famous Christmas Eve ball, with candlelit Victorian London décor, a Victorian-inspired cocktail menu (The Three Spirits espresso martini flight, The Counting House winter mule, Ghost of Christmas Present margarita, Tiny Tim's Treat), and hot drinks including Fezziwig's Fireside (hot buttered Bulleit Bourbon), The Smoking Bishop (the mulled wine Scrooge offers Bob Cratchit), and Tiny Tim's Cocoa, served zero proof or with a shot of Baileys. Small bites from Panzano Executive Chef Giovanni Lanzante include pumpkin arancini, Calabrian quail knots, a poached pear and gorgonzola tart, and winter bruschetta, with zeppole to finish. Pose for photos at a recreation of Scrooge's desk. Open Tuesday through Saturday, 5-9 p.m., through Dec. 31, including Christmas Day. Throughout the run, Fezziwig's gives away tickets to DCPA's A Christmas Carol, a few blocks away, and cast-signed copies of the book from Little Blue Pigeon.",
+    link: "https://www.monaco-denver.com/",
+  },
+  {
+    id: "fezziwigs-christmas-party-hotel-monaco-2026-12-25",
+    title: "Fezziwig's Christmas Party at Kimpton Hotel Monaco",
+    date: "2026-12-25",
+    time: "5:00-9:00 PM",
+    location: "Kimpton Hotel Monaco Denver",
+    description:
+      "A Christmas Carol-inspired holiday pop-up named for the jolly host of Dickens' famous Christmas Eve ball, with candlelit Victorian London décor, a Victorian-inspired cocktail menu (The Three Spirits espresso martini flight, The Counting House winter mule, Ghost of Christmas Present margarita, Tiny Tim's Treat), and hot drinks including Fezziwig's Fireside (hot buttered Bulleit Bourbon), The Smoking Bishop (the mulled wine Scrooge offers Bob Cratchit), and Tiny Tim's Cocoa, served zero proof or with a shot of Baileys. Small bites from Panzano Executive Chef Giovanni Lanzante include pumpkin arancini, Calabrian quail knots, a poached pear and gorgonzola tart, and winter bruschetta, with zeppole to finish. Pose for photos at a recreation of Scrooge's desk. Open Tuesday through Saturday, 5-9 p.m., through Dec. 31, including Christmas Day. Throughout the run, Fezziwig's gives away tickets to DCPA's A Christmas Carol, a few blocks away, and cast-signed copies of the book from Little Blue Pigeon.",
+    link: "https://www.monaco-denver.com/",
+  },
+  {
+    id: "fezziwigs-christmas-party-hotel-monaco-2026-12-26",
+    title: "Fezziwig's Christmas Party at Kimpton Hotel Monaco",
+    date: "2026-12-26",
+    time: "5:00-9:00 PM",
+    location: "Kimpton Hotel Monaco Denver",
+    description:
+      "A Christmas Carol-inspired holiday pop-up named for the jolly host of Dickens' famous Christmas Eve ball, with candlelit Victorian London décor, a Victorian-inspired cocktail menu (The Three Spirits espresso martini flight, The Counting House winter mule, Ghost of Christmas Present margarita, Tiny Tim's Treat), and hot drinks including Fezziwig's Fireside (hot buttered Bulleit Bourbon), The Smoking Bishop (the mulled wine Scrooge offers Bob Cratchit), and Tiny Tim's Cocoa, served zero proof or with a shot of Baileys. Small bites from Panzano Executive Chef Giovanni Lanzante include pumpkin arancini, Calabrian quail knots, a poached pear and gorgonzola tart, and winter bruschetta, with zeppole to finish. Pose for photos at a recreation of Scrooge's desk. Open Tuesday through Saturday, 5-9 p.m., through Dec. 31, including Christmas Day. Throughout the run, Fezziwig's gives away tickets to DCPA's A Christmas Carol, a few blocks away, and cast-signed copies of the book from Little Blue Pigeon.",
+    link: "https://www.monaco-denver.com/",
+  },
+  {
+    id: "fezziwigs-christmas-party-hotel-monaco-2026-12-29",
+    title: "Fezziwig's Christmas Party at Kimpton Hotel Monaco",
+    date: "2026-12-29",
+    time: "5:00-9:00 PM",
+    location: "Kimpton Hotel Monaco Denver",
+    description:
+      "A Christmas Carol-inspired holiday pop-up named for the jolly host of Dickens' famous Christmas Eve ball, with candlelit Victorian London décor, a Victorian-inspired cocktail menu (The Three Spirits espresso martini flight, The Counting House winter mule, Ghost of Christmas Present margarita, Tiny Tim's Treat), and hot drinks including Fezziwig's Fireside (hot buttered Bulleit Bourbon), The Smoking Bishop (the mulled wine Scrooge offers Bob Cratchit), and Tiny Tim's Cocoa, served zero proof or with a shot of Baileys. Small bites from Panzano Executive Chef Giovanni Lanzante include pumpkin arancini, Calabrian quail knots, a poached pear and gorgonzola tart, and winter bruschetta, with zeppole to finish. Pose for photos at a recreation of Scrooge's desk. Open Tuesday through Saturday, 5-9 p.m., through Dec. 31, including Christmas Day. Throughout the run, Fezziwig's gives away tickets to DCPA's A Christmas Carol, a few blocks away, and cast-signed copies of the book from Little Blue Pigeon.",
+    link: "https://www.monaco-denver.com/",
+  },
+  {
+    id: "fezziwigs-christmas-party-hotel-monaco-2026-12-30",
+    title: "Fezziwig's Christmas Party at Kimpton Hotel Monaco",
+    date: "2026-12-30",
+    time: "5:00-9:00 PM",
+    location: "Kimpton Hotel Monaco Denver",
+    description:
+      "A Christmas Carol-inspired holiday pop-up named for the jolly host of Dickens' famous Christmas Eve ball, with candlelit Victorian London décor, a Victorian-inspired cocktail menu (The Three Spirits espresso martini flight, The Counting House winter mule, Ghost of Christmas Present margarita, Tiny Tim's Treat), and hot drinks including Fezziwig's Fireside (hot buttered Bulleit Bourbon), The Smoking Bishop (the mulled wine Scrooge offers Bob Cratchit), and Tiny Tim's Cocoa, served zero proof or with a shot of Baileys. Small bites from Panzano Executive Chef Giovanni Lanzante include pumpkin arancini, Calabrian quail knots, a poached pear and gorgonzola tart, and winter bruschetta, with zeppole to finish. Pose for photos at a recreation of Scrooge's desk. Open Tuesday through Saturday, 5-9 p.m., through Dec. 31, including Christmas Day. Throughout the run, Fezziwig's gives away tickets to DCPA's A Christmas Carol, a few blocks away, and cast-signed copies of the book from Little Blue Pigeon.",
+    link: "https://www.monaco-denver.com/",
+  },
+  {
+    id: "fezziwigs-christmas-party-hotel-monaco-2026-12-31",
+    title: "Fezziwig's Christmas Party at Kimpton Hotel Monaco",
+    date: "2026-12-31",
+    time: "5:00-9:00 PM",
+    location: "Kimpton Hotel Monaco Denver",
+    description:
+      "A Christmas Carol-inspired holiday pop-up named for the jolly host of Dickens' famous Christmas Eve ball, with candlelit Victorian London décor, a Victorian-inspired cocktail menu (The Three Spirits espresso martini flight, The Counting House winter mule, Ghost of Christmas Present margarita, Tiny Tim's Treat), and hot drinks including Fezziwig's Fireside (hot buttered Bulleit Bourbon), The Smoking Bishop (the mulled wine Scrooge offers Bob Cratchit), and Tiny Tim's Cocoa, served zero proof or with a shot of Baileys. Small bites from Panzano Executive Chef Giovanni Lanzante include pumpkin arancini, Calabrian quail knots, a poached pear and gorgonzola tart, and winter bruschetta, with zeppole to finish. Pose for photos at a recreation of Scrooge's desk. Open Tuesday through Saturday, 5-9 p.m., through Dec. 31, including Christmas Day. Throughout the run, Fezziwig's gives away tickets to DCPA's A Christmas Carol, a few blocks away, and cast-signed copies of the book from Little Blue Pigeon.",
+    link: "https://www.monaco-denver.com/",
   },
 ];
