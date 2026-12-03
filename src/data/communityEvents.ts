@@ -3187,4 +3187,24 @@ export const communityEvents: CommunityEvent[] = [
     description:
       "A kid-friendly countdown to noon with music, festive vendors, interactive activities, DIY crafts, free bowling, party favors, and a ginger ale toast to 2027. Tickets are $7 per guest, and kids under two are free.",
   },
+  {
+    id: "fox-meets-the-bear-brunch-takeover-mister-oso-boulder-2026-12-05",
+    title: "The Fox Meets the Bear Brunch Takeover at Mister Oso Boulder",
+    date: "2026-12-05",
+    time: "8:00 AM-2:00 PM (Dec. 5 and 6 only)",
+    location: "Mister Oso Boulder, Moxy Hotel, Boulder, CO",
+    description:
+      "Chef Carrie Baird, a \"Top Chef\" season 15 finalist, \"Beat Bobby Flay\" champion, and James Beard Award semifinalist, brings the brunch favorites of Denver's Fox and the Hen to four-time Michelin Bib Gourmand winner Mister Oso Boulder for a one-weekend pop-up, Dec. 5 and 6. The menu includes the Beat Bobby Flay-Vos (pork green chile huevos rancheros), Fancy Toast (smashed avocado, pickled onion and radish, poached egg, chili crunch, griddled sourdough), Stuffed French Toast (apple butter, cinnamon-maple whipped cream cheese, candied pecans), Tacos Con Huevos, and Hashbrowns, Animal Style. Boozy brunch drinks include the Foxy Mary + Carrie (with string cheese, bacon, and a mini Miller High Life), a Breakfast Shot with whiskey, Frangelico, orange juice, and bacon, and the house-favorite Spaghett (Miller High Life with Aperol and lemon). Reservations are available on OpenTable.",
+    link: "https://misteroso.com",
+  },
+  {
+    id: "fox-meets-the-bear-brunch-takeover-mister-oso-boulder-2026-12-06",
+    title: "The Fox Meets the Bear Brunch Takeover at Mister Oso Boulder",
+    date: "2026-12-06",
+    time: "8:00 AM-2:00 PM (Dec. 5 and 6 only)",
+    location: "Mister Oso Boulder, Moxy Hotel, Boulder, CO",
+    description:
+      "Chef Carrie Baird, a \"Top Chef\" season 15 finalist, \"Beat Bobby Flay\" champion, and James Beard Award semifinalist, brings the brunch favorites of Denver's Fox and the Hen to four-time Michelin Bib Gourmand winner Mister Oso Boulder for a one-weekend pop-up, Dec. 5 and 6. The menu includes the Beat Bobby Flay-Vos (pork green chile huevos rancheros), Fancy Toast (smashed avocado, pickled onion and radish, poached egg, chili crunch, griddled sourdough), Stuffed French Toast (apple butter, cinnamon-maple whipped cream cheese, candied pecans), Tacos Con Huevos, and Hashbrowns, Animal Style. Boozy brunch drinks include the Foxy Mary + Carrie (with string cheese, bacon, and a mini Miller High Life), a Breakfast Shot with whiskey, Frangelico, orange juice, and bacon, and the house-favorite Spaghett (Miller High Life with Aperol and lemon). Reservations are available on OpenTable.",
+    link: "https://misteroso.com",
+  },
 ];
