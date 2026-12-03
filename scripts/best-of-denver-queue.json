@@ -738,9 +738,10 @@
       "Denver"
     ],
     "scheduledFor": null,
-    "status": "pending",
+    "status": "published",
     "season": "winter",
-    "notAfter": "2026-12-18"
+    "notAfter": "2026-12-18",
+    "publishedAt": "2026-12-03T18:39:44.853Z"
   },
   {
     "slug": "best-holiday-lights-denver",
