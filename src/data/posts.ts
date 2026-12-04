@@ -5085,6 +5085,108 @@ You don't have to choose between thoughtful and convenient. Denver's independent
     image: "/images/best-local-holiday-gift-shops-denver.png",
     featured: false,
     tags: ["Holiday Gifts", "Shopping Local", "Best Of", "Denver"],
+  },
+  {
+    id: 64,
+    slug: "best-holiday-lights-denver",
+    title: "Best Holiday Lights in Denver, Ranked by How Hard They Go",
+    excerpt: "December is here and Denver has fully lost its mind with lights. Every tree, every roofline, every random shrub in front of a Victorian is draped in something glowing and the city looks genuinely unhinged in the best possible way.",
+    fullContent: `December is here and Denver has fully lost its mind with lights. Every tree, every roofline, every random shrub in front of a Victorian is draped in something glowing and the city looks genuinely unhinged in the best possible way. You've got 300 days of sunshine the other eleven months, but December is when Denver leans hard into the dark and decides to make it a whole thing.
+
+The question isn't whether to go look at lights. The question is which ones are worth freezing your face off for. Because some of these displays are going to make your jaw drop and your kid cry from pure sensory overload, and some are a pleasant neighborhood stroll that pairs well with a thermos of something warm. Both are valid. Both are on this list. But they are not ranked the same.
+
+Here's where Denver goes hardest on holiday lights this season, ordered from absolutely unhinged to quietly lovely.
+
+---
+
+### 1. **Denver Zoo Lights**
+
+**Denver Zoo Lights** | 2900 E 23rd Ave, Denver, CO 80205 (City Park) | $$ | Reservations: Required (timed entry)
+
+The zoo goes full chaos mode from Thanksgiving through New Year's and there is simply nothing else like it in the metro. Hundreds of thousands of LEDs draped over animal enclosures, synchronized light tunnels that make you feel like you're walking through a screensaver, and actual animals being weird in the dark while you stare at them through colored light. The giraffes at night are a surreal experience you did not know you needed. Timed entry means you need to plan ahead, and you should, because this sells out consistently. The crowds are real, the hot cocoa lines are long, and you will not care because you're inside a glowing zoo.
+
+---
+
+### 2. **[Denver Botanic Gardens](https://www.botanicgardens.org/)**
+
+**Denver Botanic Gardens** | 1007 York St, Denver, CO 80206 (Congress Park) | $$ | Reservations: Required (timed entry)
+
+Blossoms of Light is what the Botanic Gardens calls it, which is a mild name for something that hits genuinely hard. The gardens get transformed into a walk-through installation where the plants and sculptures become part of the display rather than just getting strands thrown on them. The difference matters. This one feels curated in a way that justifies the ticket price, and the layout means you're never just standing in a parking lot looking at a building. You're moving through something. Bring layers. The gardens are open air and December at night in Denver is not playing around.
+
+---
+
+### 3. **[Hudson Gardens & Event Center](http://www.hudsongardens.org/)**
+
+**Hudson Gardens & Event Center** | 6115 S Santa Fe Dr, Littleton, CO 80120 (Littleton) | $$ | Reservations: Recommended
+
+Yes, it's technically Littleton. Drive anyway. Hudson Gardens does a full lights festival along the river that feels genuinely different from the urban options on this list because you've got open space, water reflections, and a scale that doesn't feel cramped. The light displays stretch across the garden paths in a way that rewards actually walking the whole thing rather than doing a quick lap. It's a bit calmer than Zoo Lights and a bit more narrative than just pretty colors on trees, which makes it the right call if you've got people in your group who need a reason to be there beyond vibes.
+
+---
+
+### 4. **[Molly Brown House Museum](https://mollybrown.org/)**
+
+**Molly Brown House Museum** | 1340 Pennsylvania St, Denver, CO 80203 (Capitol Hill) | $ | Reservations: Recommended for tours
+
+This one earns its spot by being completely different from everything else on this list. The Molly Brown House does Victorian Christmas programming in December that leans into the history of the house rather than just slapping lights on a building. The exterior lighting is tasteful in the way that actually suits a 19th century mansion, and the indoor programming adds a layer of context that makes the whole thing feel intentional. If you want something with actual substance behind it rather than pure spectacle, this is your spot.
+
+---
+
+### 5. **[Larimer Square](http://larimersquare.com/)**
+
+**Larimer Square** | 1430 Larimer St, Denver, CO 80202 (Downtown) | Free to walk | Reservations: No
+
+Larimer Square does the canopy lights year round but December is when they go a little extra and the whole block starts to feel like a movie set. The combination of the string lights overhead, the historic buildings, and the restaurant and bar activity spilling onto patios when weather allows makes this the best free light experience in the city. It's also walkable from a dozen other things you might want to do downtown, so folding it into a night out requires zero planning. Just end up here.
+
+---
+
+### 6. **16th Street Mall**
+
+**16th Street Mall** | 16th St Mall, Denver, CO (Downtown) | Free | Reservations: No
+
+The mall is mid as an experience but the holiday lights genuinely save it. The trees along the pedestrian corridor get fully lit and the scale of it, stretching from Union Station all the way down, is legitimately impressive from a distance. Walk it once, grab something warm from one of the shops, keep moving. It's not a destination but it's a solid piece of a downtown evening.
+
+---
+
+### 7. **Belleview Park**
+
+**Belleview Park** | 5001 S Inca Dr, Englewood, CO 80110 (Englewood) | $ | Reservations: No
+
+This is a drive-through lights situation and it delivers exactly what it promises. You load up the car, you turn on a holiday playlist, and you creep through a park full of lit displays while your passengers argue about whether a specific deer sculpture looks festive or sinister. It's earnest and unpretentious and there's something to be said for a lights experience that requires no planning beyond remembering it exists.
+
+---
+
+### 8. **Civic Center**
+
+**Civic Center** | Civic Center, Denver, CO (Civic Center) | Free | Reservations: No
+
+The trees in Civic Center Park get lit during the holiday season and the backdrop of the City and County Building in full decorative mode makes for one of the more photogenic spots in Denver in December. It's not a ticketed event, it's not an installation, it's just a beautiful public space doing its thing. Walk through it on a cold night when the crowds are thin and it hits differently.
+
+---
+
+### 9. **Washington Park**
+
+**Washington Park** | Washington Park, Denver, CO (Wash Park) | Free | Reservations: No
+
+Wash Park doesn't do an organized lights event but the neighborhood around it goes hard on residential decorations and the park itself has enough tree canopy that the ambient glow from surrounding streets does something to the whole thing. Good for a walk with a dog, a person, or neither. The lake reflects what little light makes it in and that's enough.
+
+---
+
+### 10. **Curtis Park**
+
+**Curtis Park** | Curtis Park, Denver, CO 80205 (Curtis Park) | Free | Reservations: No
+
+The Curtis Park neighborhood does quiet residential lights in a way that feels authentic to the historic character of the area. The Victorian and Craftsman homes in the blocks surrounding the park take the holiday exterior lighting seriously and a slow walk through the neighborhood on a clear December night is genuinely one of the more underrated free things you can do in Denver right now.
+
+---
+
+**The Verdict:** Zoo Lights and Blossoms of Light are the heavy hitters and you should do both if you can get tickets, which means booking now because this is December and you've already waited longer than you should have. After that, the right answer depends on your energy. Want something with history behind it, go to Molly Brown. Want free and walkable, do Larimer Square and fold in the 16th Street Mall while you're downtown. And if you need to do something with the whole family in a car without leaving the city too far behind, Belleview Park is waiting for you with zero judgment and a lot of lit deer sculptures.`,
+    category: "activities",
+    author: "Ryan Estes",
+    date: "2026-12-04",
+    readTime: "7 min read",
+    image: "/images/best-holiday-lights-denver.png",
+    featured: false,
+    tags: ["Holiday Lights", "Christmas", "Best Of", "Denver"],
   }
 ];
 
