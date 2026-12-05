@@ -5187,6 +5187,93 @@ The Curtis Park neighborhood does quiet residential lights in a way that feels a
     image: "/images/best-holiday-lights-denver.png",
     featured: false,
     tags: ["Holiday Lights", "Christmas", "Best Of", "Denver"],
+  },
+  {
+    id: 65,
+    slug: "best-hot-toddy-denver",
+    title: "Best Hot Toddy in Denver to Cure Whatever's Wrong",
+    excerpt: "It is December in Denver. The mountains got dumped on. Your commute took forty minutes longer than it should have. The wind off the Platte cuts straight through your jacket like it has a personal grudge against you. You are cold in a way that feels almost philosophical. What you need is hot whiskey, hon.",
+    fullContent: `It is December in Denver. The mountains got dumped on. Your commute took forty minutes longer than it should have. The wind off the Platte cuts straight through your jacket like it has a personal grudrel against you. You are cold in a way that feels almost philosophical. What you need is not a craft IPA. What you need is not a natural wine with notes of petrichor. What you need is hot whiskey, honey, lemon, and something warm to hold onto while you remember why you live here.
+
+The hot toddy is one of the most underrated cocktails in existence. It is deceptively simple, which means most bars get it wrong. Too sweet, too weak, water that was barely simmering, whiskey that has no business being heated. Done right, it is the best thing you can order in winter, full stop. Done wrong, it is a cup of disappointing tea with a problem. Denver, fortunately, has more than a few places doing it right.
+
+Here are the spots worth making cold for.
+
+---
+
+### **[Williams & Graham](http://williamsandgraham.com/)**
+3160 Tejon St, Denver, CO 80211 (LoHi) | $$$ | Reservations: Recommended
+
+The speakeasy concept has been run into the ground in this country, but Williams & Graham actually earns it. You walk in through what looks like a bookshelf door, you sit in a room that feels like a Victorian gentleman's library, and then someone who genuinely knows what they are doing makes you a drink. Their hot toddy program changes with the season and leans into their deep whiskey selection. The key here is the base spirit. When a bar has that many whiskeys and actually understands how heat changes a pour, the toddy stops being a cold remedy and starts being an experience. This is the spot when you want the whole ritual, not just the warmth.
+
+---
+
+### **[Cruise Room](https://www.theoxfordhotel.com/eat-drink/the-cruise-room)**
+1600 17th St CO, Denver, CO 80202 (Downtown) | $$$ | Reservations: Recommended
+
+The Cruise Room has been inside the Oxford Hotel since 1933 and it looks it, in the best way. Art Deco everything, low lighting, the feeling that someone nearby is about to confess something dramatic. The bar itself is small and theatrical, and ordering a hot toddy here in December feels correct on a bone-deep level. This is not the place for a jacked-up modern riff. What you get is a classic, made properly, in a room that understands atmosphere as an ingredient. The setting does real work in making the drink taste better, and that is not a small thing.
+
+---
+
+### **[Stranahan's Whiskey Distillery & Cocktail Bar](http://www.stranahans.com/?utm_source=gmb&utm_medium=gmb&utm_campaign=gmb)**
+200 S Kalamath St, Denver, CO 80223 (Lincoln Park) | $$ | Reservations: No
+
+Stranahan's is Colorado whiskey, made right here in Denver, and their cocktail bar knows exactly what to do with it in winter. A hot toddy built on a Colorado single malt hits differently than one built on something that flew in from Kentucky. There is something about the high-altitude grain character that makes it pull warmer and a little leaner, which works beautifully with honey and citrus. If you care about your base spirit having a story and a zip code, this is the place. The room is casual and the vibe is distillery-industrial, which means you do not have to dress up to feel at home.
+
+---
+
+### **[Ophelia's Electric Soapbox](http://opheliasdenver.com/)**
+1215 20th St, Denver, CO 80202 (Five Points) | $$ | Reservations: Recommended
+
+Ophelia's is loud, weird, visually overstimulating, and absolutely committed to doing things its own way. Their cocktail program reflects that. A hot toddy at Ophelia's is likely to have something unexpected happening, a smoked element, an unusual honey, a spirit you would not have thought to request. It earns its spot on this list specifically because the bar team is creative without being annoying about it. The room is multi-level, there is usually live music, and the energy in December when people come in from the cold is genuinely good. Order the toddy, let it do its work, and let the chaos of the room be part of the medicine.
+
+---
+
+### **[The Celtic on Market](http://celticonmarket.com/)**
+1400 Market St, Denver, CO 80202 (LoDo) | $$ | Reservations: No
+
+No conversation about hot toddies in Denver is complete without an Irish pub, and The Celtic on Market is the right one. Hot whiskey drinks are native to this tradition. The bartenders here are not making a craft cocktail, they are making something that has been warming people up for a few centuries, and they do not overthink it. Good Irish whiskey, hot water, honey, lemon, maybe a clove. It is correct. It is unfussy. And in a city where sometimes every drink comes with a three-sentence backstory, unfussy is a virtue.
+
+---
+
+### **[Highland Tap & Burger](https://www.tapandburger.com/)**
+2219 W 32nd Ave, Denver, CO 80211 (Highland) | $$ | Reservations: No
+
+The name says tap and burger, but the bar program here is quietly solid in ways that surprise people. In winter, they lean into warming cocktails, and the hot toddy benefits from a thoughtful whiskey selection and a kitchen that actually understands food and drink as a package. Ordering one here before or after a burger in December is the kind of low-key correct decision that your future self will thank you for. The neighborhood energy is relaxed, the room does not feel like a performance, and sometimes that is exactly what a cold Tuesday requires.
+
+---
+
+### **Mead St. Provisions**
+3625 W 32nd Ave, Denver, CO 80211 (Jefferson Park) | $$ | Reservations: No
+
+Mead St. Provisions is the kind of neighborhood spot that larger, louder bars cannot replicate no matter how hard they try. The bar is small. The vibe is warm in a way that has nothing to do with decor strategy. Their hot toddy is the real thing, made with care, priced fairly, and served by someone who is happy you ordered it. If you live on the west side and want to walk somewhere close, stay awhile, and feel genuinely taken care of, this is your place.
+
+---
+
+### **[Steuben's Uptown](http://www.steubens.com/)**
+523 E 17th Ave, Denver, CO 80203 (Uptown) | $$ | Reservations: No
+
+Steuben's is a Denver comfort institution built around American diner food done with real technique, and the bar follows that same philosophy. Nothing here is trying too hard. The hot toddy at Steuben's is warming, proportioned correctly, and deeply unironic about what it is trying to do. It also pairs with their food in ways that make a cold weeknight dinner feel genuinely restorative. Hot toddy, something rich off the menu, a booth. That is a December strategy.
+
+---
+
+### **[Linger](https://ediblebeats.com/restaurants/linger/)**
+2030 W 30th Ave, Denver, CO 80211 (LoHi) | $$$ | Reservations: Recommended
+
+Linger sits inside a repurposed mortuary and leans into that history with just enough wink to be fun and not enough to be obnoxious. The rooftop is closed in deep winter, but the interior is dim and warm and exactly right for sitting with something hot in your hand. The cocktail program is creative and the hot toddy here tends to get a thoughtful treatment, often with unusual spirits or seasonal additions that make it feel considered. It is the kind of place where the drink arrives and you think, okay, that is a little more than I expected, and you mean it as a compliment.
+
+---
+
+**The Verdict**
+
+If you want the full ceremony and the best whiskey selection in the city backing you up, **[Williams & Graham](http://williamsandgraham.com/)** is your answer. If you want something historically correct in a room that earns its atmosphere, the **[Cruise Room](https://www.theoxfordhotel.com/eat-drink/the-cruise-room)** delivers every time. For Colorado provenance and a more casual setting, **[Stranahan's Whiskey Distillery & Cocktail Bar](http://www.stranahans.com/?utm_source=gmb&utm_medium=gmb&utm_campaign=gmb)** is the move. The point is, Denver has enough cold months that you should have a hot toddy spot. Pick one. Go there. Warm up. The mountains are still going to be there tomorrow.`,
+    category: "nightlife",
+    author: "Ryan Estes",
+    date: "2026-12-05",
+    readTime: "7 min read",
+    image: "/images/best-hot-toddy-denver.png",
+    featured: false,
+    tags: ["Hot Toddy", "Cocktails", "Best Of", "Denver Bars", "Winter"],
   }
 ];
 

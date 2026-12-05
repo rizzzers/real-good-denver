@@ -710,8 +710,9 @@
       "Winter"
     ],
     "scheduledFor": null,
-    "status": "pending",
-    "season": "winter"
+    "status": "published",
+    "season": "winter",
+    "publishedAt": "2026-12-05T01:59:58.065Z"
   },
   {
     "slug": "best-apres-ski-bar-denver",
