@@ -5,7 +5,7 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: "*",
       allow: "/",
-      disallow: ["/report/"],
+      disallow: ["/report/", "/proposal/"],
     },
     sitemap: "https://realgooddenver.com/sitemap.xml",
   };
