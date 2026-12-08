@@ -5274,6 +5274,78 @@ If you want the full ceremony and the best whiskey selection in the city backing
     image: "/images/best-hot-toddy-denver.png",
     featured: false,
     tags: ["Hot Toddy", "Cocktails", "Best Of", "Denver Bars", "Winter"],
+  },
+  {
+    id: 66,
+    slug: "best-apres-ski-bar-denver",
+    title: "Best Après-Ski Bar Within Driving Distance of Denver",
+    excerpt: "Somewhere between the last run of the day and the moment your ski boots finally come off, there is a window. A sacred window. Your legs are wrecked, your face is wind-burned, and you have earned something cold and alcoholic with both hands.",
+    fullContent: `Somewhere between the last run of the day and the moment your ski boots finally come off, there is a window. A sacred window. Your legs are wrecked, your face is wind-burned, and you have earned something cold and alcoholic with both hands. Après-ski is not a vibe. It is a biological necessity. And lucky for you, within a reasonable drive of Denver, there are places that understand this on a cellular level.
+
+The range here is wide. Some of these spots are inside the resort ecosystem, slope-adjacent and buzzing with people who are still in full gear because they cannot be bothered to change. Some are buried in a mountain town where the bar has been absorbing ski patrol and powder hounds for decades and smells like woodsmoke and history. All of them will take good care of you. Rank them by how hard you skied, how cold you are, and how many layers you are still wearing.
+
+Here is where to go.
+
+---
+
+### 1. **[Ten Mile Station](https://www.breckenridge.com/explore-the-resort/during-your-stay/dining/tenmile-station.aspx?page=viewall)**
+
+BLM Road 34 0, Breckenridge, CO 80424 | $$$ | Reservations: Recommended
+
+If you are going to rank an après spot at the top, it needs to do something that nothing else does. Ten Mile Station sits ski-in at the base of Peak 9, which means you are literally stepping off the mountain and into the bar. No gear change, no trudging through a parking lot, no negotiating with your frozen fingers over a car key fob. You arrive by gravity. That alone is worth the top spot. The lodge-scale space handles the après crowd without feeling like a triage center, the views back toward the peaks are obscene, and the warm drinks hit exactly when you need them to. This is the full theatrical version of après-ski. Breck does a lot of things right. This is one of the best of them.
+
+---
+
+### 2. **[Downstairs at Eric's](http://www.downstairsaterics.com/)**
+
+111 S Main St, Breckenridge, CO 80424 | $$ | Reservations: No
+
+Downstairs at Eric's is Breckenridge's designated chaos headquarters, and that is a compliment. You are underground. The pinball machines are running. Someone is ordering a pitcher. The menu covers more ground than you expect, the beer list is legitimately long, and the whole place has the energy of a dive bar that got really good at being a dive bar. This is where you go when you are done performing and just want to eat a burger and watch someone lose badly at arcade games. No mountain views, no vibe curation. Just a reliably good time at a price that does not make you do math in your head.
+
+---
+
+### 3. **Snake River Saloon and Steakhouse**
+
+23074 US-6, Keystone, CO 80435 | $$$ | Reservations: Recommended
+
+Keystone does not always get the love it deserves in the après conversation, and Snake River Saloon is the main reason that is a mistake. This place is a proper western roadhouse, the kind with exposed wood and a bar that looks like it has absorbed fifty winters of stories. The steaks are serious. The whiskey selection is better than you are expecting. And the whole thing has this lived-in authenticity that the purpose-built resort bars are still trying to fake. If you are heading back toward Denver through Keystone and the sun is going down over the reservoir, pulling over here is not optional. It is the correct decision.
+
+---
+
+### 4. **[Ollie's Pub & Grub Breck](http://www.olliespub.com/)**
+
+180 Jefferson Ave, Breckenridge, CO 80424 | $$ | Reservations: No
+
+Ollie's sits at the end of Breckenridge's Main Street corridor and draws the kind of crowd that has zero interest in a craft cocktail with a garnish. Cold beer, pub food done without pretense, and a room full of people who have been outside all day and are enjoying the heat of a building with real intensity. The wings get mentioned often. The pours are honest. The vibe is exactly what you want when you are too tired for anything fancy but not ready to go back to the condo yet. Ollie's is where après goes when it stops performing.
+
+---
+
+### 5. **[Altitude Bar and Grill](http://evergreenvail.com/dining.html)**
+
+250 S Frontage Rd W, Vail, CO 81657 | $$$ | Reservations: Recommended
+
+Vail's après scene can trend precious in ways that feel disconnected from the actual act of skiing, but Altitude avoids most of that. Located inside the Evergreen Lodge, it is accessible to people coming off the mountain without requiring you to run a gauntlet of boutique storefronts. The bar is warm, the food is mountain-solid, and it functions as a pressure valve between the slopes and the village without charging you purely for the zip code. For a Vail option that does not make you feel like an extra in a luxury real estate commercial, this is the one.
+
+---
+
+### 6. **[White Buffalo Pub and Pizza Co.](https://www.whitebuffalopizzaandpub.com/)**
+
+913 Grand Ave, Grand Lake, CO 80447 | $$ | Reservations: No
+
+Grand Lake is the outlier on this list. You are not stopping here after Breckenridge or Vail. You are stopping here after a day at Winter Park or a skin track on the western side of Rocky Mountain National Park, and the drive has that long, quiet quality that makes the first beer taste different. White Buffalo is a no-drama neighborhood pub with solid pizza and the particular warmth of a bar that serves a small mountain town year-round, not just on powder days. It is not trying to compete with the resort corridor. It is just a good pub at the edge of the mountains, doing its job with no apologies.
+
+---
+
+**The Verdict**
+
+Best single après experience if you want the full mountain-to-bar fantasy: Ten Mile Station, ski in and order immediately. Best value with the most chaotic energy: Downstairs at Eric's. Best spot if you want steak and whiskey and something that feels genuinely western: Snake River Saloon. The window between last chair and dinner does not last long. Use it correctly.`,
+    category: "nightlife",
+    author: "Ryan Estes",
+    date: "2026-12-08",
+    readTime: "5 min read",
+    image: "/images/best-apres-ski-bar-denver.png",
+    featured: false,
+    tags: ["Après-Ski", "Best Of", "Denver Bars", "Winter"],
   }
 ];
 
