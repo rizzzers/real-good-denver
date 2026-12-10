@@ -884,8 +884,9 @@
       "Denver"
     ],
     "scheduledFor": null,
-    "status": "pending",
-    "season": "winter"
+    "status": "published",
+    "season": "winter",
+    "publishedAt": "2026-12-10T05:52:10.539Z"
   },
   {
     "slug": "best-fireplace-bar-denver",

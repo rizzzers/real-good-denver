@@ -5346,6 +5346,94 @@ Best single après experience if you want the full mountain-to-bar fantasy: Ten 
     image: "/images/best-apres-ski-bar-denver.png",
     featured: false,
     tags: ["Après-Ski", "Best Of", "Denver Bars", "Winter"],
+  },
+  {
+    id: 67,
+    slug: "best-soup-denver",
+    title: "Best Soup in Denver for When It's 9 Degrees and Dark at 4:30",
+    excerpt: "December in Denver is a special kind of brutal, not the charming, snow-globe kind you see on postcards, but the real kind where wind comes off the Platte sideways and your car door might freeze shut. Nine degrees isn't a temperature; it's a warning.",
+    fullContent: `December in Denver is a special kind of brutal. Not the charming, snow-globe kind of brutal you see on postcards. The real kind. Where the wind is coming off the Platte sideways, the sun sets before you've even thought about dinner, and your car door might be frozen shut tomorrow morning. Nine degrees isn't a temperature. It's a warning.
+
+The correct response to this situation is soup. Not sad soup. Not the kind that comes from a can and tastes like regret. We're talking about bowls that justify the entire concept of winter. Broth that you've been thinking about since October. The kind of situation where you wrap both hands around the bowl and briefly consider never leaving.
+
+Denver has those bowls. Here's where to find them.
+
+---
+
+### **Phở 95**
+
+1401 S Federal Blvd, Denver, CO 80219 (West Denver) | $$ | Reservations: No
+
+Federal Boulevard is Denver's real food corridor, and Phở 95 is one of its anchors. The pho here is the kind of thing that makes you understand why people eat pho for breakfast. The broth is long-cooked and deeply savory with that particular sweetness from charred onion and ginger that you can't fake or rush. You get a mountain of accompaniments, you squeeze in the lime, you make the whole thing yours, and somewhere around your third spoonful you will start to feel like a person again. In December, that matters. That matters a lot.
+
+---
+
+### **Pho Duy Denver**
+
+925 S Federal Blvd, Denver, CO 80219 (West Denver) | $$ | Reservations: No
+
+A few blocks up from Phở 95 and equally serious about its broth. Pho Duy is the kind of place where the room is no-frills and the bowl is everything. The beef pho is rich and clear and exactly what a frozen Denver night demands. You will want a large. Order the large. The debate between Pho Duy and Phở 95 is one of the great ongoing conversations on South Federal, and the honest answer is that you should try both, ideally within the same week, ideally during the coldest stretch of January.
+
+---
+
+### **[Hop Alley](http://www.hopalleydenver.com/)**
+
+3500 Larimer St, Denver, CO 80205 (RiNo) | $$$ | Reservations: Recommended
+
+Hop Alley earns its reputation in a lot of ways, and the wontons in broth are one of the most compelling arguments for it. The broth is clean and aromatic in a way that's almost deceptively simple until you realize how much is going on underneath. This is not a hole-in-the-wall situation. The room is dim and handsome and the whole experience leans date-night. But on the right winter evening, when you need something that feels both elevated and deeply comforting, Hop Alley shows up. Book ahead. It fills up fast, and December is not a month for waiting in the cold.
+
+---
+
+### **[Uncle](http://uncleramen.com/)**
+
+2215 W 32nd Ave, Denver, CO 80211 (Jefferson Park) | $$ | Reservations: No
+
+Ramen in Denver is a contested topic. Uncle wins the argument more often than not. The tonkotsu is the main event, a pork-bone broth that's rich and cloudy and deeply satisfying in a way that feels almost nutritional, like your body was asking for exactly this. The noodles have the right chew. The soft egg, if you get it, is worth getting. Uncle is small and tends to fill up, so going early or going patient is the move. Going without a coat would be a mistake. December is undefeated.
+
+---
+
+### **Domo Japanese Country Food Restaurant**
+
+1365 Osage St, Denver, CO 80204 (Lincoln Park) | $$ | Reservations: Yes
+
+Domo is one of those Denver places that the city would riot over if it ever closed. Set in a converted house with a Japanese garden out back (less relevant in December, still charming), Domo serves Japanese country cooking, which means hearty, earthy, and warming in ways that feel fundamental. The miso soup here is a different category from the small cup you get as an afterthought at other places. It's a reason to be there. The nabe-style dishes and other warming preparations make this exactly the right call when 4:30 PM feels like midnight and you need a restaurant that takes the season as seriously as you do.
+
+---
+
+### **Jerusalem Restaurant**
+
+1890 E Evans Ave, Denver, CO 80210 (University) | $ | Reservations: No
+
+Lentil soup that could save your life. Jerusalem Restaurant has been a staple near the University of Denver for years, and the lentil soup is one of the best arguments for Middle Eastern cooking in Denver. It's velvety and spiced with cumin and finished with lemon, and it costs almost nothing, and it will warm you from the inside out in a way that feels almost immediate. Add a plate of hummus and some pita and you have one of the most satisfying cold-weather meals in the city for under fifteen dollars. Unpretentious, consistent, and completely essential.
+
+---
+
+### **[Little Ollie's](http://www.littleollies.com/)**
+
+2364 E 3rd Ave, Denver, CO 80206 (Cherry Creek) | $$$ | Reservations: Recommended
+
+Little Ollie's has been a Cherry Creek institution long enough that it's easy to take for granted. Don't. The hot and sour soup is legitimately great, with that sharp, peppery depth that opens up your sinuses and warms you in a way that's almost aggressive. In the best possible way. The room is comfortable and the service is reliable, which counts for a lot when December is making everything feel chaotic. It's a bit more polished than some spots on this list, but it earns the price.
+
+---
+
+### **[Spicy Basil](http://spicybasilenglewood.com/)**
+
+3299 S Broadway, Englewood, CO 80113 (South Broadway) | $$ | Reservations: No
+
+The tom kha at Spicy Basil is the reason to make the drive down South Broadway. Coconut milk broth with galangal, lemongrass, and lime leaf, with just enough heat to remind you it means business. It's creamy and bright and a little sour and there's nothing quite like it on a frozen December night when you're tired of everything tasting heavy. Tom yum is also excellent if you want something thinner and more sharply spiced. Either way, Spicy Basil delivers.
+
+---
+
+**The Verdict**
+
+If you're in full survival mode and need the cheapest, most restorative bowl possible, South Federal for pho or Jerusalem for lentil soup. If you're looking for a full night out with soup as the centerpiece, Hop Alley or Domo. If ramen is the answer, Uncle. If coconut broth is what your body is specifically asking for, Spicy Basil. December in Denver is long and dark and cold, and there's genuinely no good reason to white-knuckle it with bad soup when these places exist.`,
+    category: "food",
+    author: "Ryan Estes",
+    date: "2026-12-10",
+    readTime: "6 min read",
+    image: "/images/best-soup-denver.png",
+    featured: false,
+    tags: ["Soup", "Comfort Food", "Best Of", "Denver"],
   }
 ];
 
