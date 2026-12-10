@@ -3238,4 +3238,14 @@ export const communityEvents: CommunityEvent[] = [
       "Fezziwig's Christmas Party, Kimpton Hotel Monaco Denver's Christmas Carol-inspired holiday pop-up, with candlelit Victorian London décor, Victorian-inspired cocktails like The Three Spirits espresso martini flight and The Smoking Bishop (the mulled wine Scrooge offers Bob Cratchit), hot drinks, and small bites from Panzano. Pose for photos at a recreation of Scrooge's desk, and stop in before DCPA's A Christmas Carol, a few blocks away. The final night of the pop-up, on New Year's Eve, 5-9 p.m.",
     link: "https://www.monaco-denver.com/",
   },
+  {
+    id: "colorado-saves-the-world-for-christmas-2026-12-17",
+    title: "Colorado Saves the World for Christmas!",
+    date: "2026-12-17",
+    time: "7:00 PM",
+    location: "Dude IDK Studio, 2801 N Downing St, Denver, CO 80205",
+    description:
+      "A fast-paced comedy game show that turns real-life current events into your new favorite comedy show. Colorado Saves the World! brings a fun-filled news quiz spotlighting the weird, wild, and wonderful happenings in Colorado and the Rocky Mountain region. Christmas is coming to Colorado, and this episode is saving snow by fighting climate change with renewable energy and electric vehicles! Special guest: Will Toor, Executive Director of the Colorado Energy Office and a nationally renowned expert in clean and renewable energy development.",
+    link: "https://denvercomedy.multipass.com/coloradosaves",
+  },
 ];
