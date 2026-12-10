@@ -8,6 +8,13 @@ export interface NewsletterIssue {
 
 export const newsletterIssues: NewsletterIssue[] = [
   {
+    slug: "denver-is-burning-menus-freezing-on-i-70-and-arguing-about-parking",
+    title: "Denver is burning menus, freezing on I-70, and arguing about parking for a stadium that does not exist yet.",
+    date: "2026-12-09",
+    description: "Denver's Uptown pizza spot is burning its own menu every single week on purpose, and a Denver restaurant owner was detained by ICE, leaving the neighborhood rattled. An $18.5 million office and retail project in Cherry Creek just received construction plans, a former Wendy's on South Broadway is becoming a 7 Brew Coffee, and an old doll hospital in Edgewater is being converted into a wine bar overlooking Sloan's Lake. Plus, Denver's new Broncos stadium already has a parking fight brewing, CDOT faced questions after drivers were stranded for hours during the weekend snowstorm, and 188 Denver apartment buildings might owe residents a piece of a $360 million settlement.",
+    htmlFile: "/newsletter-issues/denver-is-burning-menus-freezing-on-i-70-and-arguing-about-parking.html",
+  },
+  {
     slug: "denvers-latest-100-000-mycolorado-accounts-exposed-and-a-car-crashed",
     title: "Denver's latest: 100,000 myColorado accounts exposed, and a car crashed into Wax Trax for the second time this year.",
     date: "2026-12-03",
