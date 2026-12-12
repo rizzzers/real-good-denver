@@ -5434,6 +5434,94 @@ If you're in full survival mode and need the cheapest, most restorative bowl pos
     image: "/images/best-soup-denver.png",
     featured: false,
     tags: ["Soup", "Comfort Food", "Best Of", "Denver"],
+  },
+  {
+    id: 68,
+    slug: "best-fireplace-bar-denver",
+    title: "Best Bar With a Fireplace in Denver for Hibernating in Public",
+    excerpt: "December in Denver means one thing: you're cold, the sun vanished before dinner, and you're done pretending the outdoors matter. A fireplace bar isn't luxury, it's survival.",
+    fullContent: `December in Denver means one thing. You are cold, the sun set at 4:47pm, and you have absolutely no business being outside any longer than it takes to get from your car to a barstool. Hibernating is a lifestyle, and the people of this city have perfected it. The fireplace bar is the highest expression of that lifestyle. Not the fake flickering screen fireplace. Not the sad electric coil situation. A real fire. The kind that makes the drink in your hand taste better just by existing nearby.
+
+Denver has more of these than you might expect, and they are not all created equal. Some are grand and theatrical. Some are dark and tucked away. Some smell like woodsmoke and whiskey in a way that makes you feel like you made the right choices in life. This list covers the full spectrum, because your hibernation needs are personal and we respect that.
+
+One note before we begin: Breckenridge Ski Resort made it into the data pool for this post. Breckenridge is not Denver. It is a beautiful mountain town 85 miles and one very gnarly canyon drive away. We are not including it. If you are already in Breckenridge, you do not need this guide. You are already winning.
+
+---
+
+### 1. **[Williams & Graham](http://williamsandgraham.com/)**
+
+3160 Tejon St, Denver, CO 80211 (LoHi) | $$$ | Reservations: Recommended
+
+This is the bar you bring people to when you want them to understand what Denver is quietly capable of. It is a speakeasy, technically, accessed through the back of a fake bookstore, and the fireplace inside does exactly what a fireplace in a cocktail bar should do: it anchors the whole room. Williams & Graham is a James Beard Award winner and their craft cocktail program is legitimately exceptional, the kind of place where the bartender will ask you what you feel like drinking and then make you something you did not know you needed. In winter, the fireplace goes from atmospheric to essential. Get here early or make a reservation. The room is small and people know.
+
+---
+
+### 2. **[The Brown Palace Hotel and Spa, Autograph Collection](https://www.marriott.com/en-us/hotels/denak-the-brown-palace-hotel-and-spa-autograph-collection/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0)**
+
+321 17th St, Denver, CO 80202 (Downtown) | $$$$ | Reservations: Recommended
+
+The Brown Palace has been open since 1892 and it carries itself accordingly. The atrium lobby alone is worth the trip, but in December you are here for the bar and the fireplace situation that makes the whole place feel like you wandered into a different century. It is grand in a way that some people find intimidating, but here is the truth: a hotel bar this old has seen everything and judges nothing. Order a Scotch. Order something you have never heard of. Sink into a chair and let the ambient wealth of the room wash over you. This is public hibernation at its most aspirational.
+
+---
+
+### 3. **[Vine Street Pub & Brewery](http://www.mountainsunpub.com/)**
+
+1700 Vine St, Denver, CO 80206 (City Park West) | $ | Reservations: No
+
+The other bars on this list are going to run you some money. Vine Street is not going to run you some money. It is a Mountain Sun brewpub, which means the beer is excellent and genuinely affordable, the vibe is warm and unpretentious, and the fireplace feels like something you would find in a cabin owned by a person who actually knows how to build fires. This is where you go when you want the fireplace experience without the performance. Bring a book. Bring your most low-maintenance friend. Order the pint and sit as long as you want.
+
+---
+
+### 4. **[Linger](https://ediblebeats.com/restaurants/linger/)**
+
+2030 W 30th Ave, Denver, CO 80211 (LoHi) | $$$ | Reservations: Recommended
+
+Linger is housed in a former mortuary, which is either funny or unsettling depending on your relationship with brunch. In winter, the fireplace-adjacent seating inside turns what is already a highly designed, globally-inspired small plates situation into something genuinely comfortable. The food program here is adventurous and the cocktail list follows suit. If you want to do your hibernating with excellent snacks and a room that looks like a designer put real thought into it, Linger earns the slot.
+
+---
+
+### 5. **[Cruise Room](https://www.theoxfordhotel.com/eat-drink/the-cruise-room)**
+
+1600 17th St CO, Denver, CO 80202 (LoDo) | $$ | Reservations: No
+
+The Cruise Room opened in 1933, one day after Prohibition ended, and it has not changed much. The Art Deco interior is one of the more remarkable bar rooms in the entire city. It is narrow, it is intimate, and in December the fireplace element and the overall warmth of the room makes it feel like you have stepped into a very elegant time capsule. The martinis are the move here. The bartenders are old school in the best possible way. This is a bar where you sit quietly, drink something cold, and feel the history of the room doing its work.
+
+---
+
+### 6. **[Ophelia's Electric Soapbox](http://opheliasdenver.com/)**
+
+1215 20th St, Denver, CO 80202 (Five Points) | $$ | Reservations: Recommended
+
+Ophelia's is the bar on this list that is most likely to have live music happening while you are trying to hibernate, which is either a problem or a feature depending on who you are. The building is a converted 1903 brothel, the aesthetic is Victorian meets psychedelic, and there is a fireplace situation that fits the whole vibe perfectly. The food and cocktails are both good. The room is big enough that you can find a quieter corner if you need it. This is fireplace-plus, the fireplace with programming attached.
+
+---
+
+### 7. **[Terminal Bar](http://www.terminalbardenver.com/)**
+
+1701 Wynkoop St, Denver, CO 80211 (LoDo) | $ | Reservations: No
+
+Terminal Bar is inside Union Station, which means it is technically a train station bar, which means it has a certain transient romance built in. The great hall of Union Station has fireplaces that are both functional and enormous, and in winter the whole building becomes one of the more underrated places to sit with a drink in Denver. Terminal Bar itself is casual, the prices are reasonable, and the people watching is excellent. You are surrounded by people coming and going and you are going nowhere. That is the whole point.
+
+---
+
+### 8. **[Stout Street Social](http://www.stoutstsocial.com/)**
+
+1400 Stout St, Denver, CO 80202 (Downtown) | $$ | Reservations: No
+
+Stout Street Social is a larger, more social bar in the downtown core with a fireplace that serves a crowd-warming function during the colder months. It is not trying to be intimate or precious. It is a solid downtown bar with good beer, a full food menu, and a fireplace that makes the room livable when the temperature outside has become a personal attack. Good for groups. Good for after-work. Exactly what it says it is.
+
+---
+
+**The Verdict**
+
+If you want the fireplace bar experience to feel like an event, go to Williams & Graham and let them make you something extraordinary next to a fire in a room that feels like a secret. If you want it to feel timeless and slightly cinematic, the Brown Palace or the Cruise Room will deliver that without asking you to explain yourself. If you just want to be warm, have a good beer, and not think too hard about it, Vine Street or Terminal Bar will take care of you. Denver has the full range. The only wrong move is staying home when there are perfectly good fires burning in perfectly good bars all over this city right now.`,
+    category: "nightlife",
+    author: "Ryan Estes",
+    date: "2026-12-12",
+    readTime: "6 min read",
+    image: "/images/best-fireplace-bar-denver.png",
+    featured: false,
+    tags: ["Fireplace", "Cozy Bars", "Best Of", "Denver Bars"],
   }
 ];
 

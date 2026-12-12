@@ -899,8 +899,9 @@
       "Denver Bars"
     ],
     "scheduledFor": null,
-    "status": "pending",
-    "season": "winter"
+    "status": "published",
+    "season": "winter",
+    "publishedAt": "2026-12-12T07:48:06.410Z"
   },
   {
     "slug": "best-ice-skating-denver",
