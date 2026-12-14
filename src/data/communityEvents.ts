@@ -3276,4 +3276,22 @@ export const communityEvents: CommunityEvent[] = [
       "Leven Deli and Leven Supply roll out new seasonal menus. Highlights: the option to sub soup as a side to sandwiches, including new white chicken chili and vegan broccoli cheddar; a smoky maple tofu sandwich on house-made focaccia with vegan garlic aioli, spring mix, tomatoes, and smashed avocado; hot honey carrots with whipped feta; a winter beet salad with toasted chickpeas; a cranberry jalapeño dip with kettle chips; the meatball sub, back by popular demand at Supply only; and a Blood Orange-Thyme refresher.",
     link: "https://eatleven.com",
   },
+  {
+    id: "nye-2026-broadway-10",
+    title: "New Year's Eve at Broadway 10",
+    date: "2026-12-31",
+    time: "Complimentary bubbles toast at 10:00 PM (East Coast ball drop)",
+    location: "Broadway 10, Cherry Creek, Denver",
+    description:
+      "Close out the year with a proper feast at Cherry Creek's Broadway 10, from the signature flaming scallops to wood-fired steaks to luxe sushi rolls. At 10 p.m., the East Coast ball drop, B10 offers a complimentary bubbles toast. Reservations are available on OpenTable.",
+  },
+  {
+    id: "nye-2026-jovaninas-broken-italian",
+    title: "New Year's Eve Prix Fixe at Jovanina's Broken Italian",
+    date: "2026-12-31",
+    location: "Jovanina's Broken Italian, LoDo, Denver",
+    description:
+      "A $175 per person prix fixe menu of modern Italian dishes. Choose a starter (hamachi crudo, black garlic Caesar salad, caviar tart, or fennel and tomato panna cotta), a pasta (lobster ravioli, mafaldine amatriciana, or rigatoni alla vodka), and a main (chicken involtino, grilled branzino, balsamic braised short rib, or porchetta). Dessert is pistachio tiramisu, rainbow cookies, and olive oil cake.",
+    link: "https://jovanina.com",
+  },
 ];
