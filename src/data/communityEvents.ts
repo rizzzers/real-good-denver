@@ -3248,4 +3248,32 @@ export const communityEvents: CommunityEvent[] = [
       "A fast-paced comedy game show that turns real-life current events into your new favorite comedy show. Colorado Saves the World! brings a fun-filled news quiz spotlighting the weird, wild, and wonderful happenings in Colorado and the Rocky Mountain region. Christmas is coming to Colorado, and this episode is saving snow by fighting climate change with renewable energy and electric vehicles! Special guest: Will Toor, Executive Director of the Colorado Energy Office and a nationally renowned expert in clean and renewable energy development.",
     link: "https://denvercomedy.multipass.com/coloradosaves",
   },
+  {
+    id: "starlight-lounge-retrograde-2026",
+    title: "Starlight Lounge at Retrograde",
+    date: "2027-01-31",
+    time: "Now through Jan. 31, nightly",
+    location: "Retrograde, inside Sweet Action Ice Cream, Uptown, Denver",
+    description:
+      "Retrograde, the moody cocktail lounge hidden behind a freezer door in Sweet Action Ice Cream's Uptown shop, has transformed again into the temporary holiday Starlight Lounge. A specialty cocktail list inspired by classic Christmas cookies and silver and gold décor set up romantic winter wonderland vibes. Festive cocktails are poured nightly through Jan. 31.",
+  },
+  {
+    id: "flex-your-mussels-wednesdays-gattara-2026",
+    title: "Flex Your Mussels Wednesdays at Gattara",
+    date: "2026-12-16",
+    time: "Every Wednesday, 4:00-10:00 PM",
+    location: "Gattara, Uptown, Denver",
+    description:
+      "Endless bowls of steamed Prince Edward Island mussels in parmesan cream or fra diavolo sauce, served with grilled house-made sourdough, for $25 per person. Pair them with a bottle of nero d'avola or vermentino for $20. Started Dec. 9 and offered every Wednesday. Reservations are available.",
+    link: "https://gattararestaurant.com",
+  },
+  {
+    id: "leven-winter-menu-launch-2026-12-15",
+    title: "New Winter Menu at Leven Deli and Leven Supply",
+    date: "2026-12-15",
+    location: "Leven Deli Co. and Leven Supply, Denver",
+    description:
+      "Leven Deli and Leven Supply roll out new seasonal menus. Highlights: the option to sub soup as a side to sandwiches, including new white chicken chili and vegan broccoli cheddar; a smoky maple tofu sandwich on house-made focaccia with vegan garlic aioli, spring mix, tomatoes, and smashed avocado; hot honey carrots with whipped feta; a winter beet salad with toasted chickpeas; a cranberry jalapeño dip with kettle chips; the meatball sub, back by popular demand at Supply only; and a Blood Orange-Thyme refresher.",
+    link: "https://eatleven.com",
+  },
 ];
