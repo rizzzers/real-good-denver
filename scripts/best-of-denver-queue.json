@@ -788,10 +788,11 @@
       "Denver Bars"
     ],
     "scheduledFor": null,
-    "status": "pending",
+    "status": "published",
     "season": "winter",
     "notBefore": "2026-12-14",
-    "notAfter": "2026-12-30"
+    "notAfter": "2026-12-30",
+    "publishedAt": "2026-12-15T12:08:37.223Z"
   },
   {
     "slug": "best-mocktails-denver",
