@@ -3294,4 +3294,14 @@ export const communityEvents: CommunityEvent[] = [
       "A $175 per person prix fixe menu of modern Italian dishes. Choose a starter (hamachi crudo, black garlic Caesar salad, caviar tart, or fennel and tomato panna cotta), a pasta (lobster ravioli, mafaldine amatriciana, or rigatoni alla vodka), and a main (chicken involtino, grilled branzino, balsamic braised short rib, or porchetta). Dessert is pistachio tiramisu, rainbow cookies, and olive oil cake.",
     link: "https://jovanina.com",
   },
+  {
+    id: "nye-2026-johnny-bechamels",
+    title: "New Year's Eve Dinner at Johnny Bechamel's",
+    date: "2026-12-31",
+    time: "5:30 PM or 8:15 PM seatings",
+    location: "Johnny Bechamel's, Wash Park, Denver",
+    description:
+      "Ring in the New Year at Johnny Bechamel's with a table full of good people and a glass of something Italian in hand. On Thursday, December 31, Johnny Bechamel's is setting the table for a special six-course New Year's Eve dinner, each course paired with a wine from the Antinori portfolio. The Antinoris have been making wine in Tuscany since 1385, and 26 generations later, they're still the family you want pouring on a night like this. Two seatings: 5:30 PM or 8:15 PM, each running about two hours, leaving plenty of time to head out and ring in 2027. Every guest goes home with a branded tote, plus first dibs on pre-ordering favorite bottles from the night at a discounted rate. Menu: Snacks Spread (East Coast oysters with lemon granita and fresh oregano, chickpea fries with prosciutto, little gem wedge, potato pizza with sour cream and trout roe) paired with Marchese Antinori Franciacorta Cuvée Royale; Burrata and persimmon with rye crackers, paired with Guado al Tasso Scalabrone Rosé; Salmon crudo with artichokes, olive sauce and blood orange, paired with Castello della Sala Conte della Vipera Sauvignon Blanc; Celery root agnolotti with black truffle and pear, paired with Prunotto Barbaresco; NY strip with cherry mostarda and smoked mashed potatoes, paired with Tormaresca Torcicoda Primitivo; Dessert: olive oil cake with bergamot curd, paired with a cocktail of Earl Grey gin, Amaro Nonino, lemon and honey.",
+    link: "https://toast.app/r/johnny-bechamels-wash-park-81-south-pennsylvania-street/experiences/new-years-eve-with-antinori-and-johnny-b-s",
+  },
 ];
