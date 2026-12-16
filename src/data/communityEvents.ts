@@ -3322,4 +3322,14 @@ export const communityEvents: CommunityEvent[] = [
     description:
       "Molino Chido is getting into the holiday spirit with a special tamale pre-order made from house-milled masa. Pre-order now for pickup on Dec. 24 between 9 AM and noon. Each dozen is $36 and comes in mushroom mole negro, chicken mole verde or beef brisket mole rojo. Add a bottle of Sauvignon Blanc from Domaine de la Fidélité to your order for $27. Pre-orders are available on OpenTable.",
   },
+  {
+    id: "radiant-rituals-hw-home-2026-12-20",
+    title: "Radiant Rituals: A Winter Gathering for Rest & Renewal",
+    date: "2026-12-20",
+    time: "3:00-5:00 PM",
+    location: "HW Home, 806 Albion Street, Denver, CO 80220",
+    description:
+      "Enjoy a cozy holiday afternoon at HW Home with last-minute holiday shopping, light refreshments, and conversation about seasonal wellness and rituals for the new year. Denver author and wellness mentor Radhika Mukhija will share readings from Radiant Rituals, published by Boulder-based Shambhala Publications. Optional aura photography by House of Aura and tarot readings with Fabrieks are available at separate prices. $35 ticket includes a signed copy of the book and refreshments.",
+    link: "https://www.eventbrite.com/e/radiant-rituals-a-winter-gathering-for-rest-renewal-tickets-2006134984743",
+  },
 ];
