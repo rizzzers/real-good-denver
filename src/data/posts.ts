@@ -5616,6 +5616,86 @@ New Year's Eve doesn't have to be the night you spend $200 to be miserable in a 
     image: "/images/best-new-years-eve-denver.png",
     featured: false,
     tags: ["New Year's Eve", "Parties", "Best Of", "Denver Bars"],
+  },
+  {
+    id: 70,
+    slug: "best-ice-skating-denver",
+    title: "Best Ice Skating in Denver for People Who Fall Down a Lot",
+    excerpt: "December is here, the mountains got their first real dump of snow, and somewhere deep in your lizard brain you've decided this is the year you become a graceful ice skater. You're not.",
+    fullContent: `December is here, the mountains got their first real dump of snow, and somewhere deep in your lizard brain you've decided this is the year you become a graceful ice skater. You're not. You know you're not. You're going to grip that wall like it owes you money, shuffle six inches forward, and then eat it in front of a seven-year-old who's doing backwards crossovers. That's fine. That's the experience. Denver and its surrounding metro area actually have a genuinely solid collection of rinks, from downtown pop-ups to mountain lakes to full hockey arenas that will rent you skates and silently judge nothing. Here's where to go, ranked by how well each spot handles the specific chaos of adults who cannot skate.
+
+The key variables, since you asked: Is the ice crowded? Are the rental skates serviceable or torture devices? Is the vibe forgiving enough that falling down doesn't become a whole thing? These matter more than you think when your ankles are betraying you in public.
+
+One more thing. Bring thick socks. Not your ankle socks. Not your running socks. Actual thick, mid-calf socks. You will be informed of this rule the hard way if you ignore it.
+
+---
+
+### **[Evergreen Lake House](https://evergreenrecreation.com/)**
+
+29612 Upper Bear Creek Rd, Evergreen, CO 80439 | $$ | Reservations: Recommended
+
+If you're going to fall down, fall down somewhere beautiful. Evergreen Lake is one of those genuinely magical Colorado experiences, an outdoor rink on a frozen mountain lake surrounded by snow-dusted pines, with the lake house warming station nearby when your fingers stop working. The ice here is maintained by the parks district when conditions allow, which in a good Colorado winter means you get weeks of it. The setting is so scenically absurd that nobody is watching you wobble. They're too busy taking photos. Skate rentals are available on site. Drive up early on weekends because the parking situation is not built for the popularity this place has earned.
+
+---
+
+### **[Skyline Park](https://www.denvergov.org/Community/Parks-and-Public-Spaces/Parks-Directory/Skyline-Park)**
+
+1701 Arapahoe St, Denver, CO 80202 (Downtown) | $ | Reservations: No
+
+The city's downtown seasonal rink is back, sitting right in the middle of the urban grid with skyscrapers doing the work of making everything feel more dramatic than it is. Skyline Park is legitimately accessible, cheap, and central, which means it fills up with a mix of families, lunch-break office workers, and people who have clearly never touched ice before in their lives. That last group is your people. Nobody here is performing. Skate rentals are available. The rink is on the smaller side, which actually works in your favor because you'll cover the full distance in about four shuffling laps and can pretend that was intentional. This is the move if you live or work downtown and want to make December feel like December without driving anywhere.
+
+---
+
+### **[Big Bear Ice Arena](http://www.bigbearice.com/)**
+
+8580 E Lowry Blvd, Denver, CO 80230 (Lowry) | $$ | Reservations: No
+
+Big Bear is a proper two-sheet hockey facility in the Lowry neighborhood, which means the ice is maintained to a higher standard than you personally deserve. Public skate sessions run regularly, and the vibe is more neighborhood facility than destination rink, which is exactly what you want. Nobody is performing here either. Rental skates are available, the staff knows what they're doing, and the fact that serious youth hockey programs operate here means the ice doesn't get the kind of neglect that turns ruts into ankle hazards. Good choice for a Saturday afternoon when you want the experience without the downtown crowd.
+
+---
+
+### **[Colorado Ice Works](https://coloradoiceworks.com/)**
+
+3313 S Santa Fe Dr, Englewood, CO 80110 (Englewood) | $$ | Reservations: No
+
+Another multi-sheet facility, this one down in Englewood off Santa Fe. Colorado Ice Works leans heavily into skating lessons and programs, which is either reassuring or mildly humiliating depending on how you feel about being lapped by eight-year-olds in figure skates. The upside of a lesson-focused rink is that the staff is used to beginners and not weird about it. Public sessions are available, the ice is kept in good condition, and if you've actually been meaning to take a lesson instead of just suffering through public skate, this is the spot to do that without judgment.
+
+---
+
+### **[Apex Center Ice Arena](https://apexprd.org/facility/apex-center/#accordion-2)**
+
+13150 W 72nd Ave, Arvada, CO 80005 (Arvada) | $$ | Reservations: No
+
+The Apex Center is the kind of rec facility that does everything and does it competently. The ice arena runs public skate sessions and has rental skates on hand. It's out in Arvada, so if you're based on the west side of the metro this is your most logical option, and the lack of destination-rink pretense is a genuine plus. The crowd skews family and recreational, the building is warm, and the whole operation runs with the kind of quiet efficiency that good municipal rec facilities have. No atmosphere to speak of, but sometimes that's exactly right.
+
+---
+
+### **Foothills Ice Arena**
+
+2250 S Kipling St, Lakewood, CO 80227 (Lakewood) | $ | Reservations: No
+
+Foothills is the workhorse budget option on the west side. No website to speak of, which tells you everything you need to know about the aesthetic. What it does have is affordable public skate sessions, skate rentals, and an absence of pressure that beginner skaters should honestly find comforting. This isn't a place people go to be seen. It's a place people go to skate. If you're in Lakewood or nearby and you want to get on ice without spending too much or thinking too hard, Foothills handles that job fine.
+
+---
+
+### **[Family Sports Center](https://www.ssprd.org/Family-Sports-Center)**
+
+6901 S Peoria St, Centennial, CO 80112 (Centennial) | $$ | Reservations: No
+
+Family Sports Center is a large multi-sport complex way out in Centennial, and the ice operation is part of a broader facility that includes everything from gymnastics to fitness. The rink runs public sessions and has the full rental setup. It earns its spot on this list specifically for south-metro residents who don't want to drive to Lowry or downtown but want a legit rink experience. The crowd is reliably family-oriented, which creates that specific energy where nobody is judging your form because they're all watching their kid try not to fall.
+
+---
+
+**The Verdict**
+
+If you want the memory, go to Evergreen Lake. The drive is worth it, the setting is legitimately stunning, and falling on a frozen mountain lake with pine trees around you is a much better story than falling at a strip mall rink. If you need convenience and don't want to leave the city, Skyline Park puts you downtown for cheap with zero planning required. If you want actual good ice and a real facility experience, Big Bear in Lowry is quietly the best bet inside city limits. The rest of the list fills in by geography: pick whatever's closest to you, wear the thick socks, and make peace with the wall being your best friend for the first twenty minutes. Everyone starts there.`,
+    category: "activities",
+    author: "Ryan Estes",
+    date: "2026-12-16",
+    readTime: "6 min read",
+    image: "/images/best-ice-skating-denver.png",
+    featured: false,
+    tags: ["Ice Skating", "Winter", "Best Of", "Denver"],
   }
 ];
 
