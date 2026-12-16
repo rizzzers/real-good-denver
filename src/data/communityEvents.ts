@@ -3313,4 +3313,13 @@ export const communityEvents: CommunityEvent[] = [
     description:
       "Dry for the month? Learn to make your own craft mocktails at home during B&GC's Dry January mocktail class, hosted at the clandestine drinking spot beneath Halcyon in Cherry Creek. B&GC's menu includes the refreshing Sober Adjacent, made with Ritual N/A gin, Giffard elderflower, lemon, strawberry, rhubarb and ginger.",
   },
+  {
+    id: "molino-chido-holiday-tamales-2026-12-24",
+    title: "Holiday Tamales Pre-Order at Molino Chido",
+    date: "2026-12-24",
+    time: "Pickup 9:00 AM-12:00 PM",
+    location: "Molino Chido, Stanley Marketplace, Denver",
+    description:
+      "Molino Chido is getting into the holiday spirit with a special tamale pre-order made from house-milled masa. Pre-order now for pickup on Dec. 24 between 9 AM and noon. Each dozen is $36 and comes in mushroom mole negro, chicken mole verde or beef brisket mole rojo. Add a bottle of Sauvignon Blanc from Domaine de la Fidélité to your order for $27. Pre-orders are available on OpenTable.",
+  },
 ];
