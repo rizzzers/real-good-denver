@@ -3332,4 +3332,14 @@ export const communityEvents: CommunityEvent[] = [
       "Enjoy a cozy holiday afternoon at HW Home with last-minute holiday shopping, light refreshments, and conversation about seasonal wellness and rituals for the new year. Denver author and wellness mentor Radhika Mukhija will share readings from Radiant Rituals, published by Boulder-based Shambhala Publications. Optional aura photography by House of Aura and tarot readings with Fabrieks are available at separate prices. $35 ticket includes a signed copy of the book and refreshments.",
     link: "https://www.eventbrite.com/e/radiant-rituals-a-winter-gathering-for-rest-renewal-tickets-2006134984743",
   },
+  {
+    id: "out-of-the-wishing-well-sie-filmcenter-2027-01-17",
+    title: "Out of the Wishing Well: Foo Fighters Documentary Screening",
+    date: "2027-01-17",
+    time: "Doors open 3:00 PM",
+    location: "SIE FilmCenter, Denver",
+    description:
+      "Out of the Wishing Well - Stories - Memories - Foo Fighters is a 17-minute independent documentary and a love letter to the past. Funny and personal, it's one fan's thank-you to the Foo Fighters for the memories that helped shape who he is. By the end, it goes somewhere much deeper than music. Doors open at 3:00 PM. Tickets are on sale now.",
+    link: "https://www.wishingwellfilm.com",
+  },
 ];
