@@ -3342,4 +3342,14 @@ export const communityEvents: CommunityEvent[] = [
       "Out of the Wishing Well - Stories - Memories - Foo Fighters is a 17-minute independent documentary and a love letter to the past. Funny and personal, it's one fan's thank-you to the Foo Fighters for the memories that helped shape who he is. By the end, it goes somewhere much deeper than music. Doors open at 3:00 PM. Tickets are on sale now.",
     link: "https://www.wishingwellfilm.com",
   },
+  {
+    id: "a-tavola-winter-market-2027-01-14",
+    title: "A Tavola Winter Market",
+    date: "2027-01-14",
+    time: "5:00-8:00 PM, every Thursday through March 25",
+    location: "Denver Design District, 575 S Broadway, Denver",
+    description:
+      "Farmers market season doesn't have to end when the snow arrives. A Tavola Winter Market is back for its second year, filling the Denver Design District every Thursday evening from January 14 through March 25, 2027. Come by after work to meet nearly 50 growers, makers, and culinary artisans, all indoors. Stock up on local groceries for the week, pick up something ready to eat, and settle in with live music and neighbors. Produced by Jarman and Co. Events, the team behind the South Pearl Street Farmers Market. Admission is free.",
+    link: "https://www.atavolawintermarket.com/",
+  },
 ];
