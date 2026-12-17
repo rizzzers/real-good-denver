@@ -351,6 +351,7 @@ export default function AdminGiveawayPage({ params }: { params: { id: string } }
           )}
           {drawResult && <p className="mb-4 text-sm text-gray-700">{drawResult}</p>}
           <div className="flex flex-wrap gap-2">
+            <Link href={`/admin/giveaways/${g.id}/wheel`} className="rounded-lg px-4 py-2 text-sm font-semibold text-white" style={{ backgroundColor: "#ff4d4d" }}>Open spinning wheel</Link>
             {!winner && <button onClick={() => draw(false)} className="rounded-lg px-4 py-2 text-sm font-semibold text-white" style={{ backgroundColor: BLUE }}>Draw winner</button>}
             {winner && <button onClick={() => draw(true)} className="rounded-lg border border-gray-200 px-4 py-2 text-sm">Redraw (skip current winner)</button>}
             {winner && <button onClick={clearWinner} className="rounded-lg border border-gray-200 px-4 py-2 text-sm text-red-600">Clear winner</button>}
