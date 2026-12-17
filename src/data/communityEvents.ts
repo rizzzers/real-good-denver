@@ -3127,11 +3127,12 @@ export const communityEvents: CommunityEvent[] = [
   },
   {
     id: "nye-2026-sorry-gorgeous",
-    title: "New Year's Eve at Sorry Gorgeous",
+    title: "Velvet Dream New Year's Eve at Sorry Gorgeous",
     date: "2026-12-31",
+    time: "Early Affair 3-9 PM, Midnight Revelry 9 PM to close",
     location: "Sorry Gorgeous, Denver",
     description:
-      "Ring in 2027 high above Denver at the rooftop bar, with music, a welcome cocktail, and a festive atmosphere to close out the year. Additional details will be announced soon.",
+      "Ring in 2027 high above Denver at Sorry Gorgeous. The rooftop bar is planning a gorgeous New Year's Eve celebration featuring live performers, DJs and a bubbles toast to close out the year in style. Choose your own adventure with two entry ticket options: An Early Affair from 3 to 9 PM for pre-midnight indulgence ($20 in advance), or Midnight Revelry from 9 PM to close ($30 in advance). Craft cocktails and bubbles are available for purchase, and table reservations and premium table service are available for additional fees.",
     link: "https://sorrygorgeousrooftop.com",
   },
   {
@@ -3351,5 +3352,21 @@ export const communityEvents: CommunityEvent[] = [
     description:
       "Farmers market season doesn't have to end when the snow arrives. A Tavola Winter Market is back for its second year, filling the Denver Design District every Thursday evening from January 14 through March 25, 2027. Come by after work to meet nearly 50 growers, makers, and culinary artisans, all indoors. Stock up on local groceries for the week, pick up something ready to eat, and settle in with live music and neighbors. Produced by Jarman and Co. Events, the team behind the South Pearl Street Farmers Market. Admission is free.",
     link: "https://www.atavolawintermarket.com/",
+  },
+  {
+    id: "nye-2026-pip-mediterranean",
+    title: "New Year's Eve at Pip Mediterranean Kitchen + Bar",
+    date: "2026-12-31",
+    location: "Pip Mediterranean Kitchen + Bar, Denver",
+    description:
+      "Denver's new tapas hotspot, Pip Mediterranean Kitchen + Bar, is celebrating New Year's Eve with a seven-course prix fixe menu of Mediterranean-inspired bites. The dinner is $95 per person, with an optional drink pairing for $45. To book your table, email pipdenver@ediblebeats.com.",
+  },
+  {
+    id: "nye-2026-ay-papi",
+    title: "Escape to 2027 at Ay Papi",
+    date: "2026-12-31",
+    location: "Ay Papi, Cherry Creek, Denver",
+    description:
+      "Escape to 2027 at Cherry Creek's Latin-inspired bar, Ay Papi. Tropical Glamor is the theme of the evening. Tables are available all evening long for pre-midnight revelry, or guests can book NYE tables for $175 per person, getting a front-and-center table for a night of sipping, dancing and celebrating, plus a sparkling toast at midnight. Book your table or reservation on OpenTable.",
   },
 ];
