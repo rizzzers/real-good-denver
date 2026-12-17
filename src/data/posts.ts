@@ -5783,6 +5783,40 @@ If you can only do one, Strawberry Park is the one. It is the answer to the ques
     image: "/images/best-hot-springs-near-denver.png",
     featured: false,
     tags: ["Hot Springs", "Day Trips", "Best Of", "Denver"],
+  },
+  {
+    id: 72,
+    slug: "best-cheesesteak-denver-little-arthurs-hoagies",
+    title: "Best Cheesesteak in Denver: Little Arthur’s Hoagies",
+    excerpt: "Trust only Philadelphians to make top-tier cheesesteaks, specifically this Philadelphian.",
+    fullContent: `This ‘best’ list, unlike those past, is not actually a list, but one solid recommendation. Because that is, arguably, all that’s necessary. When in Denver and craving a cheesesteak, look to Little Arthur’s Hoagies, then look no further. Well, look at the menu, and then look no further. Founded by AJ Shreffler, a born and raised Philadelphian (who is no rookie to the cheesesteak game), these are authentic, mouthwatering and would make even Philly proud.
+
+![A Little Arthur’s cheesesteak with hot cherry peppers on branded deli paper](/images/best-cheesesteak-denver-little-arthurs.jpg)
+
+Little Arthur’s originally started as a pop-up operating out of AJ’s apartment kitchen, and is now located in Out of the Barrel Taproom in Denver’s Cap Hill neighborhood. Throughout his many years in fine dining, AJ learned proper technique and refined his skills, acquiring the essential knowledge to, successfully, build something of his own. He now operates a business that is not only thriving, but rooted in something from his hometown.
+
+Philadelphian foods are old school and indulgent, with no room for pretension. They present distinct, punchy flavors. “Philadelphia is known as a blue-collar place, [it’s] a little rough around the edges, and I feel like [our] staple foods really speak to that. That’s what makes it quintessentially Philadelphian,” AJ shared in an interview.
+
+The meeting of archetypal American food in a local Colorado brewery just works. It’s simple, damn good food in an environment that doesn’t feel stuffy or pretentious, but inviting. AJ wanted Little Arthur’s to feel like a “mom-and-pop joint,” and it does. It has a come-as-you-are, stay-as-long-as-you-like atmosphere.
+
+It helps to arrive starving, as Little Arthur’s sandwiches are impressively sized, but when it’s this good, it doesn’t matter all that much. You’ll want to finish, hungry or not. When you first receive your cheesesteak, you might think something along the lines of “Wow! I could never finish this,” or “I’ll definitely take half home,” but then, 10 minutes later, you’ll stare down at Little Arthur’s-branded deli paper, absent of any signs of a cheesesteak, and start planning your next visit.
+
+AJ’s fine dining background is apparent in the quality of Little Arthur’s food. They do everything right, the way you want it to be done. The operation begins at 4am and lasts until 11pm, 7 days a week. The rolls are baked fresh daily, with a tight, even crumb: “Every single day. We never serve a day-old roll,” AJ said, with pride. Onions are sliced in house, the meat is tender, with a rich, beefy flavor, and steak add-on options are expansive.
+
+Little Arthur’s cheesesteaks are the perfect enhancement for a Sunday spent watching football, the ideal bite to enjoy alongside a local beer, or the obvious choice if you’re an East Coaster craving a taste of home.
+
+Do as the boss does and try out AJ’s signature order: Classic Cheesesteak with Cooper Sharp American cheese, sautéed mushrooms, and fried onions. Bring it to the next level and order a side of hot cherry peppers to enjoy as a palate cleanser in between bites: “A little tang, a little spice on the side, a little acidic ‘how ya doin’?’” AJ laughed.
+
+Little Arthur’s is open Monday 4-9pm, Tuesday-Saturday 12-9pm, and Sundays 12-6pm, at 205 E 7th Ave, Denver, CO 80203.
+
+Hands down, best cheesesteak in the Denver metro area. If you’ve had one, you can vouch for this, and if you haven’t, go find out, preferably sooner, then thank us later.`,
+    category: "food",
+    author: "Palmer White",
+    date: "2026-12-17",
+    readTime: "3 min read",
+    image: "/images/best-cheesesteak-denver-little-arthurs.jpg",
+    featured: false,
+    tags: ["Cheesesteak", "Sandwiches", "Capitol Hill", "Best Of", "Denver"],
   }
 ];
 

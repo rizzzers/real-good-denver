@@ -225,7 +225,7 @@ export default function BestOfDenverPostClient({ related }: { related: Post[] })
             <div className="post-content" dangerouslySetInnerHTML={{ __html: renderedContent }} />
           )}
           <PostMap content={post.fullContent} />
-          <AuthorBio />
+          <AuthorBio author={post.author} />
         </div>
       </section>
 
