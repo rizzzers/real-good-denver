@@ -7,6 +7,7 @@ interface AuthorProfile {
   tagline: string;
   bio: string;
   url?: string;
+  photoSize?: number;
 }
 
 const RYAN: AuthorProfile = {
@@ -22,12 +23,14 @@ const AUTHORS: Record<string, AuthorProfile> = {
     name: "Palmer White",
     photo: "/authors/palmer-white.png",
     tagline: "Food & Travel Writer",
+    photoSize: 128,
     bio: "Originally from the East Coast, Palmer is a Denver-based food and travel writer and former line cook. Her writing explores the people, places, and culinary traditions behind food, with a particular interest in the characters and kitchens that shape Denver's dining scene. When she's not writing or eating her way around the city, she's probably planning her next trip or cooking at home.",
   },
 };
 
 export default function AuthorBio({ author }: { author?: string }) {
   const profile = (author && AUTHORS[author]) || RYAN;
+  const size = profile.photoSize ?? 80;
   return (
     <div className="mt-12 mb-8 p-6 bg-card border border-border rounded-2xl shadow-sm">
       <p className="text-xs font-semibold uppercase tracking-widest text-muted-foreground mb-4">
@@ -38,9 +41,10 @@ export default function AuthorBio({ author }: { author?: string }) {
           <Image
             src={profile.photo}
             alt={profile.name}
-            width={80}
-            height={80}
-            className="w-20 h-20 rounded-full object-cover"
+            width={size}
+            height={size}
+            style={{ width: size, height: size }}
+            className="rounded-full object-cover"
           />
         </div>
         <div>
