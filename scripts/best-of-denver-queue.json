@@ -930,8 +930,9 @@
       "Denver"
     ],
     "scheduledFor": null,
-    "status": "pending",
-    "season": "winter"
+    "status": "published",
+    "season": "winter",
+    "publishedAt": "2026-12-17T01:01:42.489Z"
   },
   {
     "slug": "best-mac-and-cheese-denver",

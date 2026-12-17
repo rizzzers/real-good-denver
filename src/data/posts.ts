@@ -5696,6 +5696,93 @@ If you want the memory, go to Evergreen Lake. The drive is worth it, the setting
     image: "/images/best-ice-skating-denver.png",
     featured: false,
     tags: ["Ice Skating", "Winter", "Best Of", "Denver"],
+  },
+  {
+    id: 71,
+    slug: "best-hot-springs-near-denver",
+    title: "Best Hot Springs Near Denver Worth the I-70 Gamble",
+    excerpt: "December in Colorado means one thing: I-70 is a slot machine, and the payout is a steaming pool surrounded by snow-covered mountains. You've already sat in that Georgetown parking lot watching a Subaru guy demolish a breakfast burrito. Worth it.",
+    fullContent: `December in Colorado means one thing above all else: I-70 is a slot machine, and the payout is a steaming pool of geothermal water surrounded by snow-covered mountains. You already know the risk. You've sat in that parking lot in Georgetown for two hours watching a guy in a Subaru eat a breakfast burrito. You know. But the hot springs are worth it, and you keep going back, because Denver winters are cold and your body is tired and sometimes you need to sit in 104-degree water and stare at a mountain until your problems feel smaller.
+
+Colorado has more hot springs per square mile than you probably realize, and they are not all created equal. Some are wild and clothing-optional and staffed by people who look like they've been living in the mountains since 1974. Some are resort operations with waterslides and $18 poolside cocktails. Some are barely more than a warm puddle next to a river, and you have to ask yourself if you drove three hours for a warm puddle next to a river. The answer, sometimes, is yes.
+
+Here are the ones worth the gamble, ranked by overall worth-it-ness for someone coming from Denver.
+
+---
+
+### **[Strawberry Park Natural Hot Springs](http://strawberryhotsprings.com/)**
+44200 Co Rd 36, Steamboat Springs, CO 80487 | $$$ | Reservations: Recommended
+
+The drive to Strawberry Park is not the drive to Glenwood. You're going to Steamboat Springs, which means you're committing. That's a 160-mile trip on US-40 through Rabbit Ears Pass, and in December that road has opinions. But Strawberry Park is the one people mean when they say hot springs in Colorado with a certain kind of reverence. Rock-lined pools carved into the hillside. A creek running cold right next to water that will cook you. After dark it goes clothing-optional, the vibe shifts completely, and the stars above Steamboat are genuinely rude in how good they look. This is the benchmark. Everything else gets compared to this.
+
+---
+
+### **[Iron Mountain Hot Springs](https://www.ironmountainhotsprings.com/)**
+281 Centennial St, Glenwood Springs, CO 81601 | $$$ | Reservations: Recommended
+
+Glenwood Springs is two hours on I-70, which means it is exactly close enough to ruin a Sunday. Iron Mountain is the newer, more intentional option in town, with sixteen individual soaking pools terraced down toward the Colorado River, each one a slightly different temperature so you can migrate like a sensible person. The views of the canyon and the river are legitimately spectacular, and the whole operation feels like someone actually thought about the experience. Family-friendly during the day, considerably more peaceful after dark. Book ahead, especially on winter weekends, because everyone in Denver had the same idea.
+
+---
+
+### **[Glenwood Hot Springs Pool](https://www.hotspringspool.com/)**
+401 N River St, Glenwood Springs, CO 81601 | $$ | Reservations: No
+
+The older, louder sibling. The Glenwood pool is enormous, one of the largest natural hot springs pools in the world, and it has been there since 1888. It's rowdy. There are kids. There is a waterslide. If you show up expecting Strawberry Park, you will be confused. But the size means it rarely feels crowded in the way a smaller pool would, the price point is reasonable, and sometimes what you want after a brutal week is to float in a giant warm pool without anyone asking you to be quiet. It delivers that specific thing extremely well.
+
+---
+
+### **[Mount Princeton Hot Springs Resort](https://mtprinceton.com/)**
+15870 Co Rd 162, Nathrop, CO 81236 | $$$ | Reservations: Recommended
+
+About two and a half hours south of Denver, tucked into the Chalk Creek canyon with one of the more dramatic mountain backdrops in the state. Mount Princeton the peak, 14,197 feet, is just sitting there while you soak. The creek pools are the move here, where hot and cold water mix naturally along the creek bed, but the resort pools are well maintained and the whole property has a pulled-together feel. Good option if you're combining it with a Buena Vista trip or trying to knock out a full weekend in the Arkansas River Valley.
+
+---
+
+### **[Cottonwood Hot Springs Inn & Spa](http://cottonwoodhs.com/)**
+18999 Co Rd 306, Buena Vista, CO 81211 | $$ | Reservations: Recommended
+
+Smaller and quieter than Mount Princeton, also in the Buena Vista orbit. Cottonwood runs on a clothing-optional, contemplative energy. No waterslides. No pool bars. The vibe is intentional relaxation, and the natural setting along Cottonwood Creek earns that framing. Good for people who want the backcountry hot spring experience without actually hiking to a backcountry hot spring. The fact that it's a short drive from Mount Princeton means a Buena Vista weekend can include both.
+
+---
+
+### **[Wiesbaden Hot Springs Hotel & Spa](http://www.wiesbadenhotsprings.com/)**
+625 5th St, Ouray, CO 81427 | $$$ | Reservations: Recommended
+
+Ouray is four hours from Denver and worth every minute, but let's not pretend you're doing this on a Saturday and coming home the same night. The Wiesbaden is a historic hotel with a vapor cave, a soaking pool, and an outdoor pool, and it sits in one of the most genuinely beautiful small towns in Colorado. Ouray is called the Switzerland of America by people who want to undersell it. The whole box canyon situation is dramatic in a way that feels unfair. The Wiesbaden captures that setting and pairs it with serious hot springs infrastructure. This is a full weekend trip and it should be.
+
+---
+
+### **[Orvis Hot Springs](http://www.orvishotsprings.com/)**
+1585 County Rd #3, Ridgway, CO 81432 | $$ | Reservations: Recommended
+
+Just outside Ridgway, which is just outside Ouray, which means you're already committed if you're here. Orvis is clothing-optional, small-scale, and genuinely unpretentious. The outdoor pool has a view of the San Juan Mountains that makes it hard to leave. Good complement to a Wiesbaden stay if you want to build a full Ouray-area soak itinerary, which is a thing you can absolutely do.
+
+---
+
+### ****Salida Hot Springs Aquatic Center****
+410 W Rainbow Blvd, Salida, CO 81201 | $ | Reservations: No
+
+**Salida Hot Springs Aquatic Center** is a municipal facility, which sounds like a downgrade until you understand that Salida's geothermal water is the real deal and the price of admission makes everything else on this list look expensive. It's indoors, it's unpretentious, and it's genuinely good. The town of Salida is worth a stop on its own, and combining a soak here with breakfast or dinner on F Street makes for a solid two-and-a-half-hour day trip. Underrated.
+
+---
+
+### **[Idaho Springs Massage](http://www.idahospringsmassage.com/)**
+1800 Colorado Blvd #9, Idaho Springs, CO 80452 | $$ | Reservations: Recommended
+
+Idaho Springs sits less than an hour from Denver on I-70, which makes it the lowest-commitment option on this list. This isn't a large resort operation. It's a smaller, more intimate setup with private soaking and massage services. The water is the genuine geothermal article, and the fact that you can be soaking in hot springs 45 minutes after leaving Capitol Hill is not nothing. For a quick decompression without committing to a mountain drive in December, this earns consideration.
+
+---
+
+**The Verdict**
+
+If you can only do one, Strawberry Park is the one. It is the answer to the question. But it demands the most commitment, and I-70 in December is a negotiation with fate, so calibrate your ambitions accordingly. Glenwood is the closest real option, Iron Mountain is the most refined version of that trip, and Salida is the most underrated value play in the state. The Ouray corridor, Wiesbaden and Orvis together, is a full weekend worth planning when the mountains cooperate. Pack chains, leave early, and don't check traffic after you've already merged onto the highway. You don't want to know.`,
+    category: "outdoors",
+    author: "Ryan Estes",
+    date: "2026-12-17",
+    readTime: "6 min read",
+    image: "/images/best-hot-springs-near-denver.png",
+    featured: false,
+    tags: ["Hot Springs", "Day Trips", "Best Of", "Denver"],
   }
 ];
 
