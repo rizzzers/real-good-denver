@@ -3369,4 +3369,64 @@ export const communityEvents: CommunityEvent[] = [
     description:
       "Escape to 2027 at Cherry Creek's Latin-inspired bar, Ay Papi. Tropical Glamor is the theme of the evening. Tables are available all evening long for pre-midnight revelry, or guests can book NYE tables for $175 per person, getting a front-and-center table for a night of sipping, dancing and celebrating, plus a sparkling toast at midnight. Book your table or reservation on OpenTable.",
   },
+  {
+    id: "bison-days-2027-01-07-castellows",
+    title: "Bison Days: The Castellows with Logan Dixon",
+    date: "2027-01-07",
+    time: "7:00 PM",
+    location: "Broken Bow Western Bar and Dance Hall, Denver",
+    description:
+      "Bison Days is an annual country concert series that runs alongside the National Western Stock Show and benefits Make-A-Wish Colorado. This show: The Castellows with Logan Dixon at Broken Bow. Six shows run every Thursday and Friday from Jan. 7 through Jan. 22, with Thursdays at Broken Bow Western Bar and Dance Hall and Fridays at Number Thirty Eight. Tickets are $20 in advance and $25 at the door, with 100% of ticket proceeds going to Make-A-Wish Colorado. 21+.",
+    link: "https://www.eventbrite.com/cc/bison-days-2027-4894527/",
+  },
+  {
+    id: "bison-days-2027-01-08-tanner-usrey",
+    title: "Bison Days: Tanner Usrey with Brandon Helder",
+    date: "2027-01-08",
+    time: "7:00 PM",
+    location: "Number Thirty Eight, 3560 Chestnut Pl, Denver, CO 80216",
+    description:
+      "Bison Days is an annual country concert series that runs alongside the National Western Stock Show and benefits Make-A-Wish Colorado. This show: Tanner Usrey with Brandon Helder at Number Thirty Eight. Six shows run every Thursday and Friday from Jan. 7 through Jan. 22, with Thursdays at Broken Bow Western Bar and Dance Hall and Fridays at Number Thirty Eight. Tickets are $20 in advance and $25 at the door, with 100% of ticket proceeds going to Make-A-Wish Colorado. 21+.",
+    link: "https://www.eventbrite.com/cc/bison-days-2027-4894527/",
+  },
+  {
+    id: "bison-days-2027-01-14-frankie-ballard",
+    title: "Bison Days: Frankie Ballard with Belles",
+    date: "2027-01-14",
+    time: "7:00 PM",
+    location: "Broken Bow Western Bar and Dance Hall, Denver",
+    description:
+      "Bison Days is an annual country concert series that runs alongside the National Western Stock Show and benefits Make-A-Wish Colorado. This show: Frankie Ballard with Belles at Broken Bow. Six shows run every Thursday and Friday from Jan. 7 through Jan. 22, with Thursdays at Broken Bow Western Bar and Dance Hall and Fridays at Number Thirty Eight. Tickets are $20 in advance and $25 at the door, with 100% of ticket proceeds going to Make-A-Wish Colorado. 21+.",
+    link: "https://www.eventbrite.com/cc/bison-days-2027-4894527/",
+  },
+  {
+    id: "bison-days-2027-01-15-bayker-blankenship",
+    title: "Bison Days: Bayker Blankenship with Tristan Trincado",
+    date: "2027-01-15",
+    time: "7:00 PM",
+    location: "Number Thirty Eight, 3560 Chestnut Pl, Denver, CO 80216",
+    description:
+      "Bison Days is an annual country concert series that runs alongside the National Western Stock Show and benefits Make-A-Wish Colorado. This show: Bayker Blankenship with Tristan Trincado at Number Thirty Eight. Six shows run every Thursday and Friday from Jan. 7 through Jan. 22, with Thursdays at Broken Bow Western Bar and Dance Hall and Fridays at Number Thirty Eight. Tickets are $20 in advance and $25 at the door, with 100% of ticket proceeds going to Make-A-Wish Colorado. 21+.",
+    link: "https://www.eventbrite.com/cc/bison-days-2027-4894527/",
+  },
+  {
+    id: "bison-days-2027-01-21-michael-harper-grace",
+    title: "Bison Days: Michael with Harper Grace",
+    date: "2027-01-21",
+    time: "7:00 PM",
+    location: "Broken Bow Western Bar and Dance Hall, Denver",
+    description:
+      "Bison Days is an annual country concert series that runs alongside the National Western Stock Show and benefits Make-A-Wish Colorado. This show: Michael with Harper Grace at Broken Bow. Six shows run every Thursday and Friday from Jan. 7 through Jan. 22, with Thursdays at Broken Bow Western Bar and Dance Hall and Fridays at Number Thirty Eight. Tickets are $20 in advance and $25 at the door, with 100% of ticket proceeds going to Make-A-Wish Colorado. 21+.",
+    link: "https://www.eventbrite.com/cc/bison-days-2027-4894527/",
+  },
+  {
+    id: "bison-days-2027-01-22-jerrod-niemann",
+    title: "Bison Days: Jerrod Niemann with Tyler Griffith",
+    date: "2027-01-22",
+    time: "7:00 PM",
+    location: "Number Thirty Eight, 3560 Chestnut Pl, Denver, CO 80216",
+    description:
+      "Bison Days is an annual country concert series that runs alongside the National Western Stock Show and benefits Make-A-Wish Colorado. This show: Jerrod Niemann with Tyler Griffith at Number Thirty Eight. Six shows run every Thursday and Friday from Jan. 7 through Jan. 22, with Thursdays at Broken Bow Western Bar and Dance Hall and Fridays at Number Thirty Eight. Tickets are $20 in advance and $25 at the door, with 100% of ticket proceeds going to Make-A-Wish Colorado. 21+.",
+    link: "https://www.eventbrite.com/cc/bison-days-2027-4894527/",
+  },
 ];
