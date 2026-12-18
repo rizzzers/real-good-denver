@@ -945,8 +945,9 @@
       "Denver"
     ],
     "scheduledFor": null,
-    "status": "pending",
-    "season": "winter"
+    "status": "published",
+    "season": "winter",
+    "publishedAt": "2026-12-18T19:55:40.454Z"
   },
   {
     "slug": "best-whiskey-bar-denver",
