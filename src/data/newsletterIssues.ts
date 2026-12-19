@@ -8,6 +8,13 @@ export interface NewsletterIssue {
 
 export const newsletterIssues: NewsletterIssue[] = [
   {
+    slug: "denver-grandma-wins-601k-after-a-swat-raid-over-an-iphone-glitch",
+    title: "Denver Grandma Wins $601K After a SWAT Raid Over an iPhone Glitch.",
+    date: "2026-12-18",
+    description: "A Denver grandmother won $601,000 after a mistaken SWAT raid, the issue's lead story. Block 162 sold for $228 million, three Denver restaurant groups announced expansions within 10 days, and Southwest's new airport lounge is set to be the largest in the Americas. Plus, Denver's mayor announced the city is a finalist to host a 2032 national convention, and the National Western Center's CEO quietly departed after just six months on the job.",
+    htmlFile: "/newsletter-issues/denver-grandma-wins-601k-after-a-swat-raid-over-an-iphone-glitch.html",
+  },
+  {
     slug: "denver-is-burning-menus-freezing-on-i-70-and-arguing-about-parking",
     title: "Denver is burning menus, freezing on I-70, and arguing about parking for a stadium that does not exist yet.",
     date: "2026-12-09",
