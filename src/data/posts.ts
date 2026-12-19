@@ -5889,6 +5889,94 @@ Denver's mac and cheese landscape runs the full spectrum, from Five Points soul 
     image: "/images/best-mac-and-cheese-denver.png",
     featured: false,
     tags: ["Mac and Cheese", "Comfort Food", "Best Of", "Denver"],
+  },
+  {
+    id: 74,
+    slug: "best-whiskey-bar-denver",
+    title: "Best Whiskey Bar in Denver for Sipping Through a Snowstorm",
+    excerpt: "There's a specific kind of Denver winter night that demands whiskey, not beer, not wine, not some clever gin cocktail with a dehydrated citrus wheel. The snow is coming sideways, your boots are soaked, and you need a bar that feels like a decision, not a placeholder.",
+    fullContent: `There's a specific kind of Denver winter night that demands whiskey. Not beer, not wine, not a clever gin cocktail with a dehydrated citrus wheel. Whiskey. The snow is coming sideways down Colfax, your boots are already wet, and the mountains have disappeared behind a wall of grey. You need a bar that feels like a decision, not a placeholder.
+
+Denver, bless it, actually delivers on this. The whiskey bar scene here runs the full spectrum, from cathedral-serious to beautifully dive-y, and knowing which one to walk into on a given snowstorm is half the battle. The other half is knowing what to order when you get there. We've done the research. You're welcome.
+
+Here's where you're going.
+
+---
+
+### **[Williams & Graham](http://williamsandgraham.com/)**
+
+3160 Tejon St, Denver, CO 80211 (LoHi) | $$$ | Reservations: Recommended
+
+This is the benchmark. Full stop. Williams & Graham enters through a fake bookshelf in a fake speakeasy setup that should feel gimmicky and somehow never does, because the moment you're inside, the place earns every inch of its reputation. The whiskey list here isn't a list, it's a document. Bourbons, Scotches, ryes, Japanese expressions you've been meaning to try for years, all organized with the kind of quiet confidence that says the bar knows more than you do and is happy to help. On a snowy night, this is where you sit at the bar, ask for a recommendation in the under-$20-a-pour range, and let the bartender surprise you. They will.
+
+---
+
+### **[Occidental](http://occidentalbar.com/)**
+
+1950 W 32nd Ave, Denver, CO 80211 (LoHi) | $$ | Reservations: No
+
+Where Williams & Graham is the library, Occidental is the living room, and sometimes that's exactly what you need. The vibe is warm, dimly lit, and genuinely welcoming in a way that doesn't feel engineered. The whiskey selection punches hard for a neighborhood bar, with enough depth that you're not just choosing between rail and top shelf. The cocktail program is tight and confident, built around spirit-forward drinks that make sense in winter. Occidental is for the night when you want to stay for three drinks and talk to whoever sits down next to you. No reservations, just walk in from the snow and find a spot.
+
+---
+
+### **Death & Co Denver**
+
+1280 25th St, Denver, CO 80205 (RiNo) | $$$ | Reservations: Recommended
+
+The New York original built its reputation as one of the most influential cocktail bars in the country, and the Denver outpost carries that weight without being precious about it. Death & Co is where whiskey meets craft at a level that borders on academic. The bartenders here will build you something that recontextualizes whatever bourbon or rye you thought you understood. If you're a sipper who prefers your whiskey straight, they'll respect that too. This is not a jeans-and-a-hoodie situation unless your hoodie is expensive. Show up, order something ambitious, and appreciate that Denver has a bar this serious.
+
+---
+
+### **[The Plimoth](http://www.theplimoth.com/)**
+
+2335 E 28th Ave, Denver, CO 80205 (Cole) | $$ | Reservations: No
+
+The Plimoth is a little off the radar and that's exactly why it belongs on this list. Tucked into a neighborhood that rewards the people who actually live in Denver rather than the people visiting it, this bar has a genuinely considered whiskey selection and the kind of relaxed, unhurried atmosphere that makes a snowstorm feel like an excuse rather than an inconvenience. Grab a booth, work through something you haven't tried before, and appreciate the absence of a line out the door.
+
+---
+
+### **[Meadowlark Bar](http://www.meadowlarkbar.com/)**
+
+2701 Larimer St, Denver, CO 80205 (RiNo) | $$ | Reservations: No
+
+Meadowlark has always had good bones, and the whiskey selection here is broader than the bar's unpretentious exterior suggests. This is a place that earns repeat visits because it doesn't try too hard. The pours are honest, the atmosphere is loose, and on a winter night when the streets outside are empty, it has exactly the right amount of ambient noise to make you feel like you're inside civilization. Order a rye something, find a corner, and stay a while.
+
+---
+
+### **[Pints Pub](http://pintspub.com/index.html?devicelock=desktop)**
+
+221 W 13th Ave, Denver, CO 80204 (Golden Triangle) | $ | Reservations: No
+
+Yes, Pints Pub is on a whiskey bar list. Here's why. This place stocks one of the most legitimately serious Scotch whisky selections in Denver, and it does so inside a wood-paneled British pub that was built for bad weather. The selection skews heavily Scottish, which means if you've been meaning to work your way through the Islay expressions or finally understand what all the Speyside fuss is about, Pints is where you do it. The prices are reasonable, the room is cozy in an old-country way, and nobody is judging you for ordering something peaty at 7pm on a Wednesday in December.
+
+---
+
+### **[Sputnik](http://www.sputnikdenver.com/)**
+
+3 S Broadway, Denver, CO 80209 (South Broadway) | $ | Reservations: No
+
+Sputnik is dive bar energy with a whiskey list that has no business being this good. This is where you end up after somewhere else, or where you start because you're being honest with yourself about the kind of night it's going to be. The room is dark, the music is usually right, and the bar stocks enough interesting American whiskeys to keep you occupied. It's not precious, it doesn't take reservations, and it's exactly the kind of place that feels correct when snow is piling up on South Broadway outside.
+
+---
+
+### **[The Irish Rover Pub](https://theirishroverpub.com/)**
+
+54 S Broadway, Denver, CO 80209 (South Broadway) | $ | Reservations: No
+
+Irish whiskey is a whole category that Denver's bar scene sometimes underserves, and The Irish Rover Pub is the correction. Beyond the expected pours, the selection here gets into expressions that reward curiosity, and the room itself, wood-heavy, properly worn-in, genuinely pub-shaped, is exactly where you want to be when it's cold outside. This is the bar you walk into, shake the snow off your coat, order something Irish neat, and exhale for the first time all day.
+
+---
+
+**The Verdict**
+
+Williams & Graham is the answer if you want the best of the best and you planned ahead. Occidental is the answer if you want great whiskey in a room that actually relaxes you. Death & Co is for when you want your whiskey to come with an experience. And Pints Pub is for when you've finally decided to take Scotch seriously. The beautiful thing about Denver in December is that all of these bars exist within thirty minutes of each other, the snow is falling, you have no real reason to be anywhere, and whiskey is patient. Pick one, get there, and stay as long as the storm does.`,
+    category: "nightlife",
+    author: "Ryan Estes",
+    date: "2026-12-19",
+    readTime: "6 min read",
+    image: "/images/best-whiskey-bar-denver.png",
+    featured: false,
+    tags: ["Whiskey", "Cocktails", "Best Of", "Denver Bars"],
   }
 ];
 

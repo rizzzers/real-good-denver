@@ -960,8 +960,9 @@
       "Denver Bars"
     ],
     "scheduledFor": null,
-    "status": "pending",
-    "season": "winter"
+    "status": "published",
+    "season": "winter",
+    "publishedAt": "2026-12-19T00:46:49.029Z"
   },
   {
     "slug": "best-sledding-hill-denver",
