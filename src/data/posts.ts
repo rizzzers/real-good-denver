@@ -5977,6 +5977,110 @@ Williams & Graham is the answer if you want the best of the best and you planned
     image: "/images/best-whiskey-bar-denver.png",
     featured: false,
     tags: ["Whiskey", "Cocktails", "Best Of", "Denver Bars"],
+  },
+  {
+    id: 75,
+    slug: "best-sledding-hill-denver",
+    title: "Best Sledding Hill in Denver for Grown Adults With Something to Prove",
+    excerpt: "December in Denver means the snow finally stuck, the mountains are slammed, and you're standing in your garage with a Target sled and zero regrets. This is peak behavior.",
+    fullContent: `December in Denver. The snow finally stuck, the mountains are already packed with people who woke up at 4am for a parking spot, and you, a full adult human with responsibilities and a bad knee, are standing in your garage holding a sled you bought on impulse at Target. This is correct behavior. This is peak behavior. The ski pass costs four hundred dollars and requires a two-hour drive. The sled costs twelve. You do the math.
+
+But here's the thing about sledding in Denver that nobody tells you: not all hills are created equal. Some will humble you in the best possible way. Some will send you into a chain-link fence. Some are secretly crawling with six-year-olds who have better form than you and no fear of death. This list exists to help you find the hill that matches your specific energy, which is to say: adult, slightly competitive, unwilling to admit that your back hurts.
+
+Gear up. It snowed last night. You're burning daylight.
+
+---
+
+### **[Ruby Hill Park](https://www.denvergov.org/Community/Parks-and-Public-Spaces/Parks-Directory/Ruby-Hill-Park)**
+
+1200 W Florida Ave, Denver, CO 80223 (Rosedale) | Free | Reservations: No
+
+This is the one. If you tell someone in Denver you're going sledding, they're going to say Ruby Hill, and they're going to be right. The main sledding slope here is long, steep enough to actually matter, and wide enough that you're not constantly dodging other people's yard. Denver Parks and Recreation has even groomed portions of it in past winters, which means this hill takes the sport seriously even if you're pretending you don't. The views of the city from the top are genuinely good, which helps you feel less ridiculous about the fact that you're about to lie down on a piece of plastic and scream. This is the hill with something to prove. Start here.
+
+---
+
+### **[Cranmer Park](http://www.denvergov.org/)**
+
+4501 E 1st Ave, Denver, CO 80220 (Hilltop) | Free | Reservations: No
+
+Cranmer is Denver's quiet overachiever. The hill drops off from the sundial overlook with a clean, consistent grade and a long enough run that you actually build momentum before it's over. The neighborhood around it is full of old money and very nice dogs, and sledding here feels vaguely elegant, which is funny because you're going to eat it at least once. The views east and northeast are wide open, and on a clear December morning you get the full Front Range backdrop behind you. It's a beautiful place to embarrass yourself in front of strangers.
+
+---
+
+### **[Inspiration Point Park](http://denvergov.org/parks)**
+
+4901 Sheridan Blvd, Denver, CO 80212 (Berkeley) | Free | Reservations: No
+
+The name is doing a lot of work and it earns every bit of it. The hill at Inspiration Point is not the longest on this list, but the pitch is real and the setting, up above the Berkeley neighborhood with westward views toward the mountains, makes the whole thing feel more dramatic than it has any right to be. It's also less mobbed than Ruby Hill on a powder day, which matters if you're trying to have a moment and not a collision. Good spot for someone who wants the experience without the crowd.
+
+---
+
+### **[James A. Bible Park](https://www.denvergov.org/content/denvergov/en/denver-parks-and-recreation/parks/find-a-park.html)**
+
+6802 E Yale Ave, Denver, CO 80224 (Southeast Denver) | Free | Reservations: No
+
+Bible Park is big, sprawling, and underrated for sledding specifically because most people are there for the trails and the creek. But the hill on the north end of the park has a solid drop and a wide-open run-out, which means you're not going to end up in a bush or someone's dog. It tends to hold snow well because it doesn't get as much foot traffic as some other spots. If you live on the southeast side and you don't want to drive across town, this is your hill and you should feel good about that choice.
+
+---
+
+### **[Mamie D Eisenhower Park](https://www.denvergov.org/content/denvergov/en/denver-parks-and-recreation.html)**
+
+4300 E Dartmouth Ave, Denver, CO 80222 (Southeast Denver) | Free | Reservations: No
+
+Undersung and genuinely fun. The slope at Mamie Eisenhower is approachable without being boring, which is a hard balance to strike. It's a good hill for someone who wants to actually control their sled rather than survive it. The park is quiet, the vibe is neighborhood rather than scene, and there's something deeply satisfying about sledding a hill that most people have never thought about. You'll feel like you discovered something, even though it's been here the whole time.
+
+---
+
+### **[Harvard Gulch Park](https://www.denvergov.org/content/denvergov/en/denver-parks-and-recreation/parks.html)**
+
+550 E Iliff Ave, Denver, CO 80210 (University Hills) | Free | Reservations: No
+
+Harvard Gulch is the casual option, and casual is not a bad thing. The hill here is on the gentler side, which makes it excellent for people who want to sled but are also nursing an old sports injury they describe vaguely as a thing with their hip. The park is comfortable, well-maintained, and surrounded by a neighborhood that feels lived-in. If you're bringing someone who needs convincing that sledding is fun, this is the pitch. Low consequences. High enjoyment.
+
+---
+
+### **[Garland Park](https://www.denvergov.org/content/denvergov/en.html)**
+
+6300 E Mississippi Ave, Denver, CO 80224 (Virginia Village) | Free | Reservations: No
+
+Garland is a sleeper. It doesn't come up in conversation the way Ruby Hill does, but the terrain here is legitimately good and the park tends to be quieter on weekends. The hill has enough pitch to feel worthwhile and the layout means you can get multiple runs in without hiking forever back to the top. Good snow retention, good vibe, zero pretension.
+
+---
+
+### **[Berkeley Lake Park](http://www.denvergov.org/)**
+
+4601 W 46th Ave, Denver, CO 80212 (Berkeley) | Free | Reservations: No
+
+The hill at Berkeley Lake is not trying to be Ruby Hill and that's exactly why it works. It's approachable, it's fun, and the lake in the background makes the whole scene look like a postcard from somewhere colder and more picturesque than a Denver city park has any right to be. Good for a quick session when you don't want to commit to a whole sledding pilgrimage across town.
+
+---
+
+### **[Rude Park](https://www.denvergov.org/)**
+
+2855 W Holden Pl, Denver, CO 80204 (Villa Park) | Free | Reservations: No
+
+The name is correct. Rude Park has a hill that is a little rude, in the sense that it's steeper than it looks from the bottom and faster than you expect once you're committed. That's not a warning, that's a recommendation. It's on the west side, it's genuinely local, and it rewards people who show up without inflated expectations and leave slightly muddy and grinning.
+
+---
+
+### **Cheesman Park**
+
+Cheesman Park, Denver, CO (Capitol Hill) | Free | Reservations: No
+
+Cheesman is not a traditional sledding destination and you should know that going in. The hills are modest and the park is mostly flat. But there is a certain chaotic energy to sledding at Cheesman, surrounded by the Capitol Hill neighborhood in full winter mode, that makes it worth mentioning. It's not the best hill. It's the most Cheesman hill. If you know, you know.
+
+---
+
+**The Verdict**
+
+Ruby Hill is the answer. It's always the answer. But the best part of Denver's sledding scene is that it's genuinely distributed across the city, so wherever you are when it finally snows enough to matter, there's a hill within twenty minutes that will make you feel like a kid again and hurt your tailbone in a way you won't fully register until tomorrow. Grab the sled. Leave the ego in the car. Actually, bring the ego. That's the whole point.`,
+    category: "outdoors",
+    author: "Ryan Estes",
+    date: "2026-12-21",
+    readTime: "6 min read",
+    image: "/images/best-sledding-hill-denver.png",
+    featured: false,
+    tags: ["Sledding", "Winter", "Best Of", "Denver"],
   }
 ];
 

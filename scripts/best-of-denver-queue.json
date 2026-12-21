@@ -975,8 +975,9 @@
       "Denver"
     ],
     "scheduledFor": null,
-    "status": "pending",
-    "season": "winter"
+    "status": "published",
+    "season": "winter",
+    "publishedAt": "2026-12-21T22:43:29.358Z"
   },
   {
     "slug": "best-snow-day-activities-denver",
