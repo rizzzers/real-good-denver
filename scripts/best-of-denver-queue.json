@@ -990,8 +990,9 @@
       "Denver"
     ],
     "scheduledFor": null,
-    "status": "pending",
-    "season": "winter"
+    "status": "published",
+    "season": "winter",
+    "publishedAt": "2026-12-22T01:44:48.259Z"
   },
   {
     "slug": "best-mountain-breakfast-burrito-denver",
