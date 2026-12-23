@@ -1005,8 +1005,9 @@
       "Denver"
     ],
     "scheduledFor": null,
-    "status": "pending",
-    "season": "winter"
+    "status": "published",
+    "season": "winter",
+    "publishedAt": "2026-12-23T20:51:06.530Z"
   },
   {
     "slug": "best-tacos-denver",
