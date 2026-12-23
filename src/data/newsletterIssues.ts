@@ -8,6 +8,13 @@ export interface NewsletterIssue {
 
 export const newsletterIssues: NewsletterIssue[] = [
   {
+    slug: "denver-area-kids-are-paying-50k-a-year-for-two-hours-of-school",
+    title: "Denver-Area Kids Are Paying $50K a Year for Two Hours of School",
+    date: "2026-12-23",
+    description: "A Denver-area school is charging $50,000 a year while offering just two hours of AI-powered instruction daily. A downtown landlord is betting on rock-bottom rent to revive office space, and Denver is weighing a financing mechanism to help jumpstart the Broncos' new stadium. Plus, a Denver restaurant owner has been freed after ICE detention, the city auditor is pushing Denver to improve its bikeway program, new restaurants including The Acadian, LoDough Bakery Cafe, and Molino Cafe & Pan have opened, and the departing National Western Center CEO walked away with nearly $88,000.",
+    htmlFile: "/newsletter-issues/denver-area-kids-are-paying-50k-a-year-for-two-hours-of-school.html",
+  },
+  {
     slug: "denver-grandma-wins-601k-after-a-swat-raid-over-an-iphone-glitch",
     title: "Denver Grandma Wins $601K After a SWAT Raid Over an iPhone Glitch.",
     date: "2026-12-18",
