@@ -6265,6 +6265,110 @@ If you can only stop at one place, make it Santiago's. It's cheap, it's fast, th
     image: "/images/best-mountain-breakfast-burrito-denver.png",
     featured: false,
     tags: ["Breakfast Burrito", "Ski Day", "Best Of", "Denver"],
+  },
+  {
+    id: 78,
+    slug: "best-tacos-denver",
+    title: "Best Tacos in Denver, Settled Once and for All (It Won't Be)",
+    excerpt: "Denver's taco debate never ends, and honestly, that's the whole point. This city's too stubborn, too spread out, and too good at keeping secrets for anyone to declare a winner.",
+    fullContent: `Denver's taco debate never ends. It's not supposed to. The city is too big, too spread out, too culinarily stubborn for anyone to draw a clean line and say: that one, done, final answer. Someone's abuela has a spot in Commerce City that would end this whole conversation. A food truck on a corner in Westwood is slinging something that would make you question every taco you've eaten before it. The argument is the point.
+
+But you still need somewhere to eat tonight. So here's the list. It's not perfect. It's not exhaustive. It's honest, and it covers the full range from no-frills cash-only legends to spots where the salsa has a backstory. Fight about it in the comments.
+
+One ground rule: a great taco is not about the tortilla being house-made, the protein being locally sourced, or the chef having a James Beard nomination. It's about whether you'd drive across town for it. That's the whole test.
+
+---
+
+### El Taco De Mexico
+
+**[El Taco De Mexico](https://eltacodemexico5280.com/)** | 714 Santa Fe Dr, Denver, CO 80204 (Santa Fe Arts District) | $ | Reservations: No
+
+This is the one people get religious about. El Taco de Mexico has been on Santa Fe Drive long enough that it's part of the furniture of this city, the kind of place that feels like it was always there and always will be. The green chile is the real draw, poured over everything, thick and serious in a way that makes you want to sit there and not move for a while. The tacos are simple and correct. You'll wait in line. You'll be fine with it.
+
+---
+
+### Tacos Sarabia
+
+**[Tacos Sarabia](https://www.facebook.com/share/16DBNtHagw/)** | Joliot St and, E 56th Ave, Denver, CO 80239 (Montbello) | $ | Reservations: No
+
+A truck. A parking lot. A taco that makes you feel like you've been getting tacos wrong your whole life. Tacos Sarabia is the kind of operation that doesn't need a dining room or a website beyond Facebook because the food handles all the marketing. The al pastor here is what you're after, properly marinated, cooked right, topped without fuss. The drive to Montbello is worth it. If you've never been out that way for tacos, you've been leaving good food on the table.
+
+---
+
+### Tacos El Metate
+
+**[Tacos El Metate](https://tacoselmetateco.com/denver?utm_source=google&utm_medium=organic&utm_campaign=gbp&utm_content=denver)** | 2060 S University Blvd, Denver, CO 80210 (University Hills) | $ | Reservations: No
+
+Tacos El Metate earns its place by being consistently excellent without being loud about it. The birria situation here is what gets people talking, that rich, slow-braised beef that you can get in a taco, with consomé on the side for dipping purposes that are non-negotiable. It's a strip-mall spot with fluorescent lighting and absolutely no atmosphere, which means all the energy went into the food. Respect that.
+
+---
+
+### Tacos Jalisco Mexican Food
+
+**[Tacos Jalisco Mexican Food](https://tacosjaliscodenver.com/)** | 4309 W 38th Ave, Denver, CO 80212 (Berkeley) | $ | Reservations: No
+
+West 38th Avenue keeps getting shinier around it, and Tacos Jalisco keeps not caring. The breakfast tacos here are the move, especially on a cold December morning when you need something warm and substantial before you deal with the world. The chorizo and egg situation is the kind of thing you think about on the drive home. Portions are generous. The vibe is loud and cheerful and entirely unconcerned with being trendy.
+
+---
+
+### Tacos Rapidos
+
+**[Tacos Rapidos](https://tacosrapidos.shop/)** | 2800 W Evans Ave, Denver, CO 80219 (Harvey Park) | $ | Reservations: No
+
+The name is not lying to you. This is fast, cheap, and very, very good, which is the specific combination that makes a spot legendary in a neighborhood. West Evans is taco country and Tacos Rapidos holds its ground. The carne asada here is the right call, grilled properly, not drowning in anything, just meat and tortilla and salsa doing what they're supposed to do. Order multiples. You'll need them.
+
+---
+
+### Tacos Junior
+
+**[Tacos Junior](https://tacosjunior.shop/)** | 1280 S Sheridan Blvd, Denver, CO 80232 (Westwood-Adjacent) | $ | Reservations: No
+
+Another operation that understands the assignment: make the food good and make it accessible and don't overthink it. Tacos Junior is a drive-through and walk-up spot that delivers consistency at a price point that feels almost aggressive in 2026. The lengua tacos are worth ordering if you're the kind of person who eats lengua, and you should be.
+
+---
+
+### Los Chingones
+
+**[Los Chingones](http://www.loschingonesmexican.com/)** | 2463 Larimer St, Denver, CO 80205 (RiNo) | $$ | Reservations: Recommended
+
+Look, Los Chingones is on this list as the legitimate upgrade option, the place you bring someone you're trying to impress or go when you want a margarita alongside your tacos and you want both things to be good. Chef Troy Guard's menu is more polished than the street-taco spots, and you're paying for that. The tacos hold up on their own merits though, creative without being annoying about it. It's the right answer when the question is a date night taco situation.
+
+---
+
+### Dos Santos Tacos
+
+**[Dos Santos Tacos](https://www.dossantostacos.com/)** | 1475 E 17th Ave, Denver, CO 80218 (Capitol Hill) | $$ | Reservations: No
+
+Dos Santos understands that a good taco doesn't have to be traditional to be excellent. The menu plays with ingredients and combinations in ways that feel intentional rather than gimmicky, and the salsas are genuinely interesting. It's a Cheesman Park-area staple that does good work for lunch and dinner. The fish taco here is one of the better ones in Denver, which matters because a bad fish taco is a depressing experience.
+
+---
+
+### Pinche Pollo
+
+**[Pinche Pollo](http://pinchepolloco.net/)** | 12158 E Mississippi Ave, Aurora, CO 80012 | $ | Reservations: No
+
+Yes, it's in Aurora. No, that's not a problem. If you're drawing hard city-limits lines around your taco search, you're going to miss good food and that's on you. Pinche Pollo does rotisserie chicken with a seriousness of purpose that makes the tacos built from it sing. The pollo tacos are juicy, well-seasoned, and priced in a way that makes the drive east feel like a reasonable financial decision.
+
+---
+
+### La Cueva Restaurant
+
+**[La Cueva Restaurant](https://www.lacuevacolfax.com/)** | 9742 E Colfax Ave, Aurora, CO 80010 | $$ | Reservations: Yes
+
+La Cueva is a full-service sit-down restaurant on East Colfax that's been doing New Mexican and Mexican food long enough to have earned a reputation that extends well past Aurora. The red chile here is the kind of thing that makes you reconsider your life choices in a good way. The tacos benefit from that same kitchen seriousness. It's a proper meal, not a quick stop, and you should plan accordingly.
+
+---
+
+**The Verdict**
+
+There is no settled answer here and you already knew that. The best taco in Denver depends on what you're hungry for, how far you'll drive, whether you want a cold beer next to it, and honestly what mood you're in. What this list gives you is a map of the range: the trucks, the counter spots, the sit-down options, the ones just past the city line that you should stop ignoring. Start at El Taco de Mexico if you've never been, make it out to Tacos Sarabia in Montbello before you die, and pick a spot in between for the rest. The debate continues. As it should.`,
+    category: "food",
+    author: "Ryan Estes",
+    date: "2026-12-24",
+    readTime: "6 min read",
+    image: "/images/best-tacos-denver.png",
+    featured: false,
+    tags: ["Tacos", "Mexican Food", "Best Of", "Denver"],
   }
 ];
 

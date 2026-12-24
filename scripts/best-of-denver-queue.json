@@ -1020,8 +1020,9 @@
       "Denver"
     ],
     "scheduledFor": null,
-    "status": "pending",
-    "season": null
+    "status": "published",
+    "season": null,
+    "publishedAt": "2026-12-24T01:39:02.471Z"
   },
   {
     "slug": "best-cocktail-bar-denver",
