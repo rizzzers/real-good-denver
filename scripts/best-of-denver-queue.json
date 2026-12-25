@@ -1035,8 +1035,9 @@
       "Denver Bars"
     ],
     "scheduledFor": null,
-    "status": "pending",
-    "season": null
+    "status": "published",
+    "season": null,
+    "publishedAt": "2026-12-25T20:45:34.019Z"
   },
   {
     "slug": "best-ethiopian-food-denver",

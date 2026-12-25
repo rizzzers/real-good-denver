@@ -6369,6 +6369,88 @@ There is no settled answer here and you already knew that. The best taco in Denv
     image: "/images/best-tacos-denver.png",
     featured: false,
     tags: ["Tacos", "Mexican Food", "Best Of", "Denver"],
+  },
+  {
+    id: 79,
+    slug: "best-cocktail-bar-denver",
+    title: "Best Cocktail Bar in Denver for Drinks With a Point of View",
+    excerpt: "Cocktails are not all created equal. Some bars are just selling you booze in a glass with a garnish and calling it craft. The bars on this list? They actually give a damn.",
+    fullContent: `Cocktails are not all created equal. Some bars are just selling you booze in a glass with a garnish and calling it a craft experience. You know the ones. The menu is fifteen items long, every drink has a name that sounds like a mid-tier fantasy novel character, and nothing actually tastes like anything. That's not a point of view. That's a vibe deck.
+
+The bars on this list are different. They made deliberate choices about what they are, what they serve, and who they're doing it for. Walk in and you understand the thesis within about thirty seconds. The cocktails aren't the product of someone googling trendy ingredients. They come from somewhere. That's the standard. Here's who meets it.
+
+---
+
+### 1. **[Williams & Graham](http://williamsandgraham.com/)**
+
+3160 Tejon St, Denver, CO 80211 (LoHi) | $$$ | Reservations: Recommended
+
+The bit here is that it's a bookshop. You pull a book off the shelf, the shelf swings open, and suddenly you're in one of the best bars in the country. It sounds like a gimmick because it is a gimmick, but here's the thing: the drinks are so good that the secret door becomes beside the point about two sips in.
+
+Williams & Graham has been setting the ceiling for Denver cocktails for years, and it hasn't slipped. The menu rotates, leans heavily on spirit-forward builds and careful technique, and every drink feels like it was thought through rather than assembled. The bar staff knows what they're doing. Not in a showy way. In a quiet, precise, your-glass-is-never-empty way. Seasonal ingredients show up here in December feeling intentional rather than obligatory. If you're taking someone somewhere that will impress them without trying too hard, this is it.
+
+---
+
+### 2. **Death & Co Denver**
+
+1280 25th St, Denver, CO 80205 (RiNo) | $$$ | Reservations: Recommended
+
+Death & Co started in New York and has a reputation that precedes it by about a decade. The Denver location earns that reputation rather than coasting on it, which is not a given when a famous bar goes regional. It's housed in the Ramble Hotel, all moody lighting and low ceilings, and the energy is exactly right for sitting down and spending real time with a drink.
+
+The menu is built around the idea that cocktails are a serious craft, and they execute on that without making you feel like you're being lectured. Spirit selection is deep. The bartenders will talk to you about what you're tasting if you want, or leave you alone if you don't. For the depth of winter in Denver, this is the kind of place that justifies staying in the city instead of driving to the mountains. Order something with aged rum or rye and settle in.
+
+---
+
+### 3. **[Occidental](http://occidentalbar.com/)**
+
+1950 W 32nd Ave, Denver, CO 80211 (LoHi) | $$ | Reservations: No
+
+Occidental is smaller and quieter than the other bars on this list, and that's exactly why it belongs here. It's a neighborhood bar that takes cocktails seriously without the theater. No secret doors, no hotel lobby, no concept beyond: good drinks, good light, good record playing.
+
+The menu is focused and rotates with the seasons, which means the winter menu right now is doing something with warming spirits and thoughtful proportions rather than just adding simple syrup to everything and calling it cozy. The space is intimate in a way that feels earned rather than manufactured. This is where you go when you want the craft without the production. It has a point of view because it decided what it wasn't, and held the line.
+
+---
+
+### 4. **[Hop Alley](http://www.hopalleydenver.com/)**
+
+3500 Larimer St, Denver, CO 80205 (RiNo) | $$$ | Reservations: Recommended
+
+Hop Alley is primarily a Chinese restaurant, and a great one, but the bar program here deserves to be talked about on its own terms. The cocktail menu takes the same approach as the kitchen: Chinese ingredients, real technique, results that taste like a decision was made and followed through on.
+
+You'll find things here that you are not finding anywhere else in Denver. Flavors from Sichuan peppercorn, osmanthus, sesame, and other ingredients that most bars wouldn't know what to do with. The drinks are balanced despite being genuinely unusual, which is harder than it sounds. You can sit at the bar and order drinks without eating, though eating is also an extremely good idea. This one earns its spot because the point of view extends from the kitchen all the way into the glass.
+
+---
+
+### 5. **Retrograde**
+
+530 E 19th Ave, Denver, CO 80203 (Uptown) | $$ | Reservations: No
+
+Retrograde committed to a concept, the golden age of cocktails, the pre-Prohibition classics and their direct descendants, and doesn't stray from it. The menu is built around Daiquiris, Slings, Fizzes, Flips, and other drinks that were considered sophisticated long before anyone was putting activated charcoal in anything.
+
+That discipline is refreshing. When you know what a bar is about, you can order with confidence. The classics here are made correctly, which means the ratios are right and the ice is handled with respect, and the atmosphere matches the program without being campy about it. If you've been burned by a Negroni made by someone who didn't care about the vermouth, Retrograde is the corrective experience.
+
+---
+
+### 6. **Forest Room 5**
+
+2532 15th St, Denver, CO 80211 (LoHi) | $$ | Reservations: No
+
+Forest Room 5 looks like someone built a bar inside a terrarium and decided to stay. There are plants everywhere, dim warm lighting, and the whole vibe is somewhere between cozy and faintly otherworldly. The point of view here is environmental before it's anything else, and the cocktail menu leans into it with botanical ingredients and herbaceous builds that actually make sense in the space.
+
+It's not the most technically rigorous bar on this list, but it's consistent and the atmosphere is doing real work. This is the bar you bring someone to when you want them to feel like Denver has secrets. In December, it's particularly good, the warmth of the room lands differently when it's cold outside and the whole place feels like it was designed for exactly this moment in the year.
+
+---
+
+**The Verdict**
+
+If you only go to one, make it Williams & Graham. It has the best cocktails in Denver, it's been making them for years, and the secret door still delivers even after you know it's coming. If you want something with more of an edge, Death & Co is the move. If you want to spend less and still drink well, Occidental and Retrograde are both delivering at a level that should cost more than it does. And if you've never had a cocktail built around Sichuan peppercorn, Hop Alley is about to change something for you. Denver's cocktail scene has opinions now. Might as well find the bars that have figured out what theirs are.`,
+    category: "nightlife",
+    author: "Ryan Estes",
+    date: "2026-12-25",
+    readTime: "6 min read",
+    image: "/images/best-cocktail-bar-denver.png",
+    featured: false,
+    tags: ["Cocktails", "Craft Cocktails", "Best Of", "Denver Bars"],
   }
 ];
 
