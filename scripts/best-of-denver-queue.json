@@ -1064,8 +1064,9 @@
       "Denver Bars"
     ],
     "scheduledFor": null,
-    "status": "pending",
-    "season": null
+    "status": "published",
+    "season": null,
+    "publishedAt": "2026-12-26T01:28:02.695Z"
   },
   {
     "slug": "best-smothered-burrito-denver",
