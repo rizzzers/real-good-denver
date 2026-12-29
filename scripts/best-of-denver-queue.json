@@ -805,10 +805,11 @@
       "Denver Bars"
     ],
     "scheduledFor": null,
-    "status": "pending",
+    "status": "published",
     "season": "winter",
     "notBefore": "2026-12-28",
-    "notAfter": "2027-01-22"
+    "notAfter": "2027-01-22",
+    "publishedAt": "2026-12-29T00:17:21.940Z"
   },
   {
     "slug": "best-dumplings-denver",

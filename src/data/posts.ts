@@ -6538,6 +6538,68 @@ If you want the full philosophical reset, start at Bierstadt or Cohesion and let
     image: "/images/best-brewery-denver.png",
     featured: false,
     tags: ["Breweries", "Craft Beer", "Best Of", "Denver Bars"],
+  },
+  {
+    id: 81,
+    slug: "best-mocktails-denver",
+    title: "Best Mocktails in Denver for Dry January (No Sad Sodas Allowed)",
+    excerpt: "Dry January doesn't mean suffering through sad sodas while your friends wax poetic about bourbon. Denver's bartenders have figured out how to make you feel like you're actually living.",
+    fullContent: `Dry January is a lot of things. A reset. A flex. A quiet act of self-preservation after a December that got completely out of hand. What it is not, or at least what it doesn't have to be, is a month of standing at a bar holding a Sprite with a sad lime wedge while your friends talk about how complex the bourbon is. You deserve better than that. Denver's bartenders have been quietly building out their non-alcoholic programs for years now, and in 2026 the results are genuinely impressive. We're talking layered, serious drinks with actual technique behind them. Things that feel like an occasion.
+
+The mistake people make is assuming a mocktail is just a cocktail with something missing. The good ones aren't built that way. They're built to stand on their own, with shrubs and tinctures and syrups that earn their complexity without leaning on booze as a crutch. The bars on this list get that. Some of them got it before it was fashionable. All of them will treat you like a full human being regardless of what's in your glass.
+
+Here's where to spend your January without feeling like you're on a cleanse.
+
+### **Death & Co Denver**
+
+**Death & Co Denver** | 1280 25th St, Denver, CO 80205 (RiNo) | $$$$ | Reservations: Recommended
+
+Death and Co is one of the most technically serious cocktail programs in the country, and that seriousness extends to whatever they're doing without alcohol. The non-alcoholic options here aren't an afterthought tacked onto the bottom of the menu. They're treated like adult beverages deserve to be treated, built with the same obsessive attention to balance and texture that defines everything else coming out of this bar. If you want to understand what a mocktail can be when a real bartender gives it real thought, this is your classroom. It is not cheap. It is worth it.
+
+### **[Williams & Graham](http://williamsandgraham.com/)**
+
+**[Williams & Graham](http://williamsandgraham.com/)** | 3160 Tejon St, Denver, CO 80211 (LoHi) | $$$$ | Reservations: Recommended
+
+The speakeasy entrance through the bookshelf is still one of Denver's best moves, and it works just as well when you're sober. Williams and Graham has long been considered one of the gold standards for cocktail craft in this city, and their non-alcoholic program reflects the same philosophy: nothing lazy, nothing boring. The room itself does a lot of work. The warm wood, the intimate lighting, the fact that you're essentially hidden from the street. You can sit here with something completely booze-free and still feel like you're somewhere that matters.
+
+### **[Linger](https://ediblebeats.com/restaurants/linger/)**
+
+**[Linger](https://ediblebeats.com/restaurants/linger/)** | 2030 W 30th Ave, Denver, CO 80211 (LoHi) | $$$ | Reservations: Recommended
+
+Linger is built on creative energy, and that shows up in the glass as much as on the plate. The rooftop is bundled-up and worth it even in January, and the bar program here tends to run playful and global in its influences. The non-alcoholic options reflect the same kitchen-forward thinking that makes the food interesting. Flavors you didn't expect, combinations that feel like a decision was made rather than a default reached for. Good date spot. Good place to bring someone who is drinking and doesn't want to feel like they're at a different party than you.
+
+### **[Somebody People](https://www.somebodypeople.com/)**
+
+**[Somebody People](https://www.somebodypeople.com/)** | 1165 S Broadway #104, Denver, CO 80210 (Platt Park) | $$ | Reservations: No
+
+This one is specifically and intentionally for you. Somebody People is a low-to-no alcohol bar, which means you're not navigating a menu where the mocktails feel like an accommodation. The whole thing is built around drinking without drinking, and the results are genuinely interesting. Shrubs, botanicals, fermented ingredients, the kind of depth you associate with actual bar craft. The vibe is relaxed and neighborhood-y in the best South Broadway way. If Dry January feels isolating at regular bars, this is the antidote. Everyone here is on the same page.
+
+### **[Ophelia's Electric Soapbox](http://opheliasdenver.com/)**
+
+**[Ophelia's Electric Soapbox](http://opheliasdenver.com/)** | 1215 20th St, Denver, CO 80202 (Five Points) | $$$ | Reservations: Recommended
+
+Ophelia's runs a thoughtful bar program inside what is genuinely one of the more interesting spaces in Denver, a converted Victorian brothel with live music and a lot of personality. The non-alcoholic options here tend to be creative and well-executed, which matters more when you're paying attention to what's actually in your glass. The energy of the room carries a lot of weight on its own. Live music, low lighting, serious food upstairs. You can do a full night here without touching alcohol and still feel like you went out. That's harder to achieve than it sounds.
+
+### **[Senor Bear](https://www.senorbeardenver.com/)**
+
+**[Senor Bear](https://www.senorbeardenver.com/)** | 3301 Tejon St, Denver, CO 80211 (LoHi) | $$$ | Reservations: Recommended
+
+Senor Bear's cocktail program is built around Latin American flavor profiles, which means the non-alcoholic riffs on those drinks have access to a genuinely exciting pantry. Tamarind, hibiscus, citrus that actually bites back, spice that shows up without being a gimmick. The result is mocktails with real personality. This is a place where the food is good enough to anchor a whole evening, which makes the non-alcoholic drink program feel integrated rather than optional. Order the food. Let the drinks keep up.
+
+### **[The Bindery](http://thebinderydenver.com/)**
+
+**[The Bindery](http://thebinderydenver.com/)** | 1817 Central St, Denver, CO 80211 (LoHi) | $$$ | Reservations: Recommended
+
+The Bindery is the kind of restaurant where every part of the experience feels considered, and that includes the bar. The non-alcoholic options here are built to pair with food, which is a different and genuinely useful approach. If you're doing January sober but you're not willing to give up nice dinners with people you like, this is where the execution matches the intention. The room is comfortable without being stuffy. The service understands that you're here to have a good time, not to explain yourself.
+
+**The Verdict:** Somebody People is the purist's choice for a full sober-bar experience. Death and Co and Williams and Graham are where you go when you want the craft to speak for itself. Linger and Ophelia's give you the full evening, the food and music and atmosphere, so the drink is part of something rather than the whole point. Senor Bear is where you go when you want flavor that takes you somewhere. Any of these will get you through January without once feeling like you're missing out. And if December broke you a little, that's exactly what you need.`,
+    category: "nightlife",
+    author: "Ryan Estes",
+    date: "2026-12-29",
+    readTime: "5 min read",
+    image: "/images/best-mocktails-denver.png",
+    featured: false,
+    tags: ["Mocktails", "Dry January", "Best Of", "Denver Bars"],
   }
 ];
 
