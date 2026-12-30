@@ -1080,8 +1080,9 @@
       "Denver"
     ],
     "scheduledFor": null,
-    "status": "pending",
-    "season": null
+    "status": "published",
+    "season": null,
+    "publishedAt": "2026-12-30T21:33:13.759Z"
   },
   {
     "slug": "best-speakeasy-denver",

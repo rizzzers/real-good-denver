@@ -6600,6 +6600,100 @@ The Bindery is the kind of restaurant where every part of the experience feels c
     image: "/images/best-mocktails-denver.png",
     featured: false,
     tags: ["Mocktails", "Dry January", "Best Of", "Denver Bars"],
+  },
+  {
+    id: 82,
+    slug: "best-smothered-burrito-denver",
+    title: "Best Smothered Burrito in Denver: Knife and Fork Required",
+    excerpt: "A smothered burrito is not a burrito with sauce on top, let's be clear. It's a commitment: a structural impossibility drowning in chile that has no business being that good, blanketed in cheese, and totally uninterested in your clean shirt.",
+    fullContent: `A smothered burrito is not a burrito with sauce on top. Let's be clear about that right now. A smothered burrito is a commitment. It arrives in a pool of green or red chile that has no business being that good, blanketed in melted cheese, structurally impossible to pick up, and absolutely uninterested in your clean shirt. You will need a knife. You will need a fork. You will need a few minutes to collect yourself afterward.
+
+Denver takes this seriously. This is a city where green chile is a condiment, a main character, and occasionally a personality trait. The smothered burrito is where that chile earns its keep, slow-poured over a flour tortilla stuffed within an inch of its life, turning the whole thing into something between a casserole and a religious experience. Done right, it is one of the great plates of food in this state. Done wrong, it is a soggy disappointment that ruins your afternoon.
+
+These ten spots do it right. Some are institutions older than you are. Some are neighborhood joints that never needed a press release. All of them understand that the chile is the point, and the burrito underneath exists to give it somewhere to live.
+
+---
+
+### **The Original Chubby's Denver**
+1231 W 38th Ave, Denver, CO 80211 (Sunnyside) | $ | Reservations: No
+
+Chubby's is not trying to impress you. It is operating on a different plane entirely, one where the green chile has been dialed in for decades and no amount of food trend will change a single thing about it. The smothered burrito here is late-night legend, the thing people drive across town for after midnight when nothing else makes sense. The pork green chile is thick, slightly smoky, and has enough heat to remind you it exists. This is the standard by which many Denver green chile arguments are quietly settled.
+
+---
+
+### **[Brewery Bar II](https://www.brewerybars.com/)**
+150 Kalamath St, Denver, CO 80223 (Lincoln Park) | $$ | Reservations: No
+
+Brewery Bar II is one of those places that locals treat like a secret even though it has been there forever. The smothered burrito comes under a green chile that is genuinely aggressive in the best possible way, made with pork and roasted peppers and a depth that takes time to build. The room is no-frills, the service is fast, and the chile will stay with you for hours. That is a compliment.
+
+---
+
+### **[El Taco De Mexico](https://eltacodemexico5280.com/)**
+714 Santa Fe Dr, Denver, CO 80204 (Santa Fe Arts District) | $ | Reservations: No
+
+The line at El Taco De Mexico is not a deterrent. It is a sign. The smothered burrito here gets drowned in a green chile that leans brighter and fresher than the heavier pork-forward versions across town, and that contrast is exactly what makes it worth ordering. The tortillas are made fresh, the portions are absurd for the price, and the whole thing reminds you why Denver's Mexican food corridor on Santa Fe is worth your complete and undivided attention.
+
+---
+
+### **La Loma**
+1601 19th St Ste 180, Denver, CO 80202 (Lower Downtown) | $$$ | Reservations: Recommended
+
+La Loma sits in a space carved into a hillside downtown, all exposed rock and dim lighting, and it has been serving New Mexican-influenced Colorado food long enough to have earned its reputation without defending it. The smothered burrito here comes with the option to go Christmas, meaning both red and green chile at once, and you should do that. The red is earthy and complex, the green has bite, and together they make a strong case that this combination deserves to be a Denver default.
+
+---
+
+### **[Adelitas Cocina Y Cantina](https://www.adelitasco.com/)**
+1294 S Broadway, Denver, CO 80210 (South Broadway) | $$ | Reservations: No
+
+South Broadway has a lot going on, but Adelitas holds its own without shouting about it. The smothered burrito is generous, properly loaded, and the green chile has a roasted quality that sets it apart from the more straightforward versions elsewhere on this list. The room is lively, the margaritas are strong, and ordering a smothered burrito here on a cold December evening is an objectively correct decision.
+
+---
+
+### **[Tamales By La Casita](http://www.tamalesbylacasita.net/)**
+3561 Tejon St, Denver, CO 80211 (Highlands) | $ | Reservations: No
+
+The name is tamales but the smothered burrito here is not an afterthought. The green chile is made with care and restraint, meaning it does not overwhelm everything under it but instead sits alongside the filling as a partner rather than a sledgehammer. If you want something a little more nuanced and a little less punishing, this is the move. It is also an extremely good neighbor to have if you live anywhere near Tejon.
+
+---
+
+### **[Tacos Jalisco Mexican Food](https://tacosjaliscodenver.com/)**
+4309 W 38th Ave, Denver, CO 80212 (Wheat Ridge border, West Denver) | $ | Reservations: No
+
+Tacos Jalisco operates quietly and efficiently, the kind of spot that does not need your approval because its regulars have been showing up for years without it. The smothered burrito is straightforward and honest, covered in a green chile that has real heat and real pork and no interest in being anything other than what it is. The price will make you feel like you are getting away with something. You are.
+
+---
+
+### **[Pete's Kitchen](http://www.petesrestaurants.com/)**
+1962 E Colfax Ave, Denver, CO 80206 (East Colfax) | $ | Reservations: No
+
+Pete's Kitchen is a Colfax institution, open late, and absolutely committed to feeding you regardless of what hour you stumble in or what state you are in when you do. The smothered burrito here is diner-style, meaning it arrives fast, it arrives large, and the green chile is a solid workhorse version that gets the job done. This is the smothered burrito you order at 2am when the other options are closed, and it meets that moment with zero judgment and genuine competence.
+
+---
+
+### **[Sam's No. 3](https://samsno3.com/)**
+1500 Curtis Street, Denver, CO 80202 (Downtown) | $$ | Reservations: No
+
+Sam's No. 3 is a downtown diner that has been absorbing Denver's chaos since 1927, and the smothered burrito is one of the best reasons to sit down at the counter and stay awhile. The green chile is pork-based, properly thick, and has the kind of flavor that suggests it has been simmering for longer than most restaurants have been open. For a downtown spot that could easily coast on nostalgia, the food earns its own reputation.
+
+---
+
+### **[Las Delicias North](http://www.lasdelicias.us/)**
+7610 Conifer Rd, Denver, CO 80221 (North Denver) | $$ | Reservations: No
+
+Las Delicias is a family operation with serious history in Denver's Mexican food scene, and the north location keeps that standard intact. The smothered burrito here is a full production, buried under a green chile that has warmth, body, and a finish that lingers in the best possible way. It is a little off the beaten path compared to some spots on this list, and that is exactly why the regulars would prefer you not know about it.
+
+---
+
+**The Verdict**
+
+A smothered burrito is a loyalty test. Every Denver Mexican spot worth its salt has an opinion about how it should be done, and the best ones have been executing that opinion consistently for years. If you want the late-night legend, Chubby's. If you want the most heat, Brewery Bar II. If you want the freshest tortilla situation, El Taco De Mexico. If you want to go Christmas and feel like you have finally understood something important about this state, La Loma. The only wrong move is ordering a burrito and asking them to hold the chile.`,
+    category: "food",
+    author: "Ryan Estes",
+    date: "2026-12-30",
+    readTime: "6 min read",
+    image: "/images/best-smothered-burrito-denver.png",
+    featured: false,
+    tags: ["Smothered Burrito", "Green Chile", "Best Of", "Denver"],
   }
 ];
 
