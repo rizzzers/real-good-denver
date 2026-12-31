@@ -1051,8 +1051,9 @@
       "Denver"
     ],
     "scheduledFor": null,
-    "status": "pending",
-    "season": null
+    "status": "published",
+    "season": null,
+    "publishedAt": "2026-12-31T00:35:07.756Z"
   },
   {
     "slug": "best-brewery-denver",

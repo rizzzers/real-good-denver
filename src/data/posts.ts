@@ -6694,6 +6694,78 @@ A smothered burrito is a loyalty test. Every Denver Mexican spot worth its salt 
     image: "/images/best-smothered-burrito-denver.png",
     featured: false,
     tags: ["Smothered Burrito", "Green Chile", "Best Of", "Denver"],
+  },
+  {
+    id: 83,
+    slug: "best-ethiopian-food-denver",
+    title: "Best Ethiopian Food in Denver and Aurora (Bring Your Hands)",
+    excerpt: "Ethiopian food strips away every other eating habit you've ever had, replacing forks and knives with injera, that spongy flatbread that's simultaneously plate, utensil, and the real star of the show. It's honest food.",
+    fullContent: `Ethiopian food is one of those cuisines that makes you question every other eating habit you have. No fork. No knife. No pretense. Just injera, that spongy, fermented flatbread that somehow functions as plate, utensil, and co-star simultaneously, and a spread of stews and salads that hit every part of your palate at once. Earthy lentils. Slow-cooked lamb. Spiced clarified butter that makes you want to rethink your entire relationship with dairy. You eat with your hands, you eat communally, and if you do it right, you leave with injera fingers and zero regrets.
+
+Denver and Aurora are not sleeping on this. The East Colfax corridor and the South Havana corridor in Aurora have quietly become two of the more legitimate concentrations of Ethiopian food between the coasts. These aren't novelty restaurants hedging for a broader audience. These are places where the food is the point, where the injera is made in-house, and where the spice level assumes you can handle it.
+
+Here's where to go.
+
+---
+
+### **[The Ethiopian Restaurant](https://m.facebook.com/The-Ethiopian-Restaurant-105937256138469/)**
+
+2816 E Colfax Ave, Denver, CO 80206 (Congress Park) | $$ | Reservations: No
+
+The name is not trying to impress you, and that is exactly the right energy. This is one of the older spots on the Denver Ethiopian circuit and it earns its seniority. The doro wat here is the benchmark, slow-cooked chicken in berbere that has had time, real time, to develop into something deeply savory and legitimately complex. The injera is properly tangy, which matters more than it sounds. A lot of places serve injera that tastes like a damp pancake. This is not that. Order the vegetarian combo if you want to understand the full range of what the kitchen can do, then work your way into the meat dishes on a second visit.
+
+---
+
+### **Abyssinia Ethiopian Restaurant and Bar**
+
+5707 E Colfax Ave, Denver, CO 80220 (East Colfax) | $$ | Reservations: No
+
+Abyssinia is a few miles east on Colfax and feels like a neighborhood institution that never needed to announce itself. The bar side of the operation means you can pair your tibs with an actual drink, which is a lifestyle choice this publication fully endorses. The tibs, sautéed beef or lamb with onions and jalapeño, are worth the trip alone. The heat here is not decorative. It is real, and it is applied with intent. The room is casual and unpretentious, the portions are serious, and the injera is made with care. If you are new to Ethiopian food, this is a welcoming starting point. If you are not new, you already know what to order.
+
+---
+
+### **Queen of Sheba Restaurant**
+
+7225 E Colfax Ave, Denver, CO 80220 (East Colfax) | $$ | Reservations: No
+
+The East Colfax corridor keeps delivering, and Queen of Sheba is one of the reasons. The kitfo here is the thing to know about. Kitfo is Ethiopian beef tartare, seasoned with mitmita and niter kibbeh, that spiced clarified butter mentioned earlier, and it is one of those dishes that sounds exotic until you eat it and realize it is simply perfect. You can get it raw, slightly cooked, or fully cooked. The correct answer depends on your comfort level and your constitution, but the kitchen handles all three with confidence. The lamb stew is also deeply good. The space is small and unhurried, which is the right pace for a meal that is meant to be shared over time.
+
+---
+
+### **[Nile Ethiopian Restaurant](https://nileethiopianrestaurantcolorado.com/)**
+
+1951 S Havana St, Aurora, CO 80014 (Aurora) | $$ | Reservations: Recommended
+
+If East Colfax is one hub, South Havana in Aurora is the other. Nile has been anchoring this corridor for years and operates with the confidence of a place that knows its regulars and respects them. The combination platters here are the move, and they are genuinely large. You will not leave hungry. The lentil dishes, misir wat in particular, have a depth that comes from properly toasted and bloomed spices, not a shortcut in sight. The lamb alicha, a milder stew with turmeric and ginger, is the right order if you want something that is warming rather than incendiary. Worth noting: the injera here holds up well under the stews, which is a structural engineering achievement that more restaurants should aspire to.
+
+---
+
+### **[Ras Kassa's Ethiopian Restaurant](http://www.raskassas.com/)**
+
+802 S Public Rd, Lafayette, CO 80026 (Lafayette) | $$ | Reservations: Recommended
+
+Yes, this one is in Lafayette. No, that does not disqualify it. Ras Kassa's has been out there since before Ethiopian food was on anyone's radar along the Front Range, and it has earned a reputation that people genuinely drive for. The vegetarian platter is one of the more comprehensive versions you will find, with enough variety that you could make a full meal of it without touching a meat dish and feel completely satisfied. The honey wine, tej, is served here and it is worth trying at least once because it is one of those flavors that has no equivalent anywhere else. The drive to Lafayette is part of the deal and it is worth it.
+
+---
+
+### **Lalibela Cafe**
+
+7950 E Mississippi Ave #2, Denver, CO 80247 (Southeast Denver) | $ | Reservations: No
+
+Lalibela Cafe is a smaller, lower-key operation that serves as a reminder that great Ethiopian food does not require a large footprint or a recognizable name. The prices are some of the most reasonable you will find on this list, and the food punches above its weight class. The shiro, a chickpea flour stew that is easy to underestimate and impossible to stop eating, is quietly one of the best versions around. If you are building a rotation, Lalibela belongs in it, particularly for a weekday lunch when you want something honest and filling without spending your whole afternoon or your whole paycheck.
+
+---
+
+**The Verdict**
+
+The East Colfax corridor and Aurora's South Havana stretch are doing real work for Denver's Ethiopian food scene, and the Lafayette outlier proves it has spread beyond any single zip code. Start with The Ethiopian Restaurant or Abyssinia if you are new to this. Go straight to Nile or Queen of Sheba if you want to get into kitfo and tibs territory. Drive to Ras Kassa's when you want to make a meal of it in a bigger way. Hit Lalibela when you want something quiet and genuinely satisfying. All of them serve food that is worth eating with your hands, which is the highest compliment this guide knows how to give.`,
+    category: "food",
+    author: "Ryan Estes",
+    date: "2026-12-31",
+    readTime: "5 min read",
+    image: "/images/best-ethiopian-food-denver.png",
+    featured: false,
+    tags: ["Ethiopian Food", "Aurora", "Best Of", "Denver"],
   }
 ];
 
