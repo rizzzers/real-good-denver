@@ -6766,6 +6766,88 @@ The East Colfax corridor and Aurora's South Havana stretch are doing real work f
     image: "/images/best-ethiopian-food-denver.png",
     featured: false,
     tags: ["Ethiopian Food", "Aurora", "Best Of", "Denver"],
+  },
+  {
+    id: 84,
+    slug: "best-speakeasy-denver",
+    title: "Best Speakeasy in Denver That's Worth Finding the Door",
+    excerpt: "Denver has a complicated relationship with secrets. This is a city that will happily tell you about its hidden gems, in detail, to anyone who will listen, sometimes on a bumper sticker.",
+    fullContent: `Denver has a complicated relationship with secrets. This is a city that will happily tell you about its hidden gems, in detail, to anyone who will listen, sometimes on a bumper sticker. And yet. There's a corner of the bar scene here that still earns the word "hidden," where the entrance is the point, where finding the door is part of the drink, where the whole experience starts before you've even sat down.
+
+These aren't Instagram traps dressed up in prohibition cosplay. The best speakeasies in Denver are doing real cocktail work behind their fake bookcase doors and unmarked facades. The theatrics are just a bonus. Some of them are so good that if they dropped the gimmick entirely and opened a normal front door onto the street, they'd still be worth your Friday night.
+
+The list below is ranked, opinionated, and earned. If you're looking for a place to impress someone, to disappear for two hours on a Tuesday, or to drink something that makes you feel like the world briefly got its act together, this is where you go.
+
+---
+
+### 1. **[Williams & Graham](http://williamsandgraham.com/)**
+
+3160 Tejon St, Denver, CO 80211 (LoHi) | $$$ | Reservations: Recommended
+
+This is the one. The one that started the conversation, the one that's been the benchmark for nearly everything that came after it in Denver's cocktail scene, and the one that somehow still earns its reputation every single night. You walk into what appears to be a bookcase-lined general store, someone eventually shows you the door hidden in the shelves, and then you're in a dim, warm, absolutely serious cocktail bar. The whole thing is executed with a precision that makes other "themed" bars look embarrassing by comparison.
+
+What keeps Williams & Graham at the top isn't the entrance trick. It's the cocktails, which are rotating, seasonal, and put together with the kind of care that makes you slow down and actually taste what's in the glass. The bar staff knows what they're doing and treats you like you know what you're doing too, even if you don't. That's a skill. Book ahead, especially on weekends, because this place is not a secret in the slightest anymore, which is fine, because it's still delivering.
+
+---
+
+### 2. **[Cruise Room](https://www.theoxfordhotel.com/eat-drink/the-cruise-room)**
+
+1600 17th St CO, Denver, CO 80202 (Downtown) | $$ | Reservations: No
+
+The Cruise Room opened the day after Prohibition ended in 1933, which means it's been doing this longer than anyone else on this list by about nine decades. It's tucked inside the Oxford Hotel, which is itself an easy thing to walk past if you don't know it's there. Step inside and you're in a narrow, Art Deco fever dream of red leather, chrome, and booths that feel like they were designed for exactly two people to share a secret in.
+
+This is not a craft cocktail temple. The Cruise Room has a short, classic menu and it's been making variations of the same drinks for a very long time. You go here for the atmosphere, for the physical space, for feeling like Denver actually has some history in its bones. Order a Manhattan. Don't rush. Let the room do its thing.
+
+---
+
+### 3. **Death & Co Denver**
+
+1280 25th St, Denver, CO 80205 (RiNo) | $$$ | Reservations: Recommended
+
+Death & Co started in New York and the Denver outpost carries that reputation with it, which means the bar program is genuinely elite and the room is dark in the very intentional way. You're not going to stumble in off the street here. The entrance is understated, the vibe inside is focused, and the cocktails are the kind of thing people describe in complete sentences afterward.
+
+What earns Death & Co its place on this list is the sheer depth of the menu. This is a place where the cocktail list reads like it was written by someone who cares, because it was. Seasonal rotations, unexpected ingredient combinations, and a staff that can actually talk you through the options without making you feel like you're being lectured. Worth the splurge. Worth the reservation.
+
+---
+
+### 4. **[Occidental](http://occidentalbar.com/)**
+
+1950 W 32nd Ave, Denver, CO 80211 (LoHi) | $$ | Reservations: No
+
+Occidental doesn't lean hard on the speakeasy concept as a gimmick, which is actually what makes it feel more like a real one. It's small, it's tucked away, the lighting is low, and the cocktail list takes itself seriously without being precious about it. This is the kind of bar where you end up staying two hours longer than you planned because the drinks are good and the room makes you want to settle in.
+
+It's also more approachable than some of the bigger names on this list. No reservations, no velvet rope energy, just a well-run neighborhood bar that happens to have real craft behind the bar. If Williams & Graham has a wait and you're in LoHi anyway, Occidental is not a consolation prize. It's a different experience entirely and a good one.
+
+---
+
+### 5. **[Poka Lola Social Club](https://www.pokaloladenver.com/)**
+
+1850 Wazee St, Denver, CO 80202 (LoDo) | $$ | Reservations: No
+
+Poka Lola is the one that earns looks from people who didn't know it was there. Downstairs from a street-level restaurant, dimly lit, cocktail-forward, and with a vibe that sits somewhere between a 1920s social club and a modern bar that knows exactly what it's doing. The name is a little playful and the execution is a little serious and that tension works in its favor.
+
+The cocktails are rotating and creative without being alienating. This is a good date bar, a good let's-get-out-of-our-usual-spot bar, and a good I-want-to-feel-like-a-functional-adult bar. LoDo has a lot of options and most of them are louder and less interesting than this one.
+
+---
+
+### 6. **Retrograde**
+
+530 E 19th Ave, Denver, CO 80203 (Capitol Hill) | $$ | Reservations: No
+
+Retrograde earns its place on this list because Capitol Hill needs a representative and because it genuinely delivers. Small, dark, intentional. The bar is doing real cocktail work in a neighborhood that tends more toward dive bars and late nights than craft programs. That contrast is part of what makes Retrograde worth seeking out.
+
+It's the most low-key spot on this list, which means it's also the most likely to actually feel like a secret. Walk in on a weeknight and you might have the place nearly to yourself. That's not a warning. That's a feature.
+
+---
+
+**The Verdict:** Williams & Graham is the standard and it still clears it. But the honest answer is that Denver's speakeasy scene has enough depth now that you could work through this entire list over a few months and not have a bad night. The Cruise Room for history, Death & Co for craft, Occidental for neighborhood warmth, Poka Lola for the surprise factor, Retrograde when you want something that hasn't been discovered by everyone yet. Find the door. Stay for the drink.`,
+    category: "nightlife",
+    author: "Ryan Estes",
+    date: "2027-01-01",
+    readTime: "6 min read",
+    image: "/images/best-speakeasy-denver.png",
+    featured: false,
+    tags: ["Speakeasy", "Hidden Bars", "Best Of", "Denver Bars"],
   }
 ];
 

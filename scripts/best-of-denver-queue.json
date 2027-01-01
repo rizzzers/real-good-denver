@@ -1096,8 +1096,9 @@
       "Denver Bars"
     ],
     "scheduledFor": null,
-    "status": "pending",
-    "season": null
+    "status": "published",
+    "season": null,
+    "publishedAt": "2027-01-01T21:46:59.193Z"
   },
   {
     "slug": "best-steakhouse-denver",
