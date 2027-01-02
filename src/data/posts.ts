@@ -6848,6 +6848,79 @@ It's the most low-key spot on this list, which means it's also the most likely t
     image: "/images/best-speakeasy-denver.png",
     featured: false,
     tags: ["Speakeasy", "Hidden Bars", "Best Of", "Denver Bars"],
+  },
+  {
+    id: 85,
+    slug: "best-steakhouse-denver",
+    title: "Best Steakhouse in Denver for When Someone Else Is Paying",
+    excerpt: "There's a version of you that counts every dollar and orders the second-cheapest wine because you're responsible. This post isn't for that version. This is for the version that just got that email with \"my treat\" in the subject line.",
+    fullContent: `There's a version of you that pays attention to the per-ounce price of every steak and orders the second-cheapest glass of wine because you're responsible. Good for that version of you. This post is not for that version of you. This post is for the version of you that just got cc'd on a dinner invite with the subject line "client entertainment" or "team celebration" or, best of all, "my treat." That version of you deserves a ribeye that costs more than your car payment, served by someone who calls you by your last name.
+
+Denver's steakhouse scene has quietly become the kind of thing you can brag about without lying. Not just surf-and-turf chains doing the greatest hits. Actual programs, actual dry-aging, actual bars worth sitting at before you've even been seated. The trick is knowing which rooms are worth the splurge and which ones are just expensive without being interesting. When someone else is holding the card, the difference matters more, not less. You have a reputation to maintain.
+
+These are the places that earn the price tag. Some are downtown power-lunch institutions. Some are neighborhood joints that quietly outclass their zip code. All of them are the right answer when the question is: where are we going for something serious?
+
+---
+
+### **[Guard and Grace](http://www.guardandgrace.com/)**
+1801 California St, Denver, CO 80202 (Downtown) | $$$$ | Reservations: Recommended
+
+Guard and Grace is the steakhouse Denver actually built for itself. Not a national chain doing Denver a favor. The room is dramatic without being stuffy, all warm light and open kitchen energy, and the beef program is the kind of thing you study rather than just eat. The 44 Farms prime cuts are the draw, but the whole menu is calibrated for a table that wants to be there for two hours and means it. Order the bone-in cuts. Let whoever's paying see the price and try not to flinch. That's the bit.
+
+---
+
+### **[The Capital Grille](https://www.thecapitalgrille.com/locations/co/denver/denver/8018?cmpid=br:tcg_ag:ie_ch:loc_ca:TCGGMB_sn:gmb_gt:denver-co-8018_pl:locurl_rd:1014)**
+1450 Larimer St, Denver, CO 80202 (LoDo) | $$$$ | Reservations: Recommended
+
+Yes, it's a chain. No, you're not going to care once you sit down. The Capital Grille does what a classic American steakhouse is supposed to do and does it with zero fumbles. Dry-aged prime beef, a wine list the length of a novella, and service that treats you like someone who matters regardless of whether you are. The Larimer Square location specifically earns its place on this list because the room actually suits the neighborhood, and the bar program gives you something to do while you wait for your table to be ready. This is the call when the client needs to feel impressed without feeling experimented on.
+
+---
+
+### **[Shanahan's Steakhouse](http://www.shanahanssteakhouse.com/)**
+5085 S Syracuse St, Denver, CO 80237 (Denver Tech Center) | $$$$ | Reservations: Recommended
+
+Shanahan's is the steakhouse for the deal that's already done and now you're celebrating. The DTC location means it's surrounded by people who expense things for a living, and the room has that energy, confident, unhurried, walls lined with sports memorabilia in a way that somehow doesn't feel kitschy. The beef here is serious. USDA prime, wet and dry-aged options, and a bone-in filet situation that will make you rethink everything you thought you knew about filet mignon. When the check comes and it's not your problem, this is an extremely good time.
+
+---
+
+### **[Ocean Prime](https://www.ocean-prime.com/locations-menus/denver-larimer-square)**
+1465 Larimer St, Denver, CO 80202 (Larimer Square) | $$$$ | Reservations: Recommended
+
+Ocean Prime makes this list because the person paying isn't always a carnivore and you should be prepared for that. It's a steakhouse in the sense that the steaks are excellent and taken seriously, but the seafood program runs parallel at the same quality level, which means your table doesn't have to negotiate. The room is polished in a way that reads expensive without being cold, and the cocktail program is genuinely good, which matters when you're arriving from a long afternoon and you need a drink before you need a steak. Both problems, solved.
+
+---
+
+### **[Poka Lola Social Club](https://www.pokaloladenver.com/)**
+1850 Wazee St, Denver, CO 80202 (LoDo) | $$$ | Reservations: Recommended
+
+Poka Lola is on this list because not every someone-else-is-paying dinner needs to be a marble-column situation. This is the pick when the vibe matters as much as the beef. The dry-aged steaks are the real thing, the cocktail program is genuinely creative, and the whole room has an energy that makes a weeknight feel like an occasion without making you feel like you're in a funeral home with better tablecloths. For a birthday dinner, a celebration that wants to feel fun rather than formal, or a first date where you want to seem like a person who knows things, Poka Lola delivers.
+
+---
+
+### **[Carbon Knife Co](https://carbonknifeco.com/)**
+3151 Larimer St Ste A, Denver, CO 80205 (RiNo) | $$$ | Reservations: Recommended
+
+Carbon Knife Co earns its spot by doing something almost nobody in this city does: treating the steakhouse format like it has something to prove. The RiNo location means the room looks like RiNo, which is either appealing or not depending on your relationship with exposed ductwork, but the beef is sourced and prepared with actual intent. The dry-aging program and the rotating cut selection mean you're not just eating a steakhouse greatest hits lineup, you're eating something that someone made a decision about. When the person paying appreciates specificity, this is the call.
+
+---
+
+### **[Elway's](http://www.elways.com/)**
+8500 Peña Blvd, Denver, CO 80249 (Denver International Airport) | $$$ | Reservations: Yes
+
+Elway's at DIA is a specific situation and it deserves a specific mention. If you are catching a flight, if someone is catching a flight, if you have a three-hour layover and access to a corporate card, this is genuinely one of the better steakhouse meals you can get in Colorado and it happens to be inside an airport. The prime beef program is consistent across all Elway's locations and this one is no exception. Ordering a properly cooked ribeye and a good glass of red before boarding is a power move. Do not eat the sad airport sandwich when this exists.
+
+---
+
+**The Verdict**
+
+When someone else is paying, your job is to have good taste and to know where to deploy it. Denver has enough serious steakhouse options now that there's no excuse for landing somewhere mediocre. Guard and Grace is the pinnacle if you want the full Denver experience. The Capital Grille is the safe, excellent, never-wrong call for client dinners. Carbon Knife Co is the pick when you want to seem like a person who's paying attention. And if you end up at Elway's inside DIA, that's not a consolation prize. That's just Tuesday with good priorities.`,
+    category: "food",
+    author: "Ryan Estes",
+    date: "2027-01-02",
+    readTime: "6 min read",
+    image: "/images/best-steakhouse-denver.png",
+    featured: false,
+    tags: ["Steakhouse", "Splurge", "Best Of", "Denver"],
   }
 ];
 
